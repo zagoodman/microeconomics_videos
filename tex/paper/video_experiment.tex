@@ -62,11 +62,12 @@ Behavioral patterns are consistent with imperfect information about the returns 
 \epigraph{\textit{``You expect me to read the textbook? Ha!''}}{--- Anonymous student}\bigskip
 
 Every year, university students spend thousands of dollars on tuition and course materials and hundreds of hours studying.
-Yet many students struggle to learn: in economics, D/F/W rates are roughly 15 percent in principles and intermediate courses (\citeauthor{em2023} \citeyear{em2023}, \citeyear{em2024}).
+Yet many students struggle to learn.
+In economics, D/F/W rates are roughly 15 percent in principles and intermediate courses (\citeauthor{em2023} \citeyear{em2023}, \citeyear{em2024}).
 Instructors assign study tools, such as textbooks, problem sets, and instructional videos, but two questions arise.
 First, which tools have a high marginal product per hour of student effort?
 Second, can instructors improve outcomes for struggling students by incentivizing greater use of a productive study tool?
-These are first-order questions for course design, yet the empirical literature offers little guidance \parencite{aws2015}, in part because both questions are difficult to answer empirically.
+These are first-order questions for course design, yet the literature offers little guidance \parencite{aws2015}, in part because both questions are difficult to answer empirically.
 This paper addresses the second question directly and provides some evidence on the first.
 
 To estimate the effect of a small grade incentive for watching instructional videos on exam performance, we conducted a field experiment in an undergraduate intermediate microeconomics course (Micro A) at a large, highly selective public research university over two academic years (2018 and 2019).
@@ -75,7 +76,7 @@ Videos have a marginal financial cost near zero and can be accessed anywhere, wh
 
 Our sample consists of nearly 400 students who scored below the median on the first midterm exam.
 These students have revealed, through their first exam performance, that their current approach to studying may not be working well.
-We randomly assigned half of these students an incentive that reallocated 4 percent of their course grade from the already-completed first midterm to a forward-looking video-watching requirement: watch at least 40 of 48 eligible videos before the final exam.
+We randomly assigned half of these students an incentive that reallocated 4 percent of their course grade from the already-completed first midterm to a forward-looking requirement to watch at least 40 of 48 eligible videos before the final exam.
 Students in the control group faced no such reallocation, although the IMVH was freely available to all students throughout the course.
 The grade-weights on the second midterm and final exam are the same across treatment arms and are our primary outcome measures.
 
@@ -100,7 +101,7 @@ Point estimates for Micro B exam scores are near zero for the midterms and posit
 Our study makes several contributions.
 First, we add to the causal evidence on the effects of incentivizing the adoption of video-based learning resources in higher education.
 Unlike most prior studies, our design randomly assigns a grade incentive, allowing us to estimate the causal effect of the incentive on exam performance.
-We also use treatment assignment as an instrument for video watching to estimate per-hour effects, though these estimates require stronger assumptions that we discuss in the ``\nameref{subsubsec:LATE}'' section.
+We also use treatment assignment as an instrument for video watching to estimate per-hour effects.
 A large interdisciplinary literature examines video-based learning in higher education.
 A recent meta-analysis finds an average effect size (Hedges' g) of 0.88 across randomized studies of supplemental video interventions \parencite{noetel2021}.
 This estimate likely overstates the true effect of videos as most contributing studies do not hold total instructional time constant across treatment arms, with treated students getting additional instruction time through videos while control students receive no additional instruction.
@@ -114,14 +115,19 @@ However, student fixed effects are unlikely to recover causal effects given subs
 Three recent studies use stronger research designs.
 \textcite{exposito2020} randomly assign macroeconomics students, after the course ended, to either one week of access to short instructional video clips or two review lectures on the same material, and find that the video group was 32.7 percentage points more likely to pass a short test that did not count toward their course grade.
 \textcite{artz2022live} conduct a within-class RCT in which students are randomly assigned to watch a recorded lecture on one of two topics while being excluded from the corresponding live lecture, with assignment reversed across topics.
-They find positive effects of watching recorded lectures for one of the topics.
-While isolating the format effect as in \textcite{artz2022live} and \textcite{exposito2020} informs how students should allocate time across study methods, the more immediate question for instructors is whether encouraging students to use a video resource improves learning, inclusive of any change in total study time that such encouragement induces.
-Our design answers this latter question directly.
-\textcite{aflsm2024} randomly assign access to two topic-specific modules containing videos, quizzes, and summaries, and estimate that access increases exam question performance by 0.14 standard deviations using student and question fixed effects.
-Relative to these designs, our study incentivizes engagement rather than providing access, generating exogenous variation in sustained video watching over the course rather than access to specific topics.
+They find that students assigned to the recorded lecture scored higher on the more difficult topic and lower on the easier one.
+\textcite{aflsm2024} randomly assign each student access to two of four supplemental modules, each covering a single topic and containing videos, quizzes, and summaries.
+They estimate that access increases performance on the related exam questions by 0.14 standard deviations, comparing each student's performance across questions.
+Our study differs from these in the question it asks and in its scope.
+\textcite{artz2022live} and \textcite{exposito2020} compare videos with live instruction, which isolates the effect of format and informs how students should allocate time across study methods.
+\textcite{aflsm2024} are closer to our setting in that videos supplement regular instruction, but they randomize which two of four supplemental modules each student can access.
+The more immediate question for instructors, when videos are already available, is whether encouraging students to use them improves learning, including any change in total study time that the encouragement induces.
+Our design answers this question directly.
+In our experiment, all students had access to the videos and we randomly assigned a grade incentive to watch them.
+This encouragement design generates exogenous variation in how much students watch videos over the rest of the course, whereas each of these three studies covers a limited amount of material (a single macroeconomic model, a single lecture, or two single-topic modules).
 
 Second, we contribute to the research on how grade incentives affect student study behavior.\footnote{See \textcite{sw2020} for a review of nonmonetary incentives, including grade weights, in higher education.}
-A 4 percent grade weight was sufficient to generate a large and lasting behavioral response among below-median students.
+A 4 percent grade weight was sufficient to generate a large behavioral response among below-median students, and that response may have persisted into the next course.
 This contrasts with evidence that behavioral nudges, such as reminders, goal-setting, and coaching, tend to have small effects on college students' study behavior and use of academic supports \parencite{oppp2019, pmlg2026, pw2024}.
 Our results are consistent with \textcite{afg2026}, who find a similarly large behavioral response to an 8 percent grade-weight incentive for out-of-class quizzes in the same course in the academic year prior to our experiment.
 
@@ -131,7 +137,8 @@ When they randomly provide some students with information on the association bet
 Our evidence is indirect.
 In the ``\nameref{sec:models}'' section, we consider three models of student behavior, a neoclassical model with complete information, a behavioral/procrastination model, and an imperfect information model, and examine testable implications that distinguish them.
 Both the neoclassical and procrastination models predict that students will bunch at the incentive threshold and revert to baseline in subsequent courses when the incentive is removed.
-We find patterns inconsistent with these predictions: treated students watched videos beyond the incentive threshold, and there is suggestive evidence that treated students continued watching more videos in a subsequent course with no direct grade incentive.
+We find patterns inconsistent with these predictions.
+Treated students watched videos beyond the incentive threshold, and there is suggestive evidence that treated students continued watching more videos in a subsequent course with no direct grade incentive.
 Our results are consistent with treatment causing students to learn that watching videos is an effective study strategy, although we cannot fully rule out habit formation.
 
 The rest of the paper is organized as follows.
@@ -177,7 +184,7 @@ Students below the age of 18 at the start of the course as well as students enro
 }
 Ultimately, four students under 18, five extension students, and seven students who opted out were removed from the analysis dataset, leaving a sample of 850 students.
 
-There are two unique demographic features of the class worth noting.
+There are two demographic features of the class worth noting.
 First, many non-economics majors take the class to either satisfy general education requirements or to explore majoring in economics.
 As many students in the experiment are on the margin of majoring in economics, an important outcome is the likelihood the student takes Micro B.
 Second, about 37 percent of the class is transfer students.
@@ -191,7 +198,7 @@ The videos were designed as a complement to both lectures and the course textboo
 Each topic typically has two videos, one with the graphical and verbal intuition and the other with the formal algebraic definitions and proofs, identified by having (Calculus) at the end of the video title.
 
 The videos were created by six UC San Diego faculty members with professional videographer and production support.
-Many videos utilize the ``learning glass,'' where instructors write with neon markers on a large sheet of glass that has lights embedded along the glass edge to make the colors pop.
+Many videos use the ``learning glass,'' where instructors write with neon markers on a large sheet of glass that has lights embedded along the glass edge to make the colors pop.
 The remaining videos feature faculty superimposed in front of slides that are written on during the presentation.
 Videos are closed captioned and the captions were checked for accuracy by graduate students.
 The IMVH was designed to help students find material quickly and so (a) videos can be accessed either via the table of contents or the index (b) for each video, the web interface includes time stamps for each concept covered, and (c) while watching the video, captions are searchable which allows students to jump to the searched-for word in the video.
@@ -257,7 +264,7 @@ Other students, we suspect, play videos in the background without absorbing much
 Exploring the intensive margin of video watching remains an area for future research that will benefit from new technologies that can quantify video engagement including interactive content embedded in videos, eye-tracking devices, and more.
 
 We helped students keep track of their progress toward 40 videos by periodically updating the online gradebook with counts determined from the IMVH data.
-Although most students followed instructions to watch videos completely and sequentially,\footnote{About 90 percent of video openings were followed by enough time for the video to have been watched in full at twice normal speed before the student opened another (Appendix Table~\ref{tab:firststage_credit}).} some did not: 30 \textit{Incentive} students (15 percent) opened ten or more videos within ten minutes, and one student opened 40.
+Although most students followed instructions to watch videos completely and sequentially,\footnote{About 90 percent of video openings were followed by enough time for the video to have been watched in full at twice normal speed before the student opened another.} some did not: 30 \textit{Incentive} students (15 percent) opened ten or more videos within ten minutes, and one student opened 40.
 We manually adjusted their video counts in the gradebook and emailed a reminder of the requirements for videos to count toward the grade incentive.\footnote{Although additional email communication as a result of treatment could violate the exclusion restriction, the reminder went to 15 percent of the \textit{Incentive} students and concerned only how videos are counted, so it is unlikely to have much (if any) influence on our results.}
 Though it is doubtful these strategic students gained much from quickly opening so many videos, to maintain interpretability of our results, we do \textit{not} remove these clicks from our video count measures.\footnote{Our causal effects are per ``links opened'' rather than per ``links opened subject to certain qualifying conditions.''
 	The cost of this interpretability is likely downward bias on our causal effect estimates.
@@ -406,7 +413,8 @@ When $x_i$ is continuous (e.g., pretreatment videos) $\beta_2$ represents the ch
 We include in $X_i$ dummies for year and the demographic characteristic of interest as well as first midterm score.
 Given our sample sizes, we are underpowered to detect reasonable effect sizes after adjusting for multiplicity.
 We therefore focus on subgroups we hypothesized \textit{ex ante} may have treatment heterogeneity: our blocking variables (year and midterm 1 score), pretreatment video watching, transfer status, gender, and ethnicity.
-Pretreatment video watching may predict heterogeneity in either direction: students with more experience may benefit more from videos, but they may also watch many videos even without the incentive, leaving less room for treatment to shift behavior.
+Pretreatment video watching may predict heterogeneity in either direction.
+Students with more experience watching videos may benefit more from them, but they may also watch many even without the incentive, leaving less room for treatment to shift behavior.
 Transfer students are in their first term at a four-year university and may not have optimized their study practices.
 Achievement gaps by race, ethnicity, and gender are well documented at the university level~\parencite{bcm2009}, so we examine whether the grade incentive narrows or widens them.
 
@@ -453,7 +461,7 @@ The second midterm F-statistic is above conventional thresholds but is not overw
 These are similar to the 2SLS confidence intervals in Table~\ref{tab:secondstage_table}.
 Figure~\ref{fig:combo_cdf} shows that the gap between treatment and control distributions is positive at every level of video watching by the final exam, with the difference most pronounced near the 40-video threshold and diminishing thereafter.
 Figure~\ref{fig:timeseries} confirms that video watching was similar across arms before treatment and diverged sharply afterward.
-Taken together, these results establish that assignment to the \textit{Incentive} arm was effective in inducing additional video watching, providing the variation that underlies both our ITT and LATE estimates.
+These results establish that assignment to the \textit{Incentive} arm was effective in inducing additional video watching, providing the variation that underlies both our ITT and LATE estimates.
 
 \insertplaceholder{table \ref{tab:firststage_table}}
 
@@ -503,8 +511,11 @@ In Table~\ref{tab:spillover_studying}, we estimate the effect of treatment on cl
 We find no statistically significant effects on any of these margins.
 Point estimates for class attendance and tutoring visits are near zero, and discussion board activity is directionally positive.
 We do not observe all study methods, for example reading the textbook or doing problem sets, and so cannot rule out substitution along these unobserved margins.
-However, the evidence taken together is consistent with treatment having increased total study time: treatment did not reduce the study activities we observe within Micro A, nor did it affect students' broader course-taking behavior or performance in courses taken in the same quarter.
-Since watching videos takes time, the additional hours must have come at least in part from non-academic activities such as leisure or time in the labor market.
+We think such substitution is unlikely.
+Treatment did not reduce any of the three study activities we measure, and we see no reason it would reduce unobserved study methods when it did not reduce observed ones.
+Nor did treatment affect students' broader course-taking behavior or performance in courses taken in the same quarter.
+The evidence taken together is consistent with treatment having increased total study time.
+The additional hours spent watching videos likely came at least in part from non-academic activities such as leisure or time in the labor market.
 
 \insertplaceholder{table \ref{tab:spillover_studying}}
 
@@ -656,12 +667,12 @@ A pre- and post-treatment time-use survey would provide direct evidence on this 
 \section{Conclusion} \label{sec:conclusion}
 
 We conduct a within-class field experiment to estimate the effect of introducing a small grade incentive for watching instructional videos on exam performance.
-The grade incentive for video-watching was obtained by reducing the grade weight on the already-completed first midterm.
+The grade incentive for video watching was obtained by reducing the grade weight on the already-completed first midterm.
 Assigning four percent of the course grade to watching videos motivated below-median students to watch 63 percent more unique videos by the final exam.
 The incentive raised their second midterm and final exam scores by approximately 0.18 standard deviations.
 Using treatment assignment as an instrument for video watching, we estimate that each incentive-induced hour of unique video content is associated with a 0.16 to 0.18 standard deviation increase in second midterm scores.
 This is our preferred LATE estimate, as it is less attenuated by the binge-watching that likely compressed final exam LATEs.
-We find no evidence that treatment reduced engagement with other observed study methods or harmed performance in concurrent courses, consistent with the incentive increasing total study time rather than reallocating it.
+We find no evidence that treatment reduced engagement with other observed study methods or harmed performance in concurrent courses, which suggests the incentive increased total study time rather than reallocating it.
 Our LATE estimates therefore likely capture the combined effect of video watching and additional study time.
 Treatment students were 7 to 8 percentage points less likely to enroll in the subsequent course the following term, but this difference is not statistically significant.
 
@@ -669,7 +680,7 @@ We find patterns consistent with an imperfect information model of learning.
 Treated students frequently watched more than the 40 videos required to earn the grade incentive.
 Among those who enrolled in the next course in the sequence the following quarter, there is suggestive evidence that treated students continued watching videos at higher rates than control students even though no grade incentive was offered, consistent with treated students learning that watching videos is an effective way to study.
 
-A prior experiment incentivizing out-of-class quizzes in the same course \parencite{afg2026} found a similar ITT effect on the final exam, consistent with learning gains coming primarily from increased study time rather than the specific activity.
+A prior experiment incentivizing out-of-class quizzes in the same course \parencite{afg2026} found a similar ITT effect on the final exam, as we would expect if learning gains come primarily from increased study time rather than the specific activity.
 Our findings suggest that small grade incentives can counteract students' underestimation of the returns to studying and may generate lasting behavioral change.
 
 % *****************************************************************
