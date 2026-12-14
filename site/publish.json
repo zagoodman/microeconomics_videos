@@ -1,0 +1,16 @@
+{
+  "site_url": "https://zagoodman.github.io/microeconomics_videos/",
+  "title": "The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics",
+  "authors": [
+    {"name": "Melissa Famulari", "orcid": "0009-0000-0805-0625", "affiliation": "University of California, San Diego"},
+    {"name": "Zachary A. Goodman", "orcid": "0009-0004-8368-9145", "affiliation": "University of California, San Diego"}
+  ],
+  "journal": "Journal of Economic Education",
+  "publication_date": "2026",
+  "doi": "",
+  "pdf": "tex/paper/video_experiment.pdf",
+  "image": "figures/combo_cdf.png",
+  "keywords": ["field experiment", "grade incentives", "instructional videos", "intermediate microeconomics", "study behavior"],
+  "repo_url": "https://github.com/zagoodman/microeconomics_videos",
+  "google_site_verification": ""
+}
