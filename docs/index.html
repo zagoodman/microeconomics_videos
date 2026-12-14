@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="We estimate the effect of the IMVH on exam performance using a field experiment with about 400 students.">
+<link rel="canonical" href="https://zagoodman.github.io/microeconomics_videos/">
+<meta name="citation_title" content="The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics">
+<meta name="citation_author" content="Melissa Famulari">
+<meta name="citation_author" content="Zachary A. Goodman">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_journal_title" content="Journal of Economic Education">
+<meta name="citation_pdf_url" content="https://zagoodman.github.io/microeconomics_videos/paper.pdf">
+<meta name="citation_keywords" content="field experiment; grade incentives; instructional videos; intermediate microeconomics; study behavior">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics">
+<meta property="og:description" content="We estimate the effect of the IMVH on exam performance using a field experiment with about 400 students.">
+<meta property="og:url" content="https://zagoodman.github.io/microeconomics_videos/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://zagoodman.github.io/microeconomics_videos/figures/combo_cdf.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics",
+ "name": "The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics",
+ "description": "We estimate the effect of the IMVH on exam performance using a field experiment with about 400 students.",
+ "url": "https://zagoodman.github.io/microeconomics_videos/",
+ "datePublished": "2026",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Melissa Famulari",
+   "sameAs": "https://orcid.org/0009-0000-0805-0625",
+   "affiliation": {
+    "@type": "Organization",
+    "name": "University of California, San Diego"
+   }
+  },
+  {
+   "@type": "Person",
+   "name": "Zachary A. Goodman",
+   "sameAs": "https://orcid.org/0009-0004-8368-9145",
+   "affiliation": {
+    "@type": "Organization",
+    "name": "University of California, San Diego"
+   }
+  }
+ ],
+ "isPartOf": {
+  "@type": "Periodical",
+  "name": "Journal of Economic Education"
+ },
+ "keywords": [
+  "field experiment",
+  "grade incentives",
+  "instructional videos",
+  "intermediate microeconomics",
+  "study behavior"
+ ],
+ "image": "https://zagoodman.github.io/microeconomics_videos/figures/combo_cdf.png",
+ "encoding": {
+  "@type": "MediaObject",
+  "contentUrl": "https://zagoodman.github.io/microeconomics_videos/paper.pdf",
+  "encodingFormat": "application/pdf"
+ },
+ "isBasedOn": {
+  "@type": "Dataset",
+  "name": "Replication files",
+  "url": "https://github.com/zagoodman/microeconomics_videos"
+ }
+}
+</script>
+<title>The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #1d1f21;
+  --muted: #5d6166;
+  --rule: #e5e7eb;
+  --paper: #ffffff;
+  --accent: #1f4e79;
+  --card: #ffffff;
+  --num-bg: rgba(31, 78, 121, 0.07);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.masthead, main, footer, .toc { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+.masthead { padding-top: 4rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--rule); }
+.kicker {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+h1 { font-size: 2.2rem; line-height: 1.15; font-weight: 600; margin: 0 0 0.6rem; letter-spacing: -0.01em; }
+.subtitle { font-size: 1.15rem; color: var(--muted); margin: 0 0 0.8rem; font-style: italic; }
+.byline { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); margin: 0; }
+.toc {
+  position: sticky; top: 0; z-index: 2;
+  display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem;
+  padding-top: 0.6rem; padding-bottom: 0.6rem;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 0.75rem;
+}
+.toc a { color: var(--muted); text-decoration: none; white-space: nowrap; }
+.toc a:hover { color: var(--accent); }
+main { padding-top: 1.5rem; padding-bottom: 3rem; }
+h2 { font-size: 1.45rem; font-weight: 600; margin: 2.8rem 0 0.6rem; scroll-margin-top: 6rem; }
+h3 { font-size: 1.1rem; font-style: italic; font-weight: 500; margin: 1.8rem 0 0.4rem; }
+p { margin: 0 0 1rem; hyphens: auto; }
+a { color: var(--accent); }
+ul, ol { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin-bottom: 0.5rem; }
+.num {
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+.ci { color: var(--muted); white-space: nowrap; }
+
+.num.has-ci { position: relative; cursor: help; border-bottom: 1px dotted var(--muted); }
+.num.has-ci:hover, .num.has-ci:focus { border-bottom-color: var(--accent); color: var(--accent); outline: none; }
+.num.has-ci:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ci-pop {
+  display: none; position: absolute; left: 50%; top: calc(100% + 0.35rem); transform: translateX(-50%); line-height: 1.3;
+  white-space: nowrap; z-index: 20; font-family: var(--sans); font-size: 0.72rem; font-weight: 400;
+  color: var(--ink); background: #fff; border: 1px solid var(--rule); border-radius: 4px;
+  padding: 0.25rem 0.5rem; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.ci-pop .num { border: 0; color: inherit; }
+.num.has-ci:hover .ci-pop, .num.has-ci:focus .ci-pop { display: block; }
+.num.missing { background: #f8d7da; color: #842029; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.8rem; margin: 1.6rem 0 2rem; }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 0.9rem 1rem; }
+.card-num { font-family: var(--sans); font-size: 1.9rem; font-weight: 600; line-height: 1.1; color: var(--accent); }
+.card-num .num { background: none; padding: 0; }
+.card-unit { font-size: 0.55em; font-weight: 500; color: var(--muted); }
+.cards-title { font-family: var(--sans); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 1.6rem 0 -0.9rem; }
+.card.has-ci { position: relative; cursor: help; }
+.card.has-ci:hover, .card.has-ci:focus { border-color: var(--accent); outline: none; }
+.card-pop {
+  display: none; position: absolute; left: 50%; transform: translateX(-50%); top: calc(100% + 0.35rem); line-height: 1.3; font-weight: 400; color: var(--ink);
+  white-space: nowrap; z-index: 10; font-family: var(--sans); font-size: 0.75rem;
+  background: var(--card); border: 1px solid var(--rule); border-radius: 4px; padding: 0.3rem 0.55rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.card-pop .num { background: none; padding: 0; }
+.card.has-ci:hover .card-pop, .card.has-ci:focus .card-pop { display: block; }
+.card-label { font-family: var(--sans); font-size: 0.78rem; line-height: 1.35; margin-top: 0.45rem; }
+figure { margin: 2rem -1rem; }
+figure img { width: 100%; height: auto; display: block; }
+figcaption { font-family: var(--sans); font-size: 0.78rem; line-height: 1.45; margin: 0.6rem 1rem 0; }
+figcaption .note { color: var(--muted); margin: 0.35rem 0 0; }
+.citebox { background: var(--card); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 0.8rem 1rem; margin: 1.2rem 0 1.6rem; }
+.citebox-label { font-family: var(--sans); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.35rem; }
+.citebox p { margin: 0; font-size: 0.92rem; user-select: all; }
+.forest { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.4rem; margin: 1.2rem 0 1.8rem; font-family: var(--sans); font-size: 0.78rem; }
+.forest-panel { position: relative; }
+figure.forest-fig { margin: 1.2rem 0 1.8rem; }
+figure.forest-fig .forest { margin: 0 0 0.4rem; }
+figure.forest-fig figcaption { margin: 0.6rem 0 0; }
+.fr-title { font-weight: 600; margin-bottom: 0.5rem; }
+.fr-grid { display: grid; grid-template-columns: auto 1fr; column-gap: 0.7rem; row-gap: 0.55rem; align-items: center; }
+.fr-label { white-space: nowrap; }
+.fr-track { position: relative; height: 1rem; cursor: help; }
+.fr-track:hover .fr-dot, .fr-track:focus .fr-dot { transform: translate(-50%, -50%) scale(1.3); }
+.fr-track:focus { outline: none; }
+.fr-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fr-pop {
+  display: none; position: absolute; top: calc(100% + 0.3rem); transform: translateX(-50%); z-index: 20;
+  white-space: nowrap; font-size: 0.72rem; color: var(--ink); background: #fff; border: 1px solid var(--rule);
+  border-radius: 4px; padding: 0.25rem 0.5rem; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.fr-pop .num { border: 0; }
+.fr-track:hover .fr-pop, .fr-track:focus .fr-pop { display: block; }
+.fr-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dotted var(--rule); }
+.fr-ci { position: absolute; top: calc(50% - 1px); height: 2px; background: var(--muted); }
+.fr-dot { position: absolute; top: 50%; width: 0.6rem; height: 0.6rem; border-radius: 50%; transform: translate(-50%, -50%); background: var(--card); border: 2px solid var(--muted); }
+.fr-ci.sig { background: var(--accent); }
+.fr-dot.sig { background: var(--accent); border-color: var(--accent); }
+.fr-axis { position: relative; height: 1.1rem; border-top: 1px solid var(--rule); margin-top: 0.1rem; }
+.fr-tick { position: absolute; top: 0.15rem; transform: translateX(-50%); color: var(--muted); font-size: 0.68rem; }
+.fr-tick::before { content: ""; position: absolute; left: 50%; top: -0.3rem; height: 0.2rem; border-left: 1px solid var(--rule); }
+.fr-z { position: absolute; top: -0.3rem; bottom: -0.3rem; border-left: 1px solid var(--ink); opacity: 0.5; }
+.btns { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1.2rem 0 1.6rem; }
+.btn {
+  display: inline-block; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; text-decoration: none;
+  color: var(--accent); border: 1.5px solid var(--accent); border-radius: 4px; padding: 0.55rem 1.1rem;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+.btn:hover, .btn:focus-visible { background: var(--accent); color: #fff; outline: none; }
+.tablewrap { overflow-x: auto; margin: 1.2rem 0 1.6rem; }
+
+@media (min-width: 601px) { .tablewrap { overflow: visible; } }
+table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+thead th { border-bottom: 2px solid var(--ink); font-weight: 600; }
+td .num { background: none; padding: 0; }
+
+details.fold { border-top: 1px solid var(--rule); }
+details.fold:last-of-type { border-bottom: 1px solid var(--rule); }
+details.fold + :not(details.fold) { margin-top: 1.5rem; }
+details.fold > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.85rem 2rem 0.85rem 0;
+  position: relative;
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after {
+  content: "";
+  position: absolute; right: 0.4rem; top: 50%;
+  width: 0.5rem; height: 0.5rem;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: translateY(-70%) rotate(45deg);
+  transition: transform 0.15s ease;
+}
+details.fold[open] > summary::after { transform: translateY(-30%) rotate(-135deg); }
+details.fold > summary:hover { color: var(--accent); }
+details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fold-body { padding: 0 0 1rem; font-size: 0.95rem; }
+.fold-body figure { margin: 1rem 0; }
+.fold-body figcaption { margin: 0.6rem 0 0; }
+details.numbers { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; font-family: var(--sans); font-size: 0.8rem; }
+details.numbers summary { cursor: pointer; color: var(--muted); }
+details.numbers table { font-size: 0.72rem; }
+code { font-size: 0.9em; }
+footer { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); padding-bottom: 3rem; }
+
+.cite { font-family: var(--sans); font-size: 0.68em; line-height: 0; vertical-align: super; margin-left: 0.05em; }
+.cite-sep { color: var(--muted); }
+.cite-ref { position: relative; color: var(--accent); cursor: help; padding: 0 0.08em; border-radius: 2px; }
+.cite-ref:hover, .cite-ref:focus { background: var(--num-bg); outline: none; }
+.cite-ref:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cite-ref.missing { color: #842029; background: #f8d7da; }
+.cite-pop {
+  display: none; position: absolute; z-index: 20; left: 50%; bottom: calc(100% + 0.45rem);
+  transform: translateX(-50%); width: min(24rem, 86vw); padding: 0.65rem 0.8rem;
+  background: #fff; color: var(--ink); border: 1px solid var(--rule); border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(17, 17, 17, 0.1); font-family: var(--sans); font-size: 0.74rem;
+  line-height: 1.45; font-weight: normal; text-align: left; white-space: normal; cursor: auto;
+}
+.cite-pop::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 0.6rem; } 
+.cite-pop b { display: block; margin-bottom: 0.2rem; }
+.cite-pop a { color: var(--accent); }
+.cite-jump { display: block; margin-top: 0.35rem; font-size: 0.68rem; }
+.cite-ref:hover .cite-pop, .cite-ref:focus .cite-pop, .cite-ref:focus-within .cite-pop { display: block; }
+ol.refs { font-family: var(--sans); font-size: 0.78rem; line-height: 1.5; padding-left: 1.6rem; }
+ol.refs li { margin: 0 0 0.5rem; padding: 0.1rem 0.3rem; border-radius: 4px; }
+ol.refs li:target { background: var(--num-bg); }
+ol.refs a { color: var(--accent); word-break: break-all; }
+
+.bands { margin: 1.6rem 0 1.8rem; font-family: var(--sans); font-size: 0.74rem; line-height: 1.4; }
+.band-marks, .band-bar, .band-ticks, .band-notes { position: relative; }
+.band-marks { height: 1.5rem; z-index: 2; }  
+
+.band-mark { position: absolute; top: calc(100% - 0.55rem); height: calc(0.55rem + 2rem); margin-left: -1px; border-left: 2px dashed var(--ink); }
+.band-mark span { position: absolute; bottom: 100%; left: 0; transform: translateX(-50%); white-space: nowrap; color: var(--muted); }
+
+.band-mark.on-cut { border-left: 0; top: calc(100% - 0.3rem); height: 0.3rem; width: 2px; background: var(--ink); }
+
+.band-mark.on-cut span { bottom: calc(100% + 0.25rem); }
+.band-mark.end span { left: auto; right: 0; transform: translateX(0.4rem); text-align: right; }
+.band-mark.start span { transform: translateX(-0.4rem); text-align: left; }
+
+.band-mark span { white-space: normal; width: max-content; max-width: 10rem; }
+.band-marks.tall { height: 2.6rem; }
+.band-bar { height: 2rem; }
+.band { position: absolute; top: 0; bottom: 0; background: var(--band, var(--accent)); display: flex; align-items: center; justify-content: center; }
+.band:first-of-type { border-radius: 4px 0 0 4px; }
+.band:last-of-type { border-radius: 0 4px 4px 0; }
+.band-label { color: #fff; font-weight: 600; white-space: nowrap; }
+.band-ticks { height: 1.55rem; }
+.band-tick { position: absolute; top: 0; width: 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+.band-tick i { position: absolute; top: 0; height: 0.3rem; width: 2px; margin-left: -1px; background: var(--ink); }
+.band-tick span { position: absolute; top: 0.4rem; left: 0; transform: translateX(-50%); white-space: nowrap; }
+.band-tick.mark { color: var(--muted); font-weight: 400; }
+.band-tick.mark i { background: var(--muted); }
+.band-notes { min-height: 4.5rem; }
+.band-note { position: absolute; top: 0; padding: 0 0.35rem; color: var(--muted); box-sizing: border-box; }
+.band-note b { display: none; }
+.band-range { display: none; }
+
+.hov { position: relative; }
+.pt { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; cursor: help; }
+.pt:hover, .pt:focus { outline: 1.5px solid var(--ink); outline-offset: 0; z-index: 5; }
+.pt-tip {
+  display: none; position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  width: max-content; max-width: 16rem; padding: 0.45rem 0.6rem; background: #fff; color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 6px 20px rgba(17, 17, 17, 0.1);
+  font-family: var(--sans); font-size: 0.72rem; line-height: 1.4; pointer-events: none;
+}
+.pt-tip b, .pt-tip span { display: block; }
+.pt-tip span { color: var(--muted); }
+.pt.r .pt-tip { left: auto; right: -4px; transform: none; }
+.pt.b .pt-tip { bottom: auto; top: calc(100% + 6px); }
+.pt:hover .pt-tip, .pt:focus .pt-tip { display: block; }
+@media (max-width: 600px) {
+  html { font-size: 16px; }
+  
+  .toc { position: static; }
+  h2 { scroll-margin-top: 1rem; }
+  
+  .band-label { font-size: 0.66rem; }
+  .band-notes { min-height: 0; margin-top: 0.4rem; }
+  .band-note { position: static; width: auto !important; padding: 0.25rem 0; border-top: 1px solid var(--rule); }
+  .band-note b { display: inline; color: var(--ink); margin-right: 0.4rem; }
+  .band-range { display: inline; margin-right: 0.4rem; font-variant-numeric: tabular-nums; }
+  .ci-pop { position: fixed; left: 4vw; right: 4vw; bottom: 1rem; top: auto; transform: none; white-space: normal; text-align: center; }
+  .pt .pt-tip, .pt.r .pt-tip, .pt.b .pt-tip {
+    position: fixed; left: 4vw; right: 4vw; top: auto; bottom: 1rem; width: auto; max-width: none; transform: none;
+  }
+  h1 { font-size: 1.8rem; }
+  figure { margin: 1.5rem 0; }
+  figcaption { margin: 0.6rem 0 0; }
+  
+  .cite-pop { position: fixed; left: 4vw; right: 4vw; bottom: 1rem; width: auto; transform: none; }
+  .cite-pop::after { display: none; }
+}
+
+.chart {
+  --s-incent: #257de0; --s-ctrl: #f47230; --s-above: #00b894; --s-diff: var(--ink);
+  padding: 0 1rem; font-family: var(--sans);
+}
+.chart.ready > img { display: none; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.74rem; color: var(--muted); margin-bottom: 0.4rem; }
+.chart-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.chart-grid { display: grid; gap: 0.9rem 16px; }
+.chart-panel { position: relative; min-width: 0; }
+.chart-title { font-size: 0.78rem; font-weight: 600; color: var(--ink); }
+.chart-ylabel { font-size: 0.7rem; color: var(--muted); margin-top: 0.1rem; }
+.chart-panel svg { display: block; overflow: visible; }
+.chart-panel svg:focus { outline: none; }
+.chart-panel svg:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.chart .gridline { stroke: var(--rule); stroke-width: 1; }
+.chart .zero, .chart .axis { stroke: #9ca3af; stroke-width: 1; }
+.chart .ref { stroke: #9ca3af; stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .tick, .chart .reflabel { font-size: 10px; fill: var(--muted); }
+.chart .xlabel { font-size: 11px; fill: var(--muted); }
+.chart .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart .band { opacity: 0.16; }
+.chart .hair { stroke: var(--ink); stroke-width: 1; opacity: 0.35; pointer-events: none; }
+.chart .dot { stroke: #fff; stroke-width: 2; pointer-events: none; }
+.chart-tip {
+  position: absolute; z-index: 5; pointer-events: none; white-space: nowrap;
+  background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: 0.4rem 0.55rem;
+  box-shadow: 0 6px 20px rgba(17, 17, 17, 0.1); font-size: 0.72rem; line-height: 1.5;
+}
+.chart-tip-head { color: var(--muted); margin-bottom: 0.15rem; }
+.chart-tip-row { display: flex; align-items: center; gap: 0.4rem; }
+.chart-tip-row b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.chart-tip-row span { color: var(--muted); }
+@media (max-width: 600px) { .chart { padding: 0; } }
+
+.chart-views { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin-bottom: 0.6rem; font-size: 0.74rem; }
+.chart-views span { color: var(--muted); margin-right: 0.2rem; }
+.chart-views button {
+  font: inherit; color: var(--muted); background: #fff; border: 1px solid var(--rule); border-radius: 999px;
+  padding: 0.15rem 0.65rem; cursor: pointer;
+}
+.chart-views button:hover { color: var(--ink); border-color: #9ca3af; }
+.chart-views button[aria-pressed="true"] { color: #fff; background: var(--ink); border-color: var(--ink); }
+.chart-views button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chart .span { fill: var(--rule); opacity: 0.45; }
+.chart .stem { stroke: #9ca3af; stroke-width: 1; }
+.chart .ring { fill: none; stroke: var(--ink); stroke-width: 1.5; pointer-events: none; }
+.chart-tip-title { color: var(--ink); font-weight: 600; white-space: normal; width: max-content; max-width: 15rem; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="kicker">Accepted, Journal of Economic Education</div>
+  <h1>Incentivizing Video Watching in Intermediate Microeconomics</h1>
+  <p class="subtitle">We estimate the effect of the <a href="https://economics.ucsd.edu/undergraduate-program/resources/video-handbooks/index.html">IMVH</a> on exam performance using a field experiment with about 400 students.</p>
+  <p class="byline"><a href="https://econweb.ucsd.edu/~mfamular/index.html">Melissa Famulari</a> and <a href="https://www.zgoodman.com">Zachary A. Goodman</a> · UC San Diego · December 2026</p>
+</header>
+<nav class="toc"><a href="#the-question">The question</a><a href="#the-experiment">The experiment</a><a href="#did-students-watch">Did students watch?</a><a href="#did-scores-rise">Did scores rise?</a><a href="#does-it-last">Does it last?</a><a href="#economic-models">Economic models</a><a href="#sensitivity-checks-and-extensions">Sensitivity checks and extensions</a><a href="#limitations-and-open-questions">Limitations and open questions</a><a href="#materials">Materials</a><a href="#references">References</a></nav>
+<main>
+<ul><li>We moved <span class="num">4</span> percent of the course grade off an exam students had already taken and tied it to watching instructional videos, for randomly assigned below-median students.</li><li>Students given the incentive watched <strong><span class="num">63</span> percent more unique videos</strong> than their control peers and scored <strong><span class="num">0.18</span> and <span class="num">0.17</span> standard deviations higher</strong> on midterm 2 and the final.</li><li>We see no drop in other observed studying or in other courses, and students kept watching more in the next course with no incentive.</li></ul>
+<p class="cards-title">Primary specification estimates</p><div class="cards"><div class="card has-ci" tabindex="0" aria-describedby="card-pop-1"><div class="card-num"><span class="num">63</span><span class="card-unit">%</span></div><span class="card-pop" id="card-pop-1" role="tooltip">95% CI <span class="num">55</span> to <span class="num">72</span>%</span><div class="card-label">more unique videos watched by the final</div></div><div class="card has-ci" tabindex="0" aria-describedby="card-pop-2"><div class="card-num"><span class="num">0.18</span><span class="card-unit"> SD</span></div><span class="card-pop" id="card-pop-2" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.35</span> SD</span><div class="card-label">effect on midterm 2 score</div></div><div class="card has-ci" tabindex="0" aria-describedby="card-pop-3"><div class="card-num"><span class="num">0.17</span><span class="card-unit"> SD</span></div><span class="card-pop" id="card-pop-3" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.35</span> SD</span><div class="card-label">effect on final exam score</div></div><div class="card has-ci" tabindex="0" aria-describedby="card-pop-4"><div class="card-num"><span class="num">0.16</span><span class="card-unit"> SD/hr</span></div><span class="card-pop" id="card-pop-4" role="tooltip">95% CI <span class="num">−0.01</span> to <span class="num">0.33</span> SD/hr</span><div class="card-label">midterm 2 gain per extra hour of video</div></div></div>
+<h2 id="the-question">The question</h2>
+<p>In economics, roughly 15 percent of students in principles and intermediate courses earn a D, an F or withdraw.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-5">1<span class="cite-pop" id="cite-pop-5" role="tooltip"><b>Emerson and McGoldrick (2023)</b> Emerson, Tisha LN, and KimMarie McGoldrick. 2023. “An investigation of unsuccessful performance and subsequent retake behavior in principles of economics.” <i>Southern Economic Journal</i> 89 (3): 986–1021. <a class="cite-jump" href="#ref-em2023">References ↓</a></span></span><span class="cite-sep">,</span><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-6">2<span class="cite-pop" id="cite-pop-6" role="tooltip"><b>Emerson and McGoldrick (2024)</b> Emerson, Tisha LN, and KimMarie McGoldrick. 2024. “Failure, withdrawals, and retakes in intermediate microeconomics.” <i>Journal of Economic Education</i> 55 (4): 333–349. <a class="cite-jump" href="#ref-em2024">References ↓</a></span></span></sup> Instructors offer plenty of study tools (e.g. textbooks, problem sets, videos), but two questions are hard to answer:</p>
+<ol><li>Which tools pay off per hour of effort?</li><li>Can an instructor help struggling students by pushing them toward a productive one?</li></ol>
+<p>We study one such tool: the Intermediate Microeconomics Video Handbook (<a href="https://economics.ucsd.edu/undergraduate-program/resources/video-handbooks/index.html">IMVH</a>), <span class="num">220</span> short, professionally produced videos meant as an audiovisual textbook. Videos have a marginal financial cost near zero and can be accessed anywhere, which makes them a potentially scalable and equitable complement to classroom instruction.</p>
+<details class="fold"><summary>How does this relate to prior work?</summary><div class="fold-body"><p>A meta-analysis of randomized studies finds an average effect of 0.88 (Hedges' g) for supplemental video,<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-7">3<span class="cite-pop" id="cite-pop-7" role="tooltip"><b>Noetel et al. (2021)</b> Noetel, Michael, Shantell Griffith, Oscar Delaney, Taren Sanders, Philip Parker, Borja del Pozo Cruz, and Chris Lonsdale. 2021. “Video improves learning in higher education: A systematic review.” <i>Review of Educational Research</i> 91 (2): 204–236. <a class="cite-jump" href="#ref-noetel2021">References ↓</a></span></span></sup> but most of those designs give treated students extra instruction and control students none. Recent studies with stronger designs compare videos with live lectures or randomize access to a few short modules.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-8">4<span class="cite-pop" id="cite-pop-8" role="tooltip"><b>Expósito et al. (2020)</b> Expósito, Alfonso, Javier Sánchez-Rivas, María P Gómez-Calero, and María P Pablo-Romero. 2020. “Examining the use of instructional video clips for teaching macroeconomics.” <i>Computers &amp; Education</i> 144: 103709. <a class="cite-jump" href="#ref-exposito2020">References ↓</a></span></span><span class="cite-sep">,</span><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-9">5<span class="cite-pop" id="cite-pop-9" role="tooltip"><b>Artz et al. (2022)</b> Artz, Benjamin, Marianne Johnson, Denise Robson, and Sarinda Siemers. 2022. “Live or lecture capture: Evidence from a classroom random control trial.” <i>International Review of Economics Education</i> 40: 100240. <a class="cite-jump" href="#ref-artz2022live">References ↓</a></span></span><span class="cite-sep">,</span><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-10">6<span class="cite-pop" id="cite-pop-10" role="tooltip"><b>Alcocer et al. (2024)</b> Alcocer, Marco, Leonardo Falabella, Alexandra Lange, Nicholas Smith, and Maureen Feeley. 2024. “Supplemental online resources improve data literacy education: Evidence from a social science methods course.” <i>PLOS ONE</i> 19 (12): e0315318. <a class="cite-jump" href="#ref-aflsm2024">References ↓</a></span></span></sup> Our question is different. Every student already had the videos. We randomized only the incentive to use them, over the rest of the course.</p></div></details>
+<h2 id="the-experiment">The experiment</h2>
+<ol><li>After the first midterm, we took every student at or below the median: <span class="num">430</span> students over two fall quarters at a large, selective public research university. Of these, <span class="num">395</span> took midterm 2 and <span class="num">374</span> took the final.</li><li>We paired them on first midterm score and randomly assigned one in each pair to <em>Incentive</em> and the other to <em>Control</em>.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-11">7<span class="cite-pop" id="cite-pop-11" role="tooltip"><b>Athey and Imbens (2017)</b> Athey, Susan, and Guido W Imbens. 2017. “The econometrics of randomized experiments.” <i>Handbook of economic field experiments</i> 1: 73–140. <a class="cite-jump" href="#ref-ai2017">References ↓</a></span></span></sup></li><li>Incentive students earned <span class="num">4</span> percentage points for watching at least <span class="num">40</span> of <span class="num">48</span> videos on new material. Those points came out of the already-graded first midterm, so midterm 2 and the final (our outcomes) carry the same weight in both arms.</li></ol>
+<div class="tablewrap"><table><thead><tr><th>Assessment</th><th>Incentive</th><th>Control</th></tr></thead><tbody><tr><td>Watch <span class="num">40</span>+ videos</td><td><strong>4%</strong></td><td><strong>0%</strong></td></tr><tr><td>Midterm 1 (already taken)</td><td><strong>18%</strong></td><td><strong>22%</strong></td></tr><tr><td>Midterm 2</td><td>22%</td><td>22%</td></tr><tr><td>Final exam</td><td>50%</td><td>50%</td></tr><tr><td>Math quiz</td><td>1%</td><td>1%</td></tr><tr><td>Best 5 of 6 quizzes</td><td>5%</td><td>5%</td></tr></tbody></table></div>
+<p>All students could watch any video at any time. Note that we measure "watching" as opening a video link, recorded by the IMVH software.</p>
+<h2 id="did-students-watch">Did students watch?</h2>
+<p>Yes. By midterm 2, Incentive students had watched <span class="num has-ci" tabindex="0" aria-describedby="ci-pop-12">7<span class="ci-pop" id="ci-pop-12" role="tooltip">95% CI <span class="num">4</span> to <span class="num">10</span></span></span> more unique videos than Control students, who averaged <span class="num">23</span>; by the final, the gap was <span class="num has-ci" tabindex="0" aria-describedby="ci-pop-13">22<span class="ci-pop" id="ci-pop-13" role="tooltip">95% CI <span class="num">19</span> to <span class="num">25</span></span></span> on a Control mean of <span class="num">34</span>.</p>
+<figure><div class="chart" role="group" aria-label="The incentive shifted the distribution of video watching"><img src="figures/combo_cdf.png" alt="The incentive shifted the distribution of video watching" loading="lazy"><script type="application/json" class="chart-data">{"series":{"incent":"Incentive","ctrl":"Control","diff":"Effect"},"cols":2,"panels":[{"title":"A. Before midterm 2","row":0,"col":0,"xlabel":"Unique videos","ylabel":"% watching \u2265X unique videos","x":[0,70],"y":[0,100],"ydec":0,"xdec":0,"ysuf":"%","layers":[{"type":"line","s":"incent","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0],"y":[100.0,97.0297,96.0396,94.0594,93.0693,91.0891,90.099,89.604,89.1089,87.1287,86.1386,85.6436,84.1584,82.1782,80.198,79.703,79.2079,78.2178,77.2277,75.2475,73.2673,71.7822,68.8119,65.8416,64.3564,62.8713,60.396,58.4158,55.4455,53.4653,52.4752,50.9901,47.5248,47.5248,46.0396,43.5644,41.5842,38.1188,36.6337,35.6436,31.6832,27.2277,24.2574,22.2772,20.297,18.3168,15.8416,13.8614,13.3663,11.3861,9.4059,8.4158,7.4257,5.4455,5.4455,3.9604,3.9604,3.9604,3.9604,3.4653,3.4653,2.9703,2.9703,1.9802,1.4851,0.9901,0.495,0.495,0.495,0.495,0.495]},{"type":"line","s":"ctrl","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0],"y":[100.0,88.0829,84.9741,82.9016,81.8653,81.3472,80.829,79.2746,79.2746,76.6839,73.5751,72.5389,72.5389,70.4663,68.9119,66.3212,64.2487,62.1762,59.0674,58.5492,57.513,57.513,56.4767,52.8497,51.2953,48.7047,45.0777,43.5233,43.0052,41.4508,39.3782,38.8601,37.8238,36.2694,33.1606,29.0155,25.9067,23.8342,22.2798,20.7254,18.1347,16.5803,13.4715,12.4352,10.8808,7.2539,6.2176,5.1813,3.6269,2.5907,2.0725,2.0725,2.0725,1.5544,0.5181,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{"type":"band","s":"diff","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0],"lo":[0.0,3.7981,5.3371,4.9097,4.7209,2.9691,2.338,3.2107,2.6635,2.8813,4.7074,5.1452,3.5365,3.3675,2.7295,4.6864,6.1596,7.1189,9.1058,7.5247,6.4633,4.9096,2.8379,3.3564,3.3746,4.4403,5.5587,5.1146,2.6294,2.211,3.3283,2.3678,-0.0314,1.5645,3.2963,5.1573,6.4669,5.2621,5.4649,6.1594,5.1179,2.5514,3.1413,2.4339,2.3224,4.5777,3.529,2.9659,4.3424,3.8624,2.8225,2.0082,1.2059,0.299,1.6299,1.264,1.264,1.264,1.264,0.9366,0.9366,0.6232,0.6232,0.054,-0.1872,-0.3788,-0.4753,-0.4753,-0.4753,-0.4753,-0.4753],"hi":[0.0,14.0955,16.7939,17.406,17.6871,16.5148,16.202,17.448,17.0051,18.0083,20.4196,21.0642,19.7026,20.0563,19.8427,22.077,23.7588,24.9644,27.215,25.8719,25.0455,23.6289,21.8324,22.6273,22.7476,23.8929,25.078,24.6705,22.2514,21.8181,22.8657,21.8922,19.4332,20.9462,22.4617,23.9403,24.888,23.3071,23.2428,23.677,21.979,18.7434,18.4305,17.2501,16.51,17.5482,15.719,14.3942,15.1363,13.7285,11.8443,10.6784,9.5005,7.4833,8.2249,6.6568,6.6568,6.6568,6.6568,5.994,5.994,5.3174,5.3174,3.9064,3.1575,2.359,1.4654,1.4654,1.4654,1.4654,1.4654],"hidden":true},{"type":"line","s":"diff","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0],"y":[0.0,8.9468,11.0655,11.1579,11.204,9.742,9.27,10.3293,9.8343,10.4448,12.5635,13.1047,11.6196,11.7119,11.2861,13.3817,14.9592,16.0417,18.1604,16.6983,15.7544,14.2692,12.3352,12.9918,13.0611,14.1666,15.3183,14.8925,12.4404,12.0146,13.097,12.13,9.7009,11.2553,12.879,14.5488,15.6774,14.2846,14.3539,14.9182,13.5485,10.6474,10.7859,9.842,9.4162,11.0629,9.624,8.68,9.7394,8.7955,7.3334,6.3433,5.3532,3.8911,4.9274,3.9604,3.9604,3.9604,3.9604,3.4653,3.4653,2.9703,2.9703,1.9802,1.4851,0.9901,0.495,0.495,0.495,0.495,0.495],"hidden":true,"dec":1,"suf":" pp"}]},{"title":"B. Before final exam","row":0,"col":1,"xlabel":"Unique videos","ylabel":"% watching \u2265X unique videos","x":[0,75],"y":[0,100],"ydec":0,"xdec":0,"ysuf":"%","layers":[{"type":"line","s":"incent","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0,71.0,72.0,73.0,74.0,75.0],"y":[100.0,100.0,100.0,100.0,100.0,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,99.4737,98.9474,98.9474,98.9474,97.8947,96.3158,94.7368,93.1579,92.6316,91.0526,87.8947,85.7895,80.5263,76.8421,73.1579,68.4211,61.5789,57.8947,56.8421,54.2105,51.5789,47.3684,38.9474,36.3158,33.1579,29.4737,20.5263,17.3684,12.1053,8.9474,7.3684,6.8421,6.8421,4.2105,3.1579,1.5789,0.5263,0.0,0.0]},{"type":"line","s":"ctrl","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0,71.0,72.0,73.0,74.0,75.0],"y":[100.0,94.5652,92.3913,90.2174,89.6739,89.6739,89.1304,88.0435,86.9565,85.3261,84.2391,84.2391,83.1522,82.0652,81.5217,79.3478,76.6304,75.5435,73.913,72.8261,71.7391,70.6522,70.6522,69.0217,68.4783,65.7609,63.587,63.587,62.5,61.9565,59.7826,58.1522,57.0652,55.4348,54.3478,53.8043,52.7174,52.1739,51.6304,50.0,47.2826,45.6522,42.9348,41.8478,38.587,36.9565,33.1522,30.4348,28.8043,26.6304,25.0,23.913,21.7391,20.1087,19.0217,16.8478,15.7609,13.0435,10.8696,8.6957,7.6087,6.5217,4.8913,4.3478,3.8043,2.7174,2.1739,1.6304,1.6304,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{"type":"band","s":"diff","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0,71.0,72.0,73.0,74.0,75.0],"lo":[0.0,2.1503,3.7674,5.4785,5.9174,5.272,5.7172,6.6176,7.53,8.9183,9.8556,9.8556,10.8015,11.7553,12.235,14.1709,16.626,17.6179,19.1157,20.1204,21.13,22.1441,22.1441,23.6736,24.1856,26.7611,28.8393,28.8393,29.8842,30.408,32.5125,34.1003,35.1633,36.7643,37.8359,38.373,39.4498,39.9894,39.932,41.5586,44.2865,44.7413,45.7232,45.0649,46.6527,47.7517,49.9582,49.3316,48.7494,45.3584,43.1513,40.4069,37.7582,32.4251,29.824,31.0907,29.5994,29.8997,28.0719,22.1894,20.8478,19.0303,17.3699,9.7062,7.4932,4.1747,2.1882,1.5857,1.1715,3.2426,1.3472,0.6646,-0.1984,-0.5053,0.0,0.0],"hi":[0.0,8.7193,11.45,14.0867,14.7348,14.3276,14.9693,16.2428,17.5043,19.3769,20.6135,20.6135,21.8415,23.0617,23.6689,26.0808,29.0605,30.2425,32.0056,33.1748,34.3391,35.4989,35.4989,37.2303,37.8052,40.6645,42.9341,42.9341,44.0632,44.6263,46.8696,48.5427,49.6537,51.3136,52.4158,52.9657,54.0628,54.6101,54.7019,56.3361,59.043,59.7438,61.0388,60.7131,62.4892,63.5984,65.8427,65.5883,65.2209,62.4334,60.5329,58.0828,55.6056,50.5154,47.922,48.8979,47.2999,47.1712,44.9258,38.3141,36.5664,34.2421,31.7948,22.6507,19.635,14.6011,11.3587,9.8902,9.2519,10.4417,7.0739,5.6512,3.3563,1.5579,0.0,0.0],"hidden":true},{"type":"line","s":"diff","x":[0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0,55.0,56.0,57.0,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0,66.0,67.0,68.0,69.0,70.0,71.0,72.0,73.0,74.0,75.0],"y":[0.0,5.4348,7.6087,9.7826,10.3261,9.7998,10.3432,11.4302,12.5172,14.1476,15.2346,15.2346,16.3215,17.4085,17.9519,20.1259,22.8432,23.9302,25.5606,26.6476,27.7346,28.8215,28.8215,30.4519,30.9954,33.7128,35.8867,35.8867,36.9737,37.5172,39.6911,41.3215,42.4085,44.0389,45.1259,45.6693,46.7563,47.2998,47.3169,48.9474,51.6648,52.2426,53.381,52.889,54.5709,55.6751,57.9005,57.46,56.9851,53.8959,51.8421,49.2449,46.6819,41.4703,38.873,39.9943,38.4497,38.5355,36.4989,30.2517,28.7071,26.6362,24.5824,16.1785,13.5641,9.3879,6.7735,5.738,5.2117,6.8421,4.2105,3.1579,1.5789,0.5263,0.0,0.0],"hidden":true,"dec":1,"suf":" pp"}]}]}</script></div><figcaption><b>Figure 1.</b> The incentive shifted the distribution of video watching<p class="note">Percent of each arm watching at least <em>X</em> unique videos, among exam takers.</p></figcaption></figure>
+<details class="fold"><summary>When did students watch?</summary><div class="fold-body"><figure><div class="chart" role="group" aria-label="Watching was the same before assignment and diverged after"><img src="figures/tscombo.png" alt="Watching was the same before assignment and diverged after" loading="lazy"><script type="application/json" class="chart-data">{"series":{"incent":"Incentive","ctrl":"Control","above":"Above median"},"cols":1,"panels":[{"title":"A. Videos watched per week","row":0,"col":0,"xlabel":"Weeks since experiment began","ylabel":"Videos","x":[-4,7],"y":[0,null],"ydec":1,"xdec":0,"vlines":[{"x":-1,"label":"Midterm 1"},{"x":3,"label":"Midterm 2"},{"x":6,"label":"Final"}],"xticks":[-4,-3,-2,-1,0,1,2,3,4,5,6,7],"layers":[{"type":"line","s":"incent","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.4053,2.3737,3.9789,4.9737,3.7684,7.8632,10.9632,11.1421,4.8947,11.5211,30.9211,0.0]},{"type":"line","s":"ctrl","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.3098,1.7609,3.9891,5.0489,3.7011,4.3967,7.0435,7.538,1.9674,5.1522,12.1848,0.0217]},{"type":"line","s":"above","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.7084,3.1783,4.441,3.7181,2.4602,4.4313,5.6313,7.4675,1.4892,4.2458,10.294,0.0072]}]},{"title":"B. Unique videos watched per week","row":1,"col":0,"xlabel":"Weeks since experiment began","ylabel":"Unique videos","x":[-4,7],"y":[0,null],"ydec":1,"xdec":0,"vlines":[{"x":-1,"label":"Midterm 1"},{"x":3,"label":"Midterm 2"},{"x":6,"label":"Final"}],"xticks":[-4,-3,-2,-1,0,1,2,3,4,5,6,7],"layers":[{"type":"line","s":"incent","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.3474,1.9263,3.1579,3.1947,2.7579,5.6368,7.2158,6.1737,3.2105,6.7737,15.3526,0.0]},{"type":"line","s":"ctrl","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.2609,1.4783,3.0109,3.4076,2.413,3.2826,4.9022,4.3859,1.2989,3.2337,6.2772,0.0109]},{"type":"line","s":"above","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.6554,2.5542,3.3807,2.2964,1.9663,3.3181,3.9277,4.3831,1.0554,2.947,4.9831,0.0]}]},{"title":"C. Time spent watching per week","row":2,"col":0,"xlabel":"Weeks since experiment began","ylabel":"Hours","x":[-4,7],"y":[0,null],"ydec":2,"xdec":0,"vlines":[{"x":-1,"label":"Midterm 1"},{"x":3,"label":"Midterm 2"},{"x":6,"label":"Final"}],"xticks":[-4,-3,-2,-1,0,1,2,3,4,5,6,7],"layers":[{"type":"line","s":"incent","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.0739,0.3482,0.7382,1.0233,0.724,1.3306,1.7964,1.7401,0.7699,1.8524,4.9112,0.0]},{"type":"line","s":"ctrl","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.0625,0.2607,0.6813,1.057,0.7121,0.765,1.1071,1.1998,0.3031,0.8284,1.9529,0.004]},{"type":"line","s":"above","x":[-4.0,-3.0,-2.0,-1.0,0.0,1.0,2.0,3.0,4.0,5.0,6.0,7.0],"y":[0.1175,0.4879,0.8076,0.8233,0.4533,0.7638,0.8875,1.1766,0.2293,0.6798,1.621,0.0013]}]}]}</script></div><figcaption><b>Figure 2.</b> Watching was the same before assignment and diverged after<p class="note">Students who took the final. Vertical lines mark the weeks of midterm 1, midterm 2 and the final.</p></figcaption></figure></div></details>
+<h2 id="did-scores-rise">Did scores rise?</h2>
+<p>Yes, by about the same amount on both exams.</p>
+<div class="tablewrap"><table><thead><tr><th></th><th>Midterm 2</th><th>Final exam</th></tr></thead><tbody><tr><td>Extra unique videos</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-14">7<span class="ci-pop" id="ci-pop-14" role="tooltip">95% CI <span class="num">4</span> to <span class="num">10</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-15">22<span class="ci-pop" id="ci-pop-15" role="tooltip">95% CI <span class="num">19</span> to <span class="num">25</span></span></span></td></tr><tr><td>Extra hours of unique video</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-16">1.1<span class="ci-pop" id="ci-pop-16" role="tooltip">95% CI <span class="num">0.6</span> to <span class="num">1.6</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-17">3.4<span class="ci-pop" id="ci-pop-17" role="tooltip">95% CI <span class="num">2.9</span> to <span class="num">3.9</span></span></span></td></tr><tr><td>Effect of incentive on score (SD)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-18">0.18<span class="ci-pop" id="ci-pop-18" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.35</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-19">0.17<span class="ci-pop" id="ci-pop-19" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.35</span></span></span></td></tr><tr><td>Gain per hour of unique video (SD)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-20">0.16<span class="ci-pop" id="ci-pop-20" role="tooltip">95% CI <span class="num">−0.01</span> to <span class="num">0.33</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-21">0.05<span class="ci-pop" id="ci-pop-21" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.10</span></span></span></td></tr></tbody></table></div>
+<p>The effect of the incentive is our main estimate, what an instructor gets from adopting the same rule. The per-hour effect is a two-stage least squares (2SLS) estimate that divides it by the extra hours watched, which needs stronger assumptions.</p>
+<h2 id="does-it-last">Does it last?</h2>
+<p>Students moved on to the next course in the sequence, Micro B, with access to the videos but no incentive to watch. Two things happened.</p>
+<ol><li>Those who continued watched more (table below).</li><li>Fewer treated students continued. Among Micro A completers, the incentive lowered Micro B enrollment by <span class="num">7</span> to <span class="num">8</span> percentage points from a Control rate of <span class="num">61</span> percent, not statistically significant. One explanation: we curved Incentive students' letter grades to match Control, so their extra effort and higher scores could not raise their grades.</li></ol>
+<p>Since enrollment differs by arm, we estimate the Micro B effects three ways.</p>
+<div class="tablewrap"><table><thead><tr><th>Micro B outcome</th><th>Selected sample (PDS)</th><th>Generalized Lee bounds</th><th>Reweighted (IPW)</th></tr></thead><tbody><tr><td>Unique videos</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-22">8<span class="ci-pop" id="ci-pop-22" role="tooltip">95% CI <span class="num">3</span> to <span class="num">14</span></span></span></td><td><span class="num">1</span> to <span class="num">16</span> (CI <span class="num">−6</span> to <span class="num">23</span>)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-23">12<span class="ci-pop" id="ci-pop-23" role="tooltip">95% CI <span class="num">5</span> to <span class="num">18</span></span></span></td></tr><tr><td>Hours of unique video</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-24">1.3<span class="ci-pop" id="ci-pop-24" role="tooltip">95% CI <span class="num">0.4</span> to <span class="num">2.1</span></span></span></td><td><span class="num">0.2</span> to <span class="num">2.5</span> (CI <span class="num">−0.8</span> to <span class="num">3.6</span>)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-25">1.8<span class="ci-pop" id="ci-pop-25" role="tooltip">95% CI <span class="num">0.8</span> to <span class="num">2.7</span></span></span></td></tr><tr><td>Final exam score (SD)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-26">0.12<span class="ci-pop" id="ci-pop-26" role="tooltip">95% CI <span class="num">−0.15</span> to <span class="num">0.38</span></span></span></td><td><span class="num">−0.43</span> to <span class="num">0.60</span> (CI <span class="num">−0.79</span> to <span class="num">0.94</span>)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-27">0.12<span class="ci-pop" id="ci-pop-27" role="tooltip">95% CI <span class="num">−0.18</span> to <span class="num">0.41</span></span></span></td></tr></tbody></table></div>
+<p>Control means: <span class="num">20</span> unique videos and <span class="num">2.9</span> hours. The PDS and IPW estimates for watching are significant, but the generalized Lee bound confidence intervals<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-28">8<span class="cite-pop" id="cite-pop-28" role="tooltip"><b>Semenova (2025)</b> Semenova, Vira. 2025. “Generalized Lee bounds.” <i>Journal of Econometrics</i> 251: 105780. <a class="cite-jump" href="#ref-semenova2025">References ↓</a></span></span></sup> include zero, so we read persistence as suggestive. Micro B exam effects are near zero for the midterms and positive but imprecise for the final.</p>
+<h2 id="economic-models">Economic models</h2>
+<p>We compare three models of how students study.</p>
+<ol><li><em>Neoclassical</em>: students allocate time optimally, and the incentive distorts this allocation.</li><li><em>Procrastination</em>: students plan to study and then don't; the incentive helps them follow through.</li><li><em>Imperfect information</em>: students don't know how well videos work until they try them.</li></ol>
+<div class="tablewrap"><table><thead><tr><th>Prediction</th><th><em>Neoclassical</em></th><th><em>Procrastination</em></th><th><em>Imperfect information</em></th></tr></thead><tbody><tr><td>Bunch at <span class="num">40</span> videos</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>Video use in the next course</td><td>Back to baseline</td><td>Back to baseline</td><td>Above baseline</td></tr></tbody></table></div>
+<figure><div class="chart" role="group" aria-label="Few students stopped at the threshold"><img src="figures/hist_v_incent.png" alt="Few students stopped at the threshold" loading="lazy"><script type="application/json" class="chart-data">{"series":{"ctrl":"Control","incent":"Incentive"},"cols":1,"panels":[{"title":"A. Control","row":0,"col":0,"xlabel":"Incentive-eligible unique videos watched","ylabel":"Students","x":[-0.5,48.5],"y":[0,null],"ydec":0,"xdec":0,"xticks":[0,10,20,30,40,48],"vlines":[{"x":39.5,"label":""}],"layers":[{"type":"bars","s":"ctrl","x":[-0.5,0.5,1.5,2.5,3.5,4.5,5.5,6.5,7.5,8.5,9.5,10.5,11.5,12.5,13.5,14.5,15.5,16.5,17.5,18.5,19.5,20.5,21.5,22.5,23.5,24.5,25.5,26.5,27.5,28.5,29.5,30.5,31.5,32.5,33.5,34.5,35.5,36.5,37.5,38.5,39.5,40.5,41.5,42.5,43.5,44.5,45.5,46.5,47.5],"w":1,"y":[15.0,4.0,7.0,4.0,2.0,1.0,4.0,2.0,3.0,0.0,3.0,1.0,4.0,2.0,4.0,4.0,3.0,0.0,5.0,5.0,4.0,1.0,4.0,3.0,3.0,7.0,1.0,2.0,6.0,5.0,5.0,4.0,9.0,4.0,7.0,9.0,3.0,2.0,5.0,6.0,2.0,5.0,4.0,2.0,3.0,4.0,0.0,0.0,1.0]}]},{"title":"B. Incentive","row":1,"col":0,"xlabel":"Incentive-eligible unique videos watched","ylabel":"Students","x":[-0.5,48.5],"y":[0,null],"ydec":0,"xdec":0,"xticks":[0,10,20,30,40,48],"vlines":[{"x":39.5,"label":""}],"layers":[{"type":"bars","s":"incent","x":[-0.5,0.5,1.5,2.5,3.5,4.5,5.5,6.5,7.5,8.5,9.5,10.5,11.5,12.5,13.5,14.5,15.5,16.5,17.5,18.5,19.5,20.5,21.5,22.5,23.5,24.5,25.5,26.5,27.5,28.5,29.5,30.5,31.5,32.5,33.5,34.5,35.5,36.5,37.5,38.5,39.5,40.5,41.5,42.5,43.5,44.5,45.5,46.5,47.5],"w":1,"y":[1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,3.0,2.0,1.0,1.0,0.0,2.0,4.0,10.0,7.0,10.0,16.0,26.0,28.0,14.0,18.0,43.0]}]}]}</script></div><figcaption><b>Figure 3.</b> Few students stopped at the threshold<p class="note">Videos counted toward the incentive, students who took the final. The vertical line marks the <span class="num">40</span>-video requirement.</p></figcaption></figure>
+<p>The data are most consistent with the <em>imperfect information</em> model: only <span class="num">9</span> percent of Incentive students stopped at <span class="num">40</span> or 41 videos, and treated students watched more in Micro B with no incentive, consistent with direct evidence that students underestimate the returns to studying.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-29">9<span class="cite-pop" id="cite-pop-29" role="tooltip"><b>Rury and Carrell (2023)</b> Rury, Derek, and Scott E Carrell. 2023. “Knowing what it takes: The effect of information about returns to studying on study effort and achievement.” <i>Economics of Education Review</i> 94: 102400. <a class="cite-jump" href="#ref-rc2023">References ↓</a></span></span></sup> Overshooting on purpose or habit formation could also explain these patterns.</p>
+<h2 id="sensitivity-checks-and-extensions">Sensitivity checks and extensions</h2>
+<details class="fold"><summary>Did the arms stay comparable?</summary><div class="fold-body"><p>Attrition before midterm 2 and the final was similar across arms (p = <span class="num">0.75</span> and <span class="num">0.52</span>), in the pooled sample and in each year. Among exam takers, the arms are balanced on first midterm score, prior GPA, pre-treatment video watching, ethnicity, gender and transfer status.</p>
+<p>The exception is Micro B: among Micro A completers, the incentive lowered enrollment by <span class="num">7</span> to <span class="num">8</span> percentage points. The difference is not statistically significant, but it is why we present bounds alongside point estimates for Micro B.</p></div></details>
+<details class="fold"><summary>Does the answer depend on the specification?</summary><div class="fold-body"><p>We estimate each effect four ways: (1) a regression with the randomization controls, (2) a difference in means within matched pairs,<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-30">10<span class="cite-pop" id="cite-pop-30" role="tooltip"><b>Neyman (1923)</b> Neyman, Jerzy. 1923. “On the application of probability theory to agricultural experiments: essay on principles, Section 9.” <i>Statistical Science</i> 5 (4): 465–472. <a class="cite-jump" href="#ref-neyman1923">References ↓</a></span></span></sup> and (3–4) two versions with controls chosen by post-double-selection (PDS), with and without pair fixed effects.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-31">11<span class="cite-pop" id="cite-pop-31" role="tooltip"><b>Belloni et al. (2014)</b> Belloni, Alexandre, Victor Chernozhukov, and Christian Hansen. 2014. “Inference on treatment effects after selection among high-dimensional controls.” <i>Review of Economic Studies</i> 81 (2): 608–650. <a class="cite-jump" href="#ref-bch2014a">References ↓</a></span></span></sup> Each model trades sample and assumptions differently: the pair-based models drop students whose partner left, and the PDS models add controls.</p>
+<div class="tablewrap"><table><thead><tr><th>Estimate</th><th>Smallest</th><th>Largest</th></tr></thead><tbody><tr><td>Extra unique videos by midterm 2</td><td><span class="num">6</span></td><td><span class="num">7</span></td></tr><tr><td>Extra unique videos by the final</td><td><span class="num">20</span></td><td><span class="num">22</span></td></tr><tr><td>Effect on midterm 2 (SD)</td><td><span class="num">0.17</span></td><td><span class="num">0.18</span></td></tr><tr><td>Effect on final (SD)</td><td><span class="num">0.14</span></td><td><span class="num">0.17</span></td></tr><tr><td>Midterm 2 gain per 10 videos (SD)</td><td><span class="num">0.27</span></td><td><span class="num">0.30</span></td></tr><tr><td>Final gain per 10 videos (SD)</td><td><span class="num">0.07</span></td><td><span class="num">0.08</span></td></tr></tbody></table></div>
+<p>Estimates that drop students without a partner match those that keep them, which suggests attrition is unrelated to treatment. The pair models also absorb year-level shocks (e.g. exam difficulty), so within-year correlation does not appear to drive the results.</p></div></details>
+<details class="fold"><summary>Is the incentive a strong enough instrument?</summary><div class="fold-body"><p>The per-hour estimates use assignment as an instrument for watching.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-32">12<span class="cite-pop" id="cite-pop-32" role="tooltip"><b>Montiel Olea and Pflueger (2013)</b> Montiel Olea, José Luis, and Carolin Pflueger. 2013. “A robust test for weak instruments.” <i>Journal of Business &amp; Economic Statistics</i> 31 (3): 358–369. <a class="cite-jump" href="#ref-op2013">References ↓</a></span></span><span class="cite-sep">,</span><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-33">13<span class="cite-pop" id="cite-pop-33" role="tooltip"><b>Andrews et al. (2019)</b> Andrews, Isaiah, James H Stock, and Liyang Sun. 2019. “Weak instruments in instrumental variables regression: Theory and practice.” <i>Annual Review of Economics</i> 11: 727–753. <a class="cite-jump" href="#ref-ass2019">References ↓</a></span></span></sup> The effective F-statistics are <span class="num">18.6</span> for midterm 2 and <span class="num">194.6</span> for the final. The midterm 2 value clears conventional thresholds without much room, so the paper also reports Anderson–Rubin confidence sets, which hold at any instrument strength.</p>
+<div class="tablewrap"><table><thead><tr><th>Gain per hour of unique video</th><th>Standard 95% CI</th><th>Anderson–Rubin set</th></tr></thead><tbody><tr><td>Midterm 2</td><td><span class="num">−0.01</span> to <span class="num">0.33</span></td><td><span class="num">0.00</span> to <span class="num">0.39</span></td></tr><tr><td>Final</td><td><span class="num">0.00</span> to <span class="num">0.10</span></td><td><span class="num">0.00</span> to <span class="num">0.10</span></td></tr></tbody></table></div>
+<p>The two are close; the midterm 2 set just touches zero.</p></div></details>
+<details class="fold"><summary>Why is the per-hour effect smaller on the final?</summary><div class="fold-body"><p>The incentive bought many more hours before the final, and many of them came in a rush before the deadline.</p>
+<figure><div class="chart" role="group" aria-label="Incentive students binged more"><img src="figures/hist_maxweek.png" alt="Incentive students binged more" loading="lazy"><script type="application/json" class="chart-data">{"series":{"ctrl":"Control","incent":"Incentive"},"cols":2,"panels":[{"title":"A. Videos, any week","row":0,"col":0,"xlabel":"Most videos watched in one week","ylabel":"Students","x":[0,134.0],"y":[0,null],"ydec":0,"xdec":0,"layers":[{"type":"bars","s":"ctrl","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0,74.0,76.0,78.0,80.0,82.0,84.0,86.0,88.0,90.0,92.0,94.0,96.0,98.0,100.0,102.0,104.0,106.0,108.0,110.0,112.0,114.0,116.0,118.0,120.0,122.0,124.0,126.0,128.0,130.0,132.0],"w":2,"y":[15.0,6.0,7.0,7.0,9.0,8.0,10.0,15.0,10.0,12.0,7.0,14.0,13.0,9.0,6.0,5.0,4.0,2.0,2.0,0.0,2.0,0.0,4.0,0.0,1.0,0.0,2.0,2.0,2.0,0.0,3.0,1.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{"type":"bars","s":"incent","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0,74.0,76.0,78.0,80.0,82.0,84.0,86.0,88.0,90.0,92.0,94.0,96.0,98.0,100.0,102.0,104.0,106.0,108.0,110.0,112.0,114.0,116.0,118.0,120.0,122.0,124.0,126.0,128.0,130.0,132.0],"w":2,"y":[0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,4.0,4.0,15.0,11.0,10.0,7.0,8.0,11.0,9.0,7.0,12.0,8.0,9.0,7.0,4.0,6.0,11.0,8.0,7.0,1.0,1.0,2.0,2.0,4.0,0.0,1.0,3.0,2.0,1.0,0.0,1.0,0.0,1.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0]}]},{"title":"B. Unique videos, any week","row":0,"col":1,"xlabel":"Most videos watched in one week","ylabel":"Students","x":[0,74.0],"y":[0,null],"ydec":0,"xdec":0,"layers":[{"type":"bars","s":"ctrl","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0],"w":2,"y":[15.0,6.0,8.0,15.0,14.0,19.0,26.0,18.0,16.0,9.0,7.0,10.0,4.0,4.0,3.0,2.0,0.0,1.0,2.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{"type":"bars","s":"incent","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0],"w":2,"y":[0.0,0.0,1.0,0.0,1.0,7.0,20.0,18.0,17.0,16.0,20.0,13.0,13.0,9.0,13.0,3.0,9.0,4.0,3.0,2.0,2.0,1.0,4.0,4.0,5.0,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0]}]},{"title":"C. Videos, before midterm 2","row":1,"col":0,"xlabel":"Most videos watched in one week","ylabel":"Students","x":[0,86.0],"y":[0,null],"ydec":0,"xdec":0,"layers":[{"type":"bars","s":"ctrl","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0,74.0,76.0,78.0,80.0,82.0,84.0],"w":2,"y":[33.0,12.0,7.0,11.0,12.0,8.0,9.0,13.0,11.0,11.0,10.0,6.0,11.0,10.0,5.0,2.0,3.0,2.0,2.0,0.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{"type":"bars","s":"incent","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0,74.0,76.0,78.0,80.0,82.0,84.0],"w":2,"y":[12.0,7.0,4.0,8.0,10.0,14.0,11.0,19.0,8.0,14.0,20.0,10.0,9.0,7.0,6.0,4.0,2.0,3.0,4.0,1.0,0.0,3.0,1.0,0.0,3.0,2.0,2.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0]}]},{"title":"D. Videos, after midterm 2","row":1,"col":1,"xlabel":"Most videos watched in one week","ylabel":"Students","x":[0,134.0],"y":[0,null],"ydec":0,"xdec":0,"layers":[{"type":"bars","s":"ctrl","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0,74.0,76.0,78.0,80.0,82.0,84.0,86.0,88.0,90.0,92.0,94.0,96.0,98.0,100.0,102.0,104.0,106.0,108.0,110.0,112.0,114.0,116.0,118.0,120.0,122.0,124.0,126.0,128.0,130.0,132.0],"w":2,"y":[36.0,12.0,6.0,24.0,14.0,14.0,14.0,7.0,8.0,6.0,5.0,9.0,1.0,0.0,2.0,4.0,2.0,0.0,0.0,0.0,2.0,0.0,4.0,0.0,0.0,0.0,2.0,1.0,2.0,0.0,3.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{"type":"bars","s":"incent","x":[0.0,2.0,4.0,6.0,8.0,10.0,12.0,14.0,16.0,18.0,20.0,22.0,24.0,26.0,28.0,30.0,32.0,34.0,36.0,38.0,40.0,42.0,44.0,46.0,48.0,50.0,52.0,54.0,56.0,58.0,60.0,62.0,64.0,66.0,68.0,70.0,72.0,74.0,76.0,78.0,80.0,82.0,84.0,86.0,88.0,90.0,92.0,94.0,96.0,98.0,100.0,102.0,104.0,106.0,108.0,110.0,112.0,114.0,116.0,118.0,120.0,122.0,124.0,126.0,128.0,130.0,132.0],"w":2,"y":[3.0,0.0,1.0,3.0,1.0,5.0,4.0,10.0,7.0,10.0,11.0,10.0,8.0,5.0,5.0,10.0,7.0,5.0,8.0,7.0,10.0,5.0,4.0,6.0,9.0,6.0,6.0,0.0,0.0,2.0,2.0,3.0,0.0,1.0,2.0,2.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0]}]}]}</script></div><figcaption><b>Figure 4.</b> Incentive students binged more<p class="note">Students who took the final, bins of two videos.</p></figcaption></figure>
+<p><span class="num">58</span> percent of Incentive students watched 20 or more unique videos in a single week, against <span class="num">21</span> percent of Control students (<span class="num">11</span> vs <span class="num">3</span> percent at 40 or more). Spaced study beats cramming,<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-34">14<span class="cite-pop" id="cite-pop-34" role="tooltip"><b>Kornell (2009)</b> Kornell, Nate. 2009. “Optimising learning using flashcards: Spacing is more effective than cramming.” <i>Applied Cognitive Psychology</i> 23 (9): 1297–1317. <a class="cite-jump" href="#ref-kornell2009">References ↓</a></span></span></sup> so we treat the midterm 2 figure as the better per-hour estimate.</p></div></details>
+<details class="fold"><summary>Where did the time come from?</summary><div class="fold-body"><p>Not, as far as we can see, from other studying or other courses (next fold). If it had, the per-hour effects would mix gains and losses. As such, the extra hours most likely came from non-academic activities, and the per-hour estimates measure videos <em>plus</em> more total study time.</p>
+<div class="tablewrap"><table><thead><tr><th>Activity</th><th>Control mean</th><th>Effect</th></tr></thead><tbody><tr><td>Attendance checks</td><td><span class="num">5.9</span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-35">−0.1<span class="ci-pop" id="ci-pop-35" role="tooltip">95% CI <span class="num">−0.4</span> to <span class="num">0.3</span></span></span></td></tr><tr><td>Discussion board views</td><td><span class="num">50</span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-36">11<span class="ci-pop" id="ci-pop-36" role="tooltip">95% CI <span class="num">−4</span> to <span class="num">26</span></span></span></td></tr><tr><td>Discussion board questions</td><td><span class="num">0.5</span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-37">0.3<span class="ci-pop" id="ci-pop-37" role="tooltip">95% CI <span class="num">−0.2</span> to <span class="num">0.8</span></span></span></td></tr><tr><td>Tutoring visits</td><td><span class="num">0.4</span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-38">0.1<span class="ci-pop" id="ci-pop-38" role="tooltip">95% CI <span class="num">−0.2</span> to <span class="num">0.3</span></span></span></td></tr></tbody></table></div>
+<p>None is significant, and discussion board use is directionally up. We don't observe textbook reading or problem sets, so substitution there is not ruled out.</p></div></details>
+<details class="fold"><summary>Did other courses suffer?</summary><div class="fold-body"><p>Time spent in Micro A could come out of other courses. It doesn't look like it did.</p>
+<ul><li>Term GPA, all classes: <span class="num has-ci" tabindex="0" aria-describedby="ci-pop-39">0.13<span class="ci-pop" id="ci-pop-39" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.25</span></span></span> on a Control mean of <span class="num">2.59</span>.</li><li>Term GPA excluding Micro A: <span class="num has-ci" tabindex="0" aria-describedby="ci-pop-40">0.10<span class="ci-pop" id="ci-pop-40" role="tooltip">95% CI <span class="num">−0.04</span> to <span class="num">0.25</span></span></span> on a Control mean of <span class="num">2.75</span>. In the least favorable model, the CI rules out a drop larger than <span class="num">−0.05</span> grade points (about <span class="num">2</span> percent of the mean).</li><li>Classes passed: <span class="num has-ci" tabindex="0" aria-describedby="ci-pop-41">0.1<span class="ci-pop" id="ci-pop-41" role="tooltip">95% CI <span class="num">−0.1</span> to <span class="num">0.3</span></span></span>.</li></ul></div></details>
+<details class="fold"><summary>Did quick clicking inflate the video counts?</summary><div class="fold-body"><p>A few students opened many links within minutes. Counting only videos that could have been watched in full at double speed before the next one opened, the midterm 2 gain per hour rises to <span class="num">0.18</span> to <span class="num">0.21</span> SD and the final gain is <span class="num">0.04</span> to <span class="num">0.05</span> SD (essentially unchanged). That is what we'd expect if the main counts include some videos that were not watched.</p></div></details>
+<details class="fold"><summary>Who benefits most?</summary><div class="fold-body"><p>We test subgroups we expected, before seeing results, might respond differently. Interaction with treatment, in SD:</p>
+<div class="tablewrap"><table><thead><tr><th>Subgroup</th><th>Midterm 2</th><th>Final</th></tr></thead><tbody><tr><td>Midterm 1 score (per SD)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-42">0.01<span class="ci-pop" id="ci-pop-42" role="tooltip">95% CI <span class="num">−0.16</span> to <span class="num">0.18</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-43">0.00<span class="ci-pop" id="ci-pop-43" role="tooltip">95% CI <span class="num">−0.19</span> to <span class="num">0.19</span></span></span></td></tr><tr><td>Pretreatment unique videos (per video)</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-44">0.02<span class="ci-pop" id="ci-pop-44" role="tooltip">95% CI <span class="num">0.00</span> to <span class="num">0.04</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-45">0.00<span class="ci-pop" id="ci-pop-45" role="tooltip">95% CI <span class="num">−0.02</span> to <span class="num">0.02</span></span></span></td></tr><tr><td>Transfer student</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-46">−0.14<span class="ci-pop" id="ci-pop-46" role="tooltip">95% CI <span class="num">−0.50</span> to <span class="num">0.22</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-47">0.13<span class="ci-pop" id="ci-pop-47" role="tooltip">95% CI <span class="num">−0.22</span> to <span class="num">0.48</span></span></span></td></tr><tr><td>Female</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-48">−0.21<span class="ci-pop" id="ci-pop-48" role="tooltip">95% CI <span class="num">−0.57</span> to <span class="num">0.16</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-49">−0.32<span class="ci-pop" id="ci-pop-49" role="tooltip">95% CI <span class="num">−0.69</span> to <span class="num">0.05</span></span></span></td></tr><tr><td>Asian</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-50">−0.40<span class="ci-pop" id="ci-pop-50" role="tooltip">95% CI <span class="num">−0.77</span> to <span class="num">−0.03</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-51">−0.22<span class="ci-pop" id="ci-pop-51" role="tooltip">95% CI <span class="num">−0.57</span> to <span class="num">0.14</span></span></span></td></tr><tr><td>White</td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-52">0.64<span class="ci-pop" id="ci-pop-52" role="tooltip">95% CI <span class="num">0.13</span> to <span class="num">1.15</span></span></span></td><td><span class="num has-ci" tabindex="0" aria-describedby="ci-pop-53">0.27<span class="ci-pop" id="ci-pop-53" role="tooltip">95% CI <span class="num">−0.22</span> to <span class="num">0.76</span></span></span></td></tr></tbody></table></div>
+<p>A few interactions are individually significant, but none survives a correction for multiple testing.<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-54">15<span class="cite-pop" id="cite-pop-54" role="tooltip"><b>List et al. (2019)</b> List, John A, Azeem M Shaikh, and Yang Xu. 2019. “Multiple hypothesis testing in experimental economics.” <i>Experimental Economics</i> 22 (4): 773–793. <a class="cite-jump" href="#ref-lsx2019">References ↓</a></span></span></sup> The study is not powered to detect subgroup differences.</p>
+<figure><div class="chart" role="group" aria-label="Effects along the midterm 1 distribution"><img src="figures/lpolyscores.png" alt="Effects along the midterm 1 distribution" loading="lazy"><script type="application/json" class="chart-data">{"series":{"incent":"Incentive","ctrl":"Control"},"cols":2,"panels":[{"title":"A. Midterm 2","row":0,"col":0,"xlabel":"Midterm 1 score","ylabel":"Exam score (SD)","x":[-3,2],"y":[-2,3],"ydec":2,"xdec":2,"vlines":[{"x":0,"label":""}],"xticks":[-3,-2,-1,0,1,2],"layers":[{"type":"band","s":"incent","x":[-2.9878,-2.9499,-2.9121,-2.8743,-2.8365,-2.7987,-2.7608,-2.723,-2.6852,-2.6474,-2.6096,-2.5717,-2.5339,-2.4961,-2.4583,-2.4205,-2.3826,-2.3448,-2.307,-2.2692,-2.2314,-2.1935,-2.1557,-2.1179,-2.0801,-2.0423,-2.0044,-1.9666,-1.9288,-1.891,-1.8532,-1.8153,-1.7775,-1.7397,-1.7019,-1.6641,-1.6263,-1.5884,-1.5506,-1.5128,-1.475,-1.4372,-1.3993,-1.3615,-1.3237,-1.2859,-1.2481,-1.2102,-1.1724,-1.1346,-1.0968,-1.059,-1.0211,-0.9833,-0.9455,-0.9077,-0.8699,-0.832,-0.7942,-0.7564,-0.7186,-0.6808,-0.6429,-0.6051,-0.5673,-0.5295,-0.4917,-0.4538,-0.416,-0.3782,-0.3404,-0.3026,-0.2647,-0.2269,-0.1891,-0.1513,-0.1135,-0.0756,-0.0378,0.0],"lo":[-1.3638,-1.3124,-1.2715,-1.2337,-1.1864,-1.1411,-1.1027,-1.0696,-1.0379,-1.0076,-0.9768,-0.9343,-0.8948,-0.854,-0.816,-0.7815,-0.7498,-0.7218,-0.6979,-0.6771,-0.6588,-0.6425,-0.6251,-0.6117,-0.5987,-0.5866,-0.5755,-0.5636,-0.5456,-0.531,-0.5185,-0.5056,-0.4914,-0.4709,-0.448,-0.4251,-0.4033,-0.384,-0.3654,-0.345,-0.3229,-0.299,-0.2679,-0.2371,-0.209,-0.183,-0.1566,-0.1257,-0.0969,-0.0643,-0.0287,0.0066,0.039,0.0739,0.1066,0.1375,0.1661,0.1913,0.2138,0.2346,0.256,0.278,0.2973,0.3136,0.3281,0.3433,0.3549,0.3686,0.3814,0.3953,0.4059,0.4142,0.4189,0.4199,0.4184,0.4165,0.4178,0.4241,0.4318,0.4379],"hi":[0.31,0.2396,0.1426,0.0726,0.0292,-0.0003,-0.0246,-0.0418,-0.055,-0.0758,-0.0978,-0.1084,-0.1166,-0.1162,-0.1136,-0.11,-0.1126,-0.1118,-0.1093,-0.106,-0.1012,-0.0935,-0.0834,-0.0769,-0.0673,-0.0582,-0.0515,-0.0433,-0.0333,-0.0246,-0.0157,-0.0047,0.0093,0.0274,0.0469,0.0673,0.0881,0.1067,0.1255,0.1438,0.1624,0.182,0.2056,0.2301,0.2538,0.2761,0.2975,0.3201,0.3395,0.3605,0.3845,0.4094,0.4325,0.4592,0.4846,0.5045,0.5221,0.5365,0.5504,0.564,0.5805,0.5994,0.6178,0.6354,0.6538,0.6732,0.6921,0.7133,0.7372,0.764,0.7887,0.8127,0.8368,0.8634,0.8939,0.9294,0.9721,1.0226,1.0802,1.1477]},{"type":"line","s":"incent","x":[-2.9878,-2.9499,-2.9121,-2.8743,-2.8365,-2.7987,-2.7608,-2.723,-2.6852,-2.6474,-2.6096,-2.5717,-2.5339,-2.4961,-2.4583,-2.4205,-2.3826,-2.3448,-2.307,-2.2692,-2.2314,-2.1935,-2.1557,-2.1179,-2.0801,-2.0423,-2.0044,-1.9666,-1.9288,-1.891,-1.8532,-1.8153,-1.7775,-1.7397,-1.7019,-1.6641,-1.6263,-1.5884,-1.5506,-1.5128,-1.475,-1.4372,-1.3993,-1.3615,-1.3237,-1.2859,-1.2481,-1.2102,-1.1724,-1.1346,-1.0968,-1.059,-1.0211,-0.9833,-0.9455,-0.9077,-0.8699,-0.832,-0.7942,-0.7564,-0.7186,-0.6808,-0.6429,-0.6051,-0.5673,-0.5295,-0.4917,-0.4538,-0.416,-0.3782,-0.3404,-0.3026,-0.2647,-0.2269,-0.1891,-0.1513,-0.1135,-0.0756,-0.0378,0.0],"y":[-0.5269,-0.5364,-0.5645,-0.5805,-0.5786,-0.5707,-0.5637,-0.5557,-0.5465,-0.5417,-0.5373,-0.5213,-0.5057,-0.4851,-0.4648,-0.4457,-0.4312,-0.4168,-0.4036,-0.3916,-0.38,-0.368,-0.3543,-0.3443,-0.333,-0.3224,-0.3135,-0.3035,-0.2895,-0.2778,-0.2671,-0.2552,-0.2411,-0.2218,-0.2006,-0.1789,-0.1576,-0.1386,-0.1199,-0.1006,-0.0803,-0.0585,-0.0312,-0.0035,0.0224,0.0465,0.0705,0.0972,0.1213,0.1481,0.1779,0.208,0.2358,0.2666,0.2956,0.321,0.3441,0.3639,0.3821,0.3993,0.4182,0.4387,0.4576,0.4745,0.491,0.5082,0.5235,0.5409,0.5593,0.5797,0.5973,0.6134,0.6278,0.6416,0.6562,0.673,0.6949,0.7233,0.756,0.7928]},{"type":"band","s":"ctrl","x":[-2.9526,-2.8899,-2.8273,-2.7646,-2.7019,-2.6392,-2.5766,-2.5139,-2.4512,-2.3885,-2.3258,-2.2632,-2.2005,-2.1378,-2.0751,-2.0125,-1.9498,-1.8871,-1.8244,-1.7618,-1.6991,-1.6364,-1.5737,-1.5111,-1.4484,-1.3857,-1.323,-1.2604,-1.1977,-1.135,-1.0723,-1.0096,-0.947,-0.8843,-0.8216,-0.7589,-0.6963,-0.6336,-0.5709,-0.5082,-0.4456,-0.3829,-0.3202,-0.2575,-0.1949,-0.1322,-0.0695,-0.0068,0.0558,0.1185,0.1812,0.2439,0.3066,0.3692,0.4319,0.4946,0.5573,0.6199,0.6826,0.7453,0.808,0.8706,0.9333,0.996,1.0587,1.1213,1.184,1.2467,1.3094,1.372,1.4347,1.4974,1.5601,1.6228,1.6854,1.7481,1.8108,1.8735,1.9361,1.9988],"lo":[-1.4742,-1.442,-1.4134,-1.3794,-1.3262,-1.2675,-1.1988,-1.1314,-1.0666,-1.0017,-0.9307,-0.8655,-0.8045,-0.7454,-0.6987,-0.658,-0.6238,-0.5938,-0.5657,-0.5402,-0.5214,-0.4998,-0.4767,-0.4566,-0.4363,-0.4096,-0.3786,-0.3391,-0.2953,-0.2522,-0.2068,-0.1515,-0.0995,-0.0515,0.0024,0.0497,0.0955,0.1465,0.2014,0.2509,0.2943,0.3347,0.3748,0.4209,0.4687,0.5145,0.5602,0.6123,0.6638,0.7163,0.7706,0.8211,0.8666,0.9111,0.958,1.0058,1.0506,1.0924,1.1327,1.1717,1.2085,1.2426,1.2775,1.3112,1.3428,1.3768,1.4113,1.4468,1.4855,1.5277,1.5734,1.6181,1.6598,1.6988,1.7344,1.7658,1.8026,1.8526,1.9074,1.9468],"hi":[-0.7598,-0.7842,-0.7994,-0.7983,-0.7744,-0.7369,-0.6896,-0.6369,-0.579,-0.5343,-0.484,-0.4341,-0.3835,-0.3332,-0.2886,-0.2459,-0.2085,-0.1838,-0.1574,-0.1316,-0.117,-0.0978,-0.0778,-0.0655,-0.0507,-0.0276,0.0013,0.0313,0.063,0.0969,0.1357,0.1849,0.2327,0.2741,0.3212,0.3607,0.4007,0.4485,0.5018,0.5496,0.5883,0.6232,0.6572,0.6946,0.7338,0.7695,0.805,0.847,0.8878,0.9308,0.9768,1.0198,1.0585,1.0971,1.137,1.1789,1.2189,1.2582,1.2986,1.3398,1.3813,1.4223,1.464,1.5052,1.5434,1.5833,1.6245,1.6666,1.7109,1.7581,1.8086,1.8602,1.9141,1.9685,2.026,2.0901,2.1649,2.2535,2.3522,2.4498]},{"type":"line","s":"ctrl","x":[-2.9526,-2.8899,-2.8273,-2.7646,-2.7019,-2.6392,-2.5766,-2.5139,-2.4512,-2.3885,-2.3258,-2.2632,-2.2005,-2.1378,-2.0751,-2.0125,-1.9498,-1.8871,-1.8244,-1.7618,-1.6991,-1.6364,-1.5737,-1.5111,-1.4484,-1.3857,-1.323,-1.2604,-1.1977,-1.135,-1.0723,-1.0096,-0.947,-0.8843,-0.8216,-0.7589,-0.6963,-0.6336,-0.5709,-0.5082,-0.4456,-0.3829,-0.3202,-0.2575,-0.1949,-0.1322,-0.0695,-0.0068,0.0558,0.1185,0.1812,0.2439,0.3066,0.3692,0.4319,0.4946,0.5573,0.6199,0.6826,0.7453,0.808,0.8706,0.9333,0.996,1.0587,1.1213,1.184,1.2467,1.3094,1.372,1.4347,1.4974,1.5601,1.6228,1.6854,1.7481,1.8108,1.8735,1.9361,1.9988],"y":[-1.117,-1.1131,-1.1064,-1.0888,-1.0503,-1.0022,-0.9442,-0.8841,-0.8228,-0.768,-0.7074,-0.6498,-0.594,-0.5393,-0.4936,-0.4519,-0.4161,-0.3888,-0.3615,-0.3359,-0.3192,-0.2988,-0.2773,-0.2611,-0.2435,-0.2186,-0.1887,-0.1539,-0.1161,-0.0776,-0.0355,0.0167,0.0666,0.1113,0.1618,0.2052,0.2481,0.2975,0.3516,0.4002,0.4413,0.4789,0.516,0.5577,0.6012,0.642,0.6826,0.7297,0.7758,0.8235,0.8737,0.9204,0.9625,1.0041,1.0475,1.0923,1.1348,1.1753,1.2157,1.2558,1.2949,1.3325,1.3708,1.4082,1.4431,1.48,1.5179,1.5567,1.5982,1.6429,1.691,1.7391,1.7869,1.8336,1.8802,1.928,1.9838,2.0531,2.1298,2.1983]}]},{"title":"B. Final exam","row":0,"col":1,"xlabel":"Midterm 1 score","ylabel":"Exam score (SD)","x":[-3,2],"y":[-2,3],"ydec":2,"xdec":2,"vlines":[{"x":0,"label":""}],"xticks":[-3,-2,-1,0,1,2],"layers":[{"type":"band","s":"incent","x":[-2.9878,-2.9499,-2.9121,-2.8743,-2.8365,-2.7987,-2.7608,-2.723,-2.6852,-2.6474,-2.6096,-2.5717,-2.5339,-2.4961,-2.4583,-2.4205,-2.3826,-2.3448,-2.307,-2.2692,-2.2314,-2.1935,-2.1557,-2.1179,-2.0801,-2.0423,-2.0044,-1.9666,-1.9288,-1.891,-1.8532,-1.8153,-1.7775,-1.7397,-1.7019,-1.6641,-1.6263,-1.5884,-1.5506,-1.5128,-1.475,-1.4372,-1.3993,-1.3615,-1.3237,-1.2859,-1.2481,-1.2102,-1.1724,-1.1346,-1.0968,-1.059,-1.0211,-0.9833,-0.9455,-0.9077,-0.8699,-0.832,-0.7942,-0.7564,-0.7186,-0.6808,-0.6429,-0.6051,-0.5673,-0.5295,-0.4917,-0.4538,-0.416,-0.3782,-0.3404,-0.3026,-0.2647,-0.2269,-0.1891,-0.1513,-0.1135,-0.0756,-0.0378,0.0],"lo":[-1.7451,-1.606,-1.4965,-1.4052,-1.3241,-1.2505,-1.1875,-1.1314,-1.0782,-1.0284,-0.9827,-0.9393,-0.899,-0.8512,-0.8061,-0.7644,-0.727,-0.692,-0.6601,-0.6317,-0.6069,-0.5869,-0.568,-0.5524,-0.5372,-0.5234,-0.5128,-0.5008,-0.4891,-0.4805,-0.4743,-0.4679,-0.4618,-0.451,-0.4367,-0.4226,-0.4089,-0.3969,-0.3837,-0.3698,-0.356,-0.3365,-0.3154,-0.2922,-0.2701,-0.2484,-0.2269,-0.2033,-0.18,-0.156,-0.1301,-0.1025,-0.0755,-0.0444,-0.0116,0.0232,0.0578,0.0901,0.12,0.1491,0.1786,0.2093,0.2406,0.2713,0.3022,0.3325,0.3627,0.3926,0.4225,0.4519,0.4784,0.5017,0.5232,0.5412,0.5533,0.5623,0.5718,0.5798,0.5856,0.5874],"hi":[-0.1067,-0.1228,-0.1197,-0.136,-0.1486,-0.1528,-0.1574,-0.158,-0.1552,-0.1581,-0.1633,-0.1644,-0.1637,-0.1551,-0.1451,-0.1345,-0.1294,-0.1209,-0.1107,-0.1003,-0.0898,-0.0806,-0.0712,-0.0618,-0.0528,-0.0468,-0.0433,-0.0369,-0.0289,-0.0261,-0.0253,-0.0227,-0.018,-0.0083,0.0047,0.0192,0.0348,0.0498,0.0632,0.0769,0.0911,0.107,0.1226,0.1405,0.1587,0.176,0.1926,0.2098,0.2268,0.244,0.2635,0.2851,0.3072,0.3328,0.3602,0.3861,0.4128,0.4379,0.4624,0.4874,0.5127,0.5385,0.5659,0.5936,0.6235,0.654,0.686,0.7167,0.7497,0.7853,0.8199,0.8525,0.8857,0.9206,0.9543,0.9894,1.0301,1.0761,1.1293,1.1893]},{"type":"line","s":"incent","x":[-2.9878,-2.9499,-2.9121,-2.8743,-2.8365,-2.7987,-2.7608,-2.723,-2.6852,-2.6474,-2.6096,-2.5717,-2.5339,-2.4961,-2.4583,-2.4205,-2.3826,-2.3448,-2.307,-2.2692,-2.2314,-2.1935,-2.1557,-2.1179,-2.0801,-2.0423,-2.0044,-1.9666,-1.9288,-1.891,-1.8532,-1.8153,-1.7775,-1.7397,-1.7019,-1.6641,-1.6263,-1.5884,-1.5506,-1.5128,-1.475,-1.4372,-1.3993,-1.3615,-1.3237,-1.2859,-1.2481,-1.2102,-1.1724,-1.1346,-1.0968,-1.059,-1.0211,-0.9833,-0.9455,-0.9077,-0.8699,-0.832,-0.7942,-0.7564,-0.7186,-0.6808,-0.6429,-0.6051,-0.5673,-0.5295,-0.4917,-0.4538,-0.416,-0.3782,-0.3404,-0.3026,-0.2647,-0.2269,-0.1891,-0.1513,-0.1135,-0.0756,-0.0378,0.0],"y":[-0.9259,-0.8644,-0.8081,-0.7706,-0.7363,-0.7016,-0.6725,-0.6447,-0.6167,-0.5933,-0.573,-0.5519,-0.5313,-0.5031,-0.4756,-0.4495,-0.4282,-0.4064,-0.3854,-0.366,-0.3483,-0.3337,-0.3196,-0.3071,-0.295,-0.2851,-0.2781,-0.2689,-0.259,-0.2533,-0.2498,-0.2453,-0.2399,-0.2296,-0.216,-0.2017,-0.187,-0.1736,-0.1603,-0.1464,-0.1324,-0.1148,-0.0964,-0.0759,-0.0557,-0.0362,-0.0172,0.0032,0.0234,0.044,0.0667,0.0913,0.1159,0.1442,0.1743,0.2046,0.2353,0.264,0.2912,0.3182,0.3457,0.3739,0.4033,0.4324,0.4629,0.4933,0.5244,0.5547,0.5861,0.6186,0.6492,0.6771,0.7044,0.7309,0.7538,0.7759,0.801,0.8279,0.8575,0.8883]},{"type":"band","s":"ctrl","x":[-2.9526,-2.8899,-2.8273,-2.7646,-2.7019,-2.6392,-2.5766,-2.5139,-2.4512,-2.3885,-2.3258,-2.2632,-2.2005,-2.1378,-2.0751,-2.0125,-1.9498,-1.8871,-1.8244,-1.7618,-1.6991,-1.6364,-1.5737,-1.5111,-1.4484,-1.3857,-1.323,-1.2604,-1.1977,-1.135,-1.0723,-1.0096,-0.947,-0.8843,-0.8216,-0.7589,-0.6963,-0.6336,-0.5709,-0.5082,-0.4456,-0.3829,-0.3202,-0.2575,-0.1949,-0.1322,-0.0695,-0.0068,0.0558,0.1185,0.1812,0.2439,0.3066,0.3692,0.4319,0.4946,0.5573,0.6199,0.6826,0.7453,0.808,0.8706,0.9333,0.996,1.0587,1.1213,1.184,1.2467,1.3094,1.372,1.4347,1.4974,1.5601,1.6228,1.6854,1.7481,1.8108,1.8735,1.9361,1.9988],"lo":[-1.6663,-1.6137,-1.5609,-1.513,-1.4621,-1.4097,-1.3269,-1.2436,-1.1666,-1.1012,-1.0407,-0.9862,-0.9366,-0.8813,-0.8326,-0.7877,-0.7456,-0.7083,-0.6713,-0.6391,-0.6132,-0.5865,-0.5577,-0.5325,-0.5036,-0.4655,-0.4226,-0.3811,-0.3335,-0.2808,-0.2263,-0.1689,-0.1162,-0.0658,-0.004,0.0542,0.1111,0.1717,0.2347,0.2906,0.3415,0.3878,0.4328,0.4742,0.5161,0.5601,0.6066,0.6579,0.7075,0.7564,0.8053,0.8527,0.8956,0.9406,0.9896,1.0402,1.0874,1.1347,1.1791,1.2215,1.2624,1.301,1.3391,1.3753,1.4095,1.4426,1.4784,1.5135,1.5496,1.591,1.6437,1.7012,1.7637,1.8261,1.8902,1.9616,2.0404,2.127,2.2124,2.2876],"hi":[-0.8376,-0.8188,-0.7964,-0.7731,-0.7464,-0.728,-0.7053,-0.6738,-0.6363,-0.5999,-0.5551,-0.5091,-0.463,-0.4198,-0.3785,-0.3381,-0.3018,-0.2681,-0.2278,-0.1908,-0.1782,-0.1633,-0.1442,-0.1272,-0.104,-0.075,-0.0408,-0.0077,0.0288,0.0701,0.1141,0.1602,0.2042,0.2471,0.2997,0.3489,0.3987,0.4536,0.5122,0.5651,0.6106,0.651,0.692,0.7288,0.7672,0.8064,0.8478,0.8922,0.9325,0.973,1.0148,1.0556,1.0922,1.1302,1.1712,1.2149,1.2574,1.3015,1.3441,1.3861,1.4283,1.4704,1.5123,1.5539,1.5955,1.6376,1.6833,1.7303,1.7783,1.831,1.891,1.9554,2.0245,2.0965,2.175,2.2633,2.3651,2.4808,2.6087,2.7436]},{"type":"line","s":"ctrl","x":[-2.9526,-2.8899,-2.8273,-2.7646,-2.7019,-2.6392,-2.5766,-2.5139,-2.4512,-2.3885,-2.3258,-2.2632,-2.2005,-2.1378,-2.0751,-2.0125,-1.9498,-1.8871,-1.8244,-1.7618,-1.6991,-1.6364,-1.5737,-1.5111,-1.4484,-1.3857,-1.323,-1.2604,-1.1977,-1.135,-1.0723,-1.0096,-0.947,-0.8843,-0.8216,-0.7589,-0.6963,-0.6336,-0.5709,-0.5082,-0.4456,-0.3829,-0.3202,-0.2575,-0.1949,-0.1322,-0.0695,-0.0068,0.0558,0.1185,0.1812,0.2439,0.3066,0.3692,0.4319,0.4946,0.5573,0.6199,0.6826,0.7453,0.808,0.8706,0.9333,0.996,1.0587,1.1213,1.184,1.2467,1.3094,1.372,1.4347,1.4974,1.5601,1.6228,1.6854,1.7481,1.8108,1.8735,1.9361,1.9988],"y":[-1.252,-1.2162,-1.1787,-1.1431,-1.1043,-1.0689,-1.0161,-0.9587,-0.9014,-0.8506,-0.7979,-0.7476,-0.6998,-0.6505,-0.6056,-0.5629,-0.5237,-0.4882,-0.4495,-0.415,-0.3957,-0.3749,-0.351,-0.3299,-0.3038,-0.2702,-0.2317,-0.1944,-0.1524,-0.1054,-0.0561,-0.0043,0.044,0.0906,0.1479,0.2016,0.2549,0.3127,0.3734,0.4278,0.4761,0.5194,0.5624,0.6015,0.6417,0.6833,0.7272,0.7751,0.82,0.8647,0.9101,0.9541,0.9939,1.0354,1.0804,1.1275,1.1724,1.2181,1.2616,1.3038,1.3453,1.3857,1.4257,1.4646,1.5025,1.5401,1.5808,1.6219,1.6639,1.711,1.7674,1.8283,1.8941,1.9613,2.0326,2.1124,2.2028,2.3039,2.4106,2.5156]}]}]}</script></div><figcaption><b>Figure 5.</b> Effects along the midterm 1 distribution<p class="note">Local linear fits of exam score on midterm 1 score, with 95% CIs. Right of zero: above-median students, pooled with Control. No difference along the distribution is significant, though the final exam gap is largest for the lowest scorers.</p></figcaption></figure></div></details>
+<details class="fold"><summary>Results by year cohort?</summary><div class="fold-body"><p>Treatment was randomized within year, so we also split by cohort. Students who continued watched more in Micro B in both years. The enrollment drop is concentrated in 2019, but the difference between years is not significant (p = <span class="num">0.08</span> to <span class="num">0.20</span> across models), and the experiment is not powered to detect it, so we rely on the pooled estimates.</p>
+<figure class="forest-fig"><div class="forest"><div class="forest-panel"><div class="fr-title">A. Took Micro B (pp)</div><div class="fr-grid"><div class="fr-label">Pooled</div><div class="fr-track" tabindex="0" aria-describedby="fr-pop-55"><span class="fr-z" style="left:60.00%"></span><span class="fr-ci" style="left:25.82%;width:39.00%"></span><span class="fr-dot" style="left:45.32%"></span><span class="fr-pop" id="fr-pop-55" role="tooltip" style="left:45.32%"><b><span class="num">−7</span></b> 95% CI <span class="num">−17</span> to <span class="num">2</span></span></div><div class="fr-label">2018</div><div class="fr-track" tabindex="0" aria-describedby="fr-pop-56"><span class="fr-z" style="left:60.00%"></span><span class="fr-ci" style="left:31.57%;width:57.25%"></span><span class="fr-dot" style="left:60.19%"></span><span class="fr-pop" id="fr-pop-56" role="tooltip" style="left:60.19%"><b><span class="num">0</span></b> 95% CI <span class="num">−14</span> to <span class="num">14</span></span></div><div class="fr-label">2019</div><div class="fr-track" tabindex="0" aria-describedby="fr-pop-57"><span class="fr-z" style="left:60.00%"></span><span class="fr-ci sig" style="left:4.33%;width:53.38%"></span><span class="fr-dot sig" style="left:31.02%"></span><span class="fr-pop" id="fr-pop-57" role="tooltip" style="left:31.02%"><b><span class="num">−14</span></b> 95% CI <span class="num">−28</span> to <span class="num">−1</span></span></div><div></div><div class="fr-axis"><span class="fr-tick" style="left:0.00%">−30</span><span class="fr-tick" style="left:20.00%">−20</span><span class="fr-tick" style="left:40.00%">−10</span><span class="fr-tick" style="left:60.00%">0</span><span class="fr-tick" style="left:80.00%">10</span><span class="fr-tick" style="left:100.00%">20</span></div></div></div><div class="forest-panel"><div class="fr-title">B. Unique videos in Micro B</div><div class="fr-grid"><div class="fr-label">Pooled</div><div class="fr-track" tabindex="0" aria-describedby="fr-pop-58"><span class="fr-z" style="left:0.00%"></span><span class="fr-ci sig" style="left:13.55%;width:56.76%"></span><span class="fr-dot sig" style="left:41.94%"></span><span class="fr-pop" id="fr-pop-58" role="tooltip" style="left:41.94%"><b><span class="num">8</span></b> 95% CI <span class="num">3</span> to <span class="num">14</span></span></div><div class="fr-label">2018</div><div class="fr-track" tabindex="0" aria-describedby="fr-pop-59"><span class="fr-z" style="left:0.00%"></span><span class="fr-ci sig" style="left:3.21%;width:89.78%"></span><span class="fr-dot sig" style="left:48.10%"></span><span class="fr-pop" id="fr-pop-59" role="tooltip" style="left:48.10%"><b><span class="num">10</span></b> 95% CI <span class="num">1</span> to <span class="num">19</span></span></div><div class="fr-label">2019</div><div class="fr-track" tabindex="0" aria-describedby="fr-pop-60"><span class="fr-z" style="left:0.00%"></span><span class="fr-ci sig" style="left:3.43%;width:74.25%"></span><span class="fr-dot sig" style="left:40.55%"></span><span class="fr-pop" id="fr-pop-60" role="tooltip" style="left:40.55%"><b><span class="num">8</span></b> 95% CI <span class="num">1</span> to <span class="num">16</span></span></div><div></div><div class="fr-axis"><span class="fr-tick" style="left:0.00%">0</span><span class="fr-tick" style="left:25.00%">5</span><span class="fr-tick" style="left:50.00%">10</span><span class="fr-tick" style="left:75.00%">15</span><span class="fr-tick" style="left:100.00%">20</span></div></div></div></div><figcaption><b>Figure 6.</b> Micro B effects by cohort<p class="note">Effect of the incentive with 95% CIs; filled dots exclude zero. Panel A: students who took the Micro A final, model (1). Panel B: students who took Micro B, PDS.</p></figcaption></figure></div></details>
+<details class="fold"><summary>Which videos did the incentive move?</summary><div class="fold-body"><p>The average incentivized video was watched by <span class="num">92</span>% of Incentive students against <span class="num">49</span>% of Control students. Watch rates are positively correlated: videos that control students find valuable, treatment students also watch at high rates.</p>
+<figure><div class="chart" role="group" aria-label="Video watch rates by arm"><img src="figures/bar_uviews.png" alt="Video watch rates by arm" loading="lazy"><script type="application/json" class="chart-data">{"series":{"incent":"Incentive","ctrl":"Control"},"cols":2,"views":[{"label":"Control watch rate","colw":[26,49],"panels":[{"title":"A. Not incentivized","row":0,"col":0,"xlabel":"Videos, by Control watch rate","ylabel":"Students who watched video","x":[0,26],"y":[0,100],"ydec":0,"ysuf":"%","layers":[{"type":"dumbbell","s0":"ctrl","s1":"incent","x":[1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0],"y0":[2.7174,5.4348,10.3261,10.8696,16.8478,17.3913,19.5652,24.4565,24.4565,26.087,26.087,52.1739,55.4348,57.0652,57.6087,58.1522,58.6957,59.7826,59.7826,60.3261,60.8696,63.587,64.1304,65.2174,67.3913],"y1":[11.5789,12.1053,17.8947,17.3684,21.0526,20.0,22.1053,25.7895,31.5789,30.5263,32.1053,60.0,56.8421,65.7895,61.5789,62.1053,66.3158,66.8421,66.3158,64.2105,65.7895,63.1579,65.7895,73.1579,75.2632],"labels":["A3b. Scale Properties of Functions (Calculus Applications)","A3a. Scale Properties of Functions","A4c. Constrained Optimization","A4d. Lagrangians (Calculus)","A4b. Unconstrained Optimization","B3a. Supply, Demand and Markets","B2a. Stocks, Flows and the Dimensions of Economic Activity","A2b. Slopes of Level Curves","B1a. Circular Flow of Economic Activity","A4a. General Structure of Optimization Problems","A2a. Level Curves of a Function","C2b. Utility Maximization Subject to a Budget Constraint","C1j. Marginal Rate of Substitution (Calculus)","C1f. Marginal Utility (Calculus)","C1h. Properties of Indifference Curves","C2c. Utility Maximization Subject to a Budget Constraint (Calculus)","C2a. Budget Constraints","C1e. Marginal Utility (MU)","C1c. Utility Functions","C1i. Marginal Rate of Substitution (MRS)","C1d. Monotonic Transformations of Utility","C1g. Indifference Curves","C1k. Common Types of Preferences","C1a. Commodities and Commodity Bundles","C1b. Preferences and Properties of Preference Rankings"],"info":["Week 4 \u00b7 1.8 min","Week 4 \u00b7 8.0 min","Week 3 \u00b7 4.6 min","Week 3 \u00b7 4.7 min","Week 3 \u00b7 8.0 min","Week 1 \u00b7 9.6 min","Week 1 \u00b7 15.0 min","Week 2 \u00b7 5.9 min","Week 1 \u00b7 5.0 min","Week 3 \u00b7 8.8 min","Week 2 \u00b7 5.1 min","Week 4 \u00b7 7.8 min","Week 2 \u00b7 9.2 min","Week 2 \u00b7 2.5 min","Week 2 \u00b7 11.5 min","Week 4 \u00b7 19.8 min","Week 3 \u00b7 13.4 min","Week 2 \u00b7 5.9 min","Week 2 \u00b7 8.0 min","Week 2 \u00b7 14.4 min","Week 2 \u00b7 2.8 min","Week 2 \u00b7 13.7 min","Week 3 \u00b7 27.8 min","Week 2 \u00b7 3.5 min","Week 2 \u00b7 13.4 min"]}],"xticks":[]},{"title":"B. Incentivized","row":0,"col":1,"xlabel":"Videos, by Control watch rate","ylabel":"Students who watched video","x":[0,49],"y":[0,100],"ydec":0,"ysuf":"%","layers":[{"type":"dumbbell","s0":"ctrl","s1":"incent","x":[1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0,15.0,16.0,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,35.0,36.0,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0,45.0,46.0,47.0,48.0],"y0":[3.2609,4.8913,9.2391,16.8478,18.4783,25.0,25.5435,25.5435,33.1522,34.2391,35.8696,38.587,39.1304,41.3043,41.8478,43.4783,44.0217,44.0217,45.1087,46.1957,46.7391,47.8261,51.6304,53.2609,53.8043,53.8043,58.1522,58.6957,58.6957,60.3261,64.1304,64.1304,64.1304,64.6739,65.7609,66.3043,66.3043,66.8478,67.3913,67.3913,67.3913,67.9348,69.0217,69.5652,69.5652,69.5652,70.1087,72.8261],"y1":[69.4737,70.5263,78.9474,81.5789,86.8421,72.1053,77.8947,88.4211,75.7895,77.8947,92.6316,93.1579,92.6316,92.1053,94.7368,93.1579,89.4737,95.2632,92.6316,94.2105,88.4211,93.6842,93.6842,95.2632,95.2632,96.8421,98.4211,97.3684,98.9474,95.2632,96.8421,98.9474,98.4211,98.4211,96.8421,98.4211,96.3158,98.4211,97.3684,96.3158,98.4211,95.7895,95.2632,98.4211,96.8421,98.4211,97.8947,99.4737],"labels":["A5b. Comparative Statics of Optimal Values: The Envelope Theorem (Calculus)","A5a. Comparative Statics of Solution Functions (Calculus)","A4e. Corner Solutions","C10c. Risk Aversion","C10b. Expected Utility","C2l. Budget Constraints with Endowments","A1. Elasticity","C10a. Expected Value and the St. Petersburg Paradox","C2k. Utility Maximization with Kinked Budget Constraints","C2j. Budget Constraints with Kinks","C9f. Interest Rate Spreads and the Consumption-Savings Decision","C2e. Ordinary Demand Curves","C9e. Interest Rates and the Level of Borrowing","C2i. Utility Maximization with Corner Solutions","C9d. Interest Rates and the Level of Savings","C2g. Demand Functions for Perfect Complements","C2h. Demand Functions for Perfect Substitutes","C9c. Comparative Statics of the Consumption-Savings Decision","C6c. Proof of the Slutsky Equation (Calculus)","C9b. Analysis of the Consumption-Savings Decision (Calculus)","C9g. Interest Rates and Discounted Present Value","C2f. Demand Functions for Cobb-Douglas Preferences (Calculus)","C9a. The Consumption-Savings Decision","C4e. Comparative Statics of Demand: Cross-Price Changes","C2d. Properties of Ordinary (\"Marshallian\") Demand Functions and Indirect Utility Functions","C6d. Applications of the Slutsky Decomposition","C4c. Own Price Elasticity","C7b. Consumer Surplus","C3c. Income Elasticity","C8e. Backward Bending Labor Supply Curves","C4d. Comparative Statics of Demand: Own Price Change (Calculus)","C6b. The Slutsky Equation","C4a. Comparative Statics of Price Changes","C3d. Comparative Statics of Income Changes (Calculus)","C5d. Compensated Price Changes: The Case of Perfect Complements","C4b. Price-Consumption Loci and Ordinary Demand Curves","C8d. Comparative Statics of Labor Supply","C7a. Equivalent and Compensating Variation","C3a. Comparative Statics of Income Changes","C5b. Compensated Price Change (Calculus)","C5a. Compensated Price Changes","C5e. Compensated Price Changes: The Case of Perfect Substitutes","C8c. Analysis of the Consumption-Leisure Decision (Calculus)","C5c. Compensated Price Changes for Cobb-Douglas Preferences (Calculus)","C8b. Consumption-Leisure Budget Constraints and The Labor-Leisure Decision","C3b. Income-Consumption Loci and Engel Curves","C8a. Consumption-Leisure Indifference Curves","C6a. Income and Substitution Effects"],"info":["Week 5 \u00b7 8.9 min","Week 5 \u00b7 13.8 min","Week 5 \u00b7 7.0 min","Week 10 \u00b7 10.3 min","Week 10 \u00b7 7.8 min","Week 4 \u00b7 8.0 min","Week 6 \u00b7 19.9 min","Week 10 \u00b7 8.3 min","Week 4 \u00b7 14.8 min","Week 4 \u00b7 12.0 min","Week 9 \u00b7 3.5 min","Week 4 \u00b7 9.4 min","Week 9 \u00b7 7.0 min","Week 4 \u00b7 10.1 min","Week 9 \u00b7 8.1 min","Week 4 \u00b7 12.0 min","Week 4 \u00b7 14.6 min","Week 9 \u00b7 5.0 min","Week 6 \u00b7 10.0 min","Week 9 \u00b7 9.2 min","Week 9 \u00b7 11.9 min","Week 4 \u00b7 16.4 min","Week 9 \u00b7 15.4 min","Week 5 \u00b7 3.8 min","Week 4 \u00b7 15.7 min","Week 6 \u00b7 5.8 min","Week 5 \u00b7 5.2 min","Week 7 \u00b7 11.7 min","Week 5 \u00b7 5.3 min","Week 8 \u00b7 6.0 min","Week 5 \u00b7 8.7 min","Week 6 \u00b7 6.4 min","Week 5 \u00b7 5.6 min","Week 5 \u00b7 8.9 min","Week 6 \u00b7 6.2 min","Week 5 \u00b7 7.2 min","Week 8 \u00b7 9.8 min","Week 7 \u00b7 8.8 min","Week 5 \u00b7 15.0 min","Week 6 \u00b7 19.7 min","Week 6 \u00b7 7.5 min","Week 6 \u00b7 16.8 min","Week 8 \u00b7 9.6 min","Week 6 \u00b7 7.7 min","Week 8 \u00b7 13.2 min","Week 5 \u00b7 6.2 min","Week 8 \u00b7 4.1 min","Week 6 \u00b7 6.4 min"]}],"xticks":[]}]},{"label":"Week of quarter","colw":[30.0,57.5],"panels":[{"title":"A. Not incentivized","row":0,"col":0,"xlabel":"Week of quarter (syllabus)","ylabel":"Students who watched video","x":[0.25,30.25],"y":[0,100],"ydec":0,"ysuf":"%","layers":[{"type":"dumbbell","s0":"ctrl","s1":"incent","x":[1.0,2.0,3.0,5.5,6.5,7.5,8.5,9.5,10.5,11.5,12.5,13.5,14.5,15.5,16.5,19.0,20.0,21.0,22.0,23.0,24.0,26.5,27.5,28.5,29.5],"y0":[17.3913,19.5652,24.4565,24.4565,26.087,55.4348,57.0652,57.6087,59.7826,59.7826,60.3261,60.8696,63.587,65.2174,67.3913,10.3261,10.8696,16.8478,26.087,58.6957,64.1304,2.7174,5.4348,52.1739,58.1522],"y1":[20.0,22.1053,31.5789,25.7895,32.1053,56.8421,65.7895,61.5789,66.3158,66.8421,64.2105,65.7895,63.1579,73.1579,75.2632,17.8947,17.3684,21.0526,30.5263,66.3158,65.7895,11.5789,12.1053,60.0,62.1053],"labels":["B3a. Supply, Demand and Markets","B2a. Stocks, Flows and the Dimensions of Economic Activity","B1a. Circular Flow of Economic Activity","A2b. Slopes of Level Curves","A2a. Level Curves of a Function","C1j. Marginal Rate of Substitution (Calculus)","C1f. Marginal Utility (Calculus)","C1h. Properties of Indifference Curves","C1c. Utility Functions","C1e. Marginal Utility (MU)","C1i. Marginal Rate of Substitution (MRS)","C1d. Monotonic Transformations of Utility","C1g. Indifference Curves","C1a. Commodities and Commodity Bundles","C1b. Preferences and Properties of Preference Rankings","A4c. Constrained Optimization","A4d. Lagrangians (Calculus)","A4b. Unconstrained Optimization","A4a. General Structure of Optimization Problems","C2a. Budget Constraints","C1k. Common Types of Preferences","A3b. Scale Properties of Functions (Calculus Applications)","A3a. Scale Properties of Functions","C2b. Utility Maximization Subject to a Budget Constraint","C2c. Utility Maximization Subject to a Budget Constraint (Calculus)"],"info":["Week 1 \u00b7 9.6 min","Week 1 \u00b7 15.0 min","Week 1 \u00b7 5.0 min","Week 2 \u00b7 5.9 min","Week 2 \u00b7 5.1 min","Week 2 \u00b7 9.2 min","Week 2 \u00b7 2.5 min","Week 2 \u00b7 11.5 min","Week 2 \u00b7 8.0 min","Week 2 \u00b7 5.9 min","Week 2 \u00b7 14.4 min","Week 2 \u00b7 2.8 min","Week 2 \u00b7 13.7 min","Week 2 \u00b7 3.5 min","Week 2 \u00b7 13.4 min","Week 3 \u00b7 4.6 min","Week 3 \u00b7 4.7 min","Week 3 \u00b7 8.0 min","Week 3 \u00b7 8.8 min","Week 3 \u00b7 13.4 min","Week 3 \u00b7 27.8 min","Week 4 \u00b7 1.8 min","Week 4 \u00b7 8.0 min","Week 4 \u00b7 7.8 min","Week 4 \u00b7 19.8 min"]}],"xticks":[2.0,11.0,21.5,28.0],"xticklabels":["1","2","3","4"],"spans":[{"x0":4.75,"x1":17.25},{"x0":25.75,"x1":30.25}]},{"title":"B. Incentivized","row":0,"col":1,"xlabel":"Week of quarter (syllabus)","ylabel":"Students who watched video","x":[0.25,57.75],"y":[0,100],"ydec":0,"ysuf":"%","layers":[{"type":"dumbbell","s0":"ctrl","s1":"incent","x":[1.0,2.0,3.0,4.0,5.0,6.0,7.0,8.0,9.0,11.5,12.5,13.5,14.5,15.5,16.5,17.5,18.5,19.5,20.5,21.5,22.5,25.0,26.0,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0,36.5,37.5,40.0,41.0,42.0,43.0,44.0,46.5,47.5,48.5,49.5,50.5,51.5,52.5,55.0,56.0,57.0],"y0":[25.0,33.1522,34.2391,38.587,41.3043,43.4783,44.0217,47.8261,53.8043,3.2609,4.8913,9.2391,53.2609,58.1522,58.6957,64.1304,64.1304,64.6739,66.3043,67.3913,69.5652,25.5435,45.1087,53.8043,64.1304,65.7609,67.3913,67.3913,67.9348,69.5652,72.8261,58.6957,66.8478,60.3261,66.3043,69.0217,69.5652,70.1087,35.8696,39.1304,41.8478,44.0217,46.1957,46.7391,51.6304,16.8478,18.4783,25.5435],"y1":[72.1053,75.7895,77.8947,93.1579,92.1053,93.1579,89.4737,93.6842,95.2632,69.4737,70.5263,78.9474,95.2632,98.4211,98.9474,98.4211,96.8421,98.4211,98.4211,97.3684,98.4211,77.8947,92.6316,96.8421,98.9474,96.8421,98.4211,96.3158,95.7895,98.4211,99.4737,97.3684,98.4211,95.2632,96.3158,95.2632,96.8421,97.8947,92.6316,92.6316,94.7368,95.2632,94.2105,88.4211,93.6842,81.5789,86.8421,88.4211],"labels":["C2l. Budget Constraints with Endowments","C2k. Utility Maximization with Kinked Budget Constraints","C2j. Budget Constraints with Kinks","C2e. Ordinary Demand Curves","C2i. Utility Maximization with Corner Solutions","C2g. Demand Functions for Perfect Complements","C2h. Demand Functions for Perfect Substitutes","C2f. Demand Functions for Cobb-Douglas Preferences (Calculus)","C2d. Properties of Ordinary (\"Marshallian\") Demand Functions and Indirect Utility Functions","A5b. Comparative Statics of Optimal Values: The Envelope Theorem (Calculus)","A5a. Comparative Statics of Solution Functions (Calculus)","A4e. Corner Solutions","C4e. Comparative Statics of Demand: Cross-Price Changes","C4c. Own Price Elasticity","C3c. Income Elasticity","C4a. Comparative Statics of Price Changes","C4d. Comparative Statics of Demand: Own Price Change (Calculus)","C3d. Comparative Statics of Income Changes (Calculus)","C4b. Price-Consumption Loci and Ordinary Demand Curves","C3a. Comparative Statics of Income Changes","C3b. Income-Consumption Loci and Engel Curves","A1. Elasticity","C6c. Proof of the Slutsky Equation (Calculus)","C6d. Applications of the Slutsky Decomposition","C6b. The Slutsky Equation","C5d. Compensated Price Changes: The Case of Perfect Complements","C5a. Compensated Price Changes","C5b. Compensated Price Change (Calculus)","C5e. Compensated Price Changes: The Case of Perfect Substitutes","C5c. Compensated Price Changes for Cobb-Douglas Preferences (Calculus)","C6a. Income and Substitution Effects","C7b. Consumer Surplus","C7a. Equivalent and Compensating Variation","C8e. Backward Bending Labor Supply Curves","C8d. Comparative Statics of Labor Supply","C8c. Analysis of the Consumption-Leisure Decision (Calculus)","C8b. Consumption-Leisure Budget Constraints and The Labor-Leisure Decision","C8a. Consumption-Leisure Indifference Curves","C9f. Interest Rate Spreads and the Consumption-Savings Decision","C9e. Interest Rates and the Level of Borrowing","C9d. Interest Rates and the Level of Savings","C9c. Comparative Statics of the Consumption-Savings Decision","C9b. Analysis of the Consumption-Savings Decision (Calculus)","C9g. Interest Rates and Discounted Present Value","C9a. The Consumption-Savings Decision","C10c. Risk Aversion","C10b. Expected Utility","C10a. Expected Value and the St. Petersburg Paradox"],"info":["Week 4 \u00b7 8.0 min","Week 4 \u00b7 14.8 min","Week 4 \u00b7 12.0 min","Week 4 \u00b7 9.4 min","Week 4 \u00b7 10.1 min","Week 4 \u00b7 12.0 min","Week 4 \u00b7 14.6 min","Week 4 \u00b7 16.4 min","Week 4 \u00b7 15.7 min","Week 5 \u00b7 8.9 min","Week 5 \u00b7 13.8 min","Week 5 \u00b7 7.0 min","Week 5 \u00b7 3.8 min","Week 5 \u00b7 5.2 min","Week 5 \u00b7 5.3 min","Week 5 \u00b7 5.6 min","Week 5 \u00b7 8.7 min","Week 5 \u00b7 8.9 min","Week 5 \u00b7 7.2 min","Week 5 \u00b7 15.0 min","Week 5 \u00b7 6.2 min","Week 6 \u00b7 19.9 min","Week 6 \u00b7 10.0 min","Week 6 \u00b7 5.8 min","Week 6 \u00b7 6.4 min","Week 6 \u00b7 6.2 min","Week 6 \u00b7 7.5 min","Week 6 \u00b7 19.7 min","Week 6 \u00b7 16.8 min","Week 6 \u00b7 7.7 min","Week 6 \u00b7 6.4 min","Week 7 \u00b7 11.7 min","Week 7 \u00b7 8.8 min","Week 8 \u00b7 6.0 min","Week 8 \u00b7 9.8 min","Week 8 \u00b7 9.6 min","Week 8 \u00b7 13.2 min","Week 8 \u00b7 4.1 min","Week 9 \u00b7 3.5 min","Week 9 \u00b7 7.0 min","Week 9 \u00b7 8.1 min","Week 9 \u00b7 5.0 min","Week 9 \u00b7 9.2 min","Week 9 \u00b7 11.9 min","Week 9 \u00b7 15.4 min","Week 10 \u00b7 10.3 min","Week 10 \u00b7 7.8 min","Week 10 \u00b7 8.3 min"]}],"xticks":[5.0,17.0,29.5,37.0,42.0,49.5,56.0],"xticklabels":["4","5","6","7","8","9","10"],"spans":[{"x0":10.75,"x1":23.25},{"x0":35.75,"x1":38.25},{"x0":45.75,"x1":53.25}]}]},{"label":"Video runtime","panels":[{"title":"A. Not incentivized","row":0,"col":0,"xlabel":"Video runtime (minutes)","ylabel":"Students who watched video","x":[0,30],"y":[0,100],"ydec":0,"ysuf":"%","layers":[{"type":"dumbbell","s0":"ctrl","s1":"incent","x":[1.8,2.45,2.8,3.5167,4.6167,4.7333,5.0,5.1333,5.8667,5.9,7.7833,7.9667,8.0,8.0167,8.8333,9.25,9.5667,11.4667,13.4167,13.4167,13.6833,14.3667,14.9833,19.8,27.7833],"y0":[2.7174,57.0652,60.8696,65.2174,10.3261,10.8696,24.4565,26.087,59.7826,24.4565,52.1739,16.8478,59.7826,5.4348,26.087,55.4348,17.3913,57.6087,67.3913,58.6957,63.587,60.3261,19.5652,58.1522,64.1304],"y1":[11.5789,65.7895,65.7895,73.1579,17.8947,17.3684,31.5789,32.1053,66.8421,25.7895,60.0,21.0526,66.3158,12.1053,30.5263,56.8421,20.0,61.5789,75.2632,66.3158,63.1579,64.2105,22.1053,62.1053,65.7895],"labels":["A3b. Scale Properties of Functions (Calculus Applications)","C1f. Marginal Utility (Calculus)","C1d. Monotonic Transformations of Utility","C1a. Commodities and Commodity Bundles","A4c. Constrained Optimization","A4d. Lagrangians (Calculus)","B1a. Circular Flow of Economic Activity","A2a. Level Curves of a Function","C1e. Marginal Utility (MU)","A2b. Slopes of Level Curves","C2b. Utility Maximization Subject to a Budget Constraint","A4b. Unconstrained Optimization","C1c. Utility Functions","A3a. Scale Properties of Functions","A4a. General Structure of Optimization Problems","C1j. Marginal Rate of Substitution (Calculus)","B3a. Supply, Demand and Markets","C1h. Properties of Indifference Curves","C1b. Preferences and Properties of Preference Rankings","C2a. Budget Constraints","C1g. Indifference Curves","C1i. Marginal Rate of Substitution (MRS)","B2a. Stocks, Flows and the Dimensions of Economic Activity","C2c. Utility Maximization Subject to a Budget Constraint (Calculus)","C1k. Common Types of Preferences"],"info":["Week 4 \u00b7 1.8 min","Week 2 \u00b7 2.5 min","Week 2 \u00b7 2.8 min","Week 2 \u00b7 3.5 min","Week 3 \u00b7 4.6 min","Week 3 \u00b7 4.7 min","Week 1 \u00b7 5.0 min","Week 2 \u00b7 5.1 min","Week 2 \u00b7 5.9 min","Week 2 \u00b7 5.9 min","Week 4 \u00b7 7.8 min","Week 3 \u00b7 8.0 min","Week 2 \u00b7 8.0 min","Week 4 \u00b7 8.0 min","Week 3 \u00b7 8.8 min","Week 2 \u00b7 9.2 min","Week 1 \u00b7 9.6 min","Week 2 \u00b7 11.5 min","Week 2 \u00b7 13.4 min","Week 3 \u00b7 13.4 min","Week 2 \u00b7 13.7 min","Week 2 \u00b7 14.4 min","Week 1 \u00b7 15.0 min","Week 4 \u00b7 19.8 min","Week 3 \u00b7 27.8 min"]}],"xdec":1},{"title":"B. Incentivized","row":0,"col":1,"xlabel":"Video runtime (minutes)","ylabel":"Students who watched video","x":[0,30],"y":[0,100],"ydec":0,"ysuf":"%","layers":[{"type":"dumbbell","s0":"ctrl","s1":"incent","x":[3.5167,3.75,4.1333,5.05,5.2167,5.3333,5.6333,5.75,6.0,6.1833,6.2,6.3667,6.4167,7.0167,7.0167,7.15,7.4833,7.6833,7.75,7.95,8.1167,8.2833,8.7,8.75,8.9333,8.9333,9.1833,9.45,9.6333,9.8333,10.0,10.1,10.3333,11.7333,11.9333,11.9833,11.9833,13.2,13.8333,14.5833,14.75,15.0,15.4167,15.6667,16.4,16.7667,19.7333,19.9333],"y0":[35.8696,53.2609,70.1087,44.0217,58.1522,58.6957,64.1304,53.8043,60.3261,69.5652,65.7609,72.8261,64.1304,39.1304,9.2391,66.3043,67.3913,69.5652,18.4783,25.0,41.8478,25.5435,64.1304,66.8478,3.2609,64.6739,46.1957,38.587,69.0217,66.3043,45.1087,41.3043,16.8478,58.6957,46.7391,43.4783,34.2391,69.5652,4.8913,44.0217,33.1522,67.3913,51.6304,53.8043,47.8261,67.9348,67.3913,25.5435],"y1":[92.6316,95.2632,97.8947,95.2632,98.4211,98.9474,98.4211,96.8421,95.2632,98.4211,96.8421,99.4737,98.9474,92.6316,78.9474,98.4211,98.4211,98.4211,86.8421,72.1053,94.7368,88.4211,96.8421,98.4211,69.4737,98.4211,94.2105,93.1579,95.2632,96.3158,92.6316,92.1053,81.5789,97.3684,88.4211,93.1579,77.8947,96.8421,70.5263,89.4737,75.7895,97.3684,93.6842,95.2632,93.6842,95.7895,96.3158,77.8947],"labels":["C9f. Interest Rate Spreads and the Consumption-Savings Decision","C4e. Comparative Statics of Demand: Cross-Price Changes","C8a. Consumption-Leisure Indifference Curves","C9c. Comparative Statics of the Consumption-Savings Decision","C4c. Own Price Elasticity","C3c. Income Elasticity","C4a. Comparative Statics of Price Changes","C6d. Applications of the Slutsky Decomposition","C8e. Backward Bending Labor Supply Curves","C3b. Income-Consumption Loci and Engel Curves","C5d. Compensated Price Changes: The Case of Perfect Complements","C6a. Income and Substitution Effects","C6b. The Slutsky Equation","C9e. Interest Rates and the Level of Borrowing","A4e. Corner Solutions","C4b. Price-Consumption Loci and Ordinary Demand Curves","C5a. Compensated Price Changes","C5c. Compensated Price Changes for Cobb-Douglas Preferences (Calculus)","C10b. Expected Utility","C2l. Budget Constraints with Endowments","C9d. Interest Rates and the Level of Savings","C10a. Expected Value and the St. Petersburg Paradox","C4d. Comparative Statics of Demand: Own Price Change (Calculus)","C7a. Equivalent and Compensating Variation","A5b. Comparative Statics of Optimal Values: The Envelope Theorem (Calculus)","C3d. Comparative Statics of Income Changes (Calculus)","C9b. Analysis of the Consumption-Savings Decision (Calculus)","C2e. Ordinary Demand Curves","C8c. Analysis of the Consumption-Leisure Decision (Calculus)","C8d. Comparative Statics of Labor Supply","C6c. Proof of the Slutsky Equation (Calculus)","C2i. Utility Maximization with Corner Solutions","C10c. Risk Aversion","C7b. Consumer Surplus","C9g. Interest Rates and Discounted Present Value","C2g. Demand Functions for Perfect Complements","C2j. Budget Constraints with Kinks","C8b. Consumption-Leisure Budget Constraints and The Labor-Leisure Decision","A5a. Comparative Statics of Solution Functions (Calculus)","C2h. Demand Functions for Perfect Substitutes","C2k. Utility Maximization with Kinked Budget Constraints","C3a. Comparative Statics of Income Changes","C9a. The Consumption-Savings Decision","C2d. Properties of Ordinary (\"Marshallian\") Demand Functions and Indirect Utility Functions","C2f. Demand Functions for Cobb-Douglas Preferences (Calculus)","C5e. Compensated Price Changes: The Case of Perfect Substitutes","C5b. Compensated Price Change (Calculus)","A1. Elasticity"],"info":["Week 9 \u00b7 3.5 min","Week 5 \u00b7 3.8 min","Week 8 \u00b7 4.1 min","Week 9 \u00b7 5.0 min","Week 5 \u00b7 5.2 min","Week 5 \u00b7 5.3 min","Week 5 \u00b7 5.6 min","Week 6 \u00b7 5.8 min","Week 8 \u00b7 6.0 min","Week 5 \u00b7 6.2 min","Week 6 \u00b7 6.2 min","Week 6 \u00b7 6.4 min","Week 6 \u00b7 6.4 min","Week 9 \u00b7 7.0 min","Week 5 \u00b7 7.0 min","Week 5 \u00b7 7.2 min","Week 6 \u00b7 7.5 min","Week 6 \u00b7 7.7 min","Week 10 \u00b7 7.8 min","Week 4 \u00b7 8.0 min","Week 9 \u00b7 8.1 min","Week 10 \u00b7 8.3 min","Week 5 \u00b7 8.7 min","Week 7 \u00b7 8.8 min","Week 5 \u00b7 8.9 min","Week 5 \u00b7 8.9 min","Week 9 \u00b7 9.2 min","Week 4 \u00b7 9.4 min","Week 8 \u00b7 9.6 min","Week 8 \u00b7 9.8 min","Week 6 \u00b7 10.0 min","Week 4 \u00b7 10.1 min","Week 10 \u00b7 10.3 min","Week 7 \u00b7 11.7 min","Week 9 \u00b7 11.9 min","Week 4 \u00b7 12.0 min","Week 4 \u00b7 12.0 min","Week 8 \u00b7 13.2 min","Week 5 \u00b7 13.8 min","Week 4 \u00b7 14.6 min","Week 4 \u00b7 14.8 min","Week 5 \u00b7 15.0 min","Week 9 \u00b7 15.4 min","Week 4 \u00b7 15.7 min","Week 4 \u00b7 16.4 min","Week 6 \u00b7 16.8 min","Week 6 \u00b7 19.7 min","Week 6 \u00b7 19.9 min"]}],"xdec":1}]}]}</script></div><figcaption><b>Figure 7.</b> Video watch rates by arm<p class="note">Each pair of dots is one video: the percent of each arm that opened it, among students who took the final.</p></figcaption></figure></div></details>
+<h2 id="limitations-and-open-questions">Limitations and open questions</h2>
+<ul><li>The design can't separate the content of the videos from the extra time spent studying. A similar experiment that incentivized quizzes in the same course found a final exam effect of about 0.18 SD as well,<sup class="cite"><span class="cite-ref" tabindex="0" aria-describedby="cite-pop-61">16<span class="cite-pop" id="cite-pop-61" role="tooltip"><b>Antonovics et al. (forthcoming)</b> Antonovics, Kate, Melissa Famulari, and Idaliya Grigoryeva. forthcoming. “Out-of-class assignments versus midterms: Shifting grade weights to improve student learning in economics.” <i>Journal of Economic Education</i>. <a href="https://doi.org/10.1080/00220485.2026.2767248">doi:10.1080/00220485.2026.2767248</a> <a class="cite-jump" href="#ref-afg2026">References ↓</a></span></span></sup> which points to study time rather than the specific activity.</li><li>We study below-median students in one course at one selective university with stringent grading. A few grade points likely matter less where grades are inflated.</li><li>We infer that total study time rose from what did not fall; we have no time-use survey.</li><li>Control students shared a classroom with treated students. Spillovers, if any, most likely help Control students and bias our estimates down.</li><li>We see links opened, not attention.</li><li>A single end-of-term deadline invited cramming. Ideally, a follow-up would test multiple deadlines, which may close the gap between the midterm 2 and final per-hour effects.</li></ul>
+<h2 id="materials">Materials</h2>
+<p>Every number and figure on this page comes from the paper and its replication files.</p>
+<div class="btns"><a class="btn" href="https://github.com/zagoodman/microeconomics_videos">Replication files (GitHub)</a><a class="btn" href="paper.pdf">Paper (PDF)</a></div>
+<div class="citebox"><div class="citebox-label">Cite as</div><p>Famulari, Melissa and Zachary A. Goodman (2026). "The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics." <em>Journal of Economic Education</em>, forthcoming.</p></div>
+<h2 id="references">References</h2><ol class="refs"><li id="ref-em2023">Emerson, Tisha LN, and KimMarie McGoldrick. 2023. “An investigation of unsuccessful performance and subsequent retake behavior in principles of economics.” <i>Southern Economic Journal</i> 89 (3): 986–1021.</li><li id="ref-em2024">Emerson, Tisha LN, and KimMarie McGoldrick. 2024. “Failure, withdrawals, and retakes in intermediate microeconomics.” <i>Journal of Economic Education</i> 55 (4): 333–349.</li><li id="ref-noetel2021">Noetel, Michael, Shantell Griffith, Oscar Delaney, Taren Sanders, Philip Parker, Borja del Pozo Cruz, and Chris Lonsdale. 2021. “Video improves learning in higher education: A systematic review.” <i>Review of Educational Research</i> 91 (2): 204–236.</li><li id="ref-exposito2020">Expósito, Alfonso, Javier Sánchez-Rivas, María P Gómez-Calero, and María P Pablo-Romero. 2020. “Examining the use of instructional video clips for teaching macroeconomics.” <i>Computers &amp; Education</i> 144: 103709.</li><li id="ref-artz2022live">Artz, Benjamin, Marianne Johnson, Denise Robson, and Sarinda Siemers. 2022. “Live or lecture capture: Evidence from a classroom random control trial.” <i>International Review of Economics Education</i> 40: 100240.</li><li id="ref-aflsm2024">Alcocer, Marco, Leonardo Falabella, Alexandra Lange, Nicholas Smith, and Maureen Feeley. 2024. “Supplemental online resources improve data literacy education: Evidence from a social science methods course.” <i>PLOS ONE</i> 19 (12): e0315318.</li><li id="ref-ai2017">Athey, Susan, and Guido W Imbens. 2017. “The econometrics of randomized experiments.” <i>Handbook of economic field experiments</i> 1: 73–140.</li><li id="ref-semenova2025">Semenova, Vira. 2025. “Generalized Lee bounds.” <i>Journal of Econometrics</i> 251: 105780.</li><li id="ref-rc2023">Rury, Derek, and Scott E Carrell. 2023. “Knowing what it takes: The effect of information about returns to studying on study effort and achievement.” <i>Economics of Education Review</i> 94: 102400.</li><li id="ref-neyman1923">Neyman, Jerzy. 1923. “On the application of probability theory to agricultural experiments: essay on principles, Section 9.” <i>Statistical Science</i> 5 (4): 465–472.</li><li id="ref-bch2014a">Belloni, Alexandre, Victor Chernozhukov, and Christian Hansen. 2014. “Inference on treatment effects after selection among high-dimensional controls.” <i>Review of Economic Studies</i> 81 (2): 608–650.</li><li id="ref-op2013">Montiel Olea, José Luis, and Carolin Pflueger. 2013. “A robust test for weak instruments.” <i>Journal of Business &amp; Economic Statistics</i> 31 (3): 358–369.</li><li id="ref-ass2019">Andrews, Isaiah, James H Stock, and Liyang Sun. 2019. “Weak instruments in instrumental variables regression: Theory and practice.” <i>Annual Review of Economics</i> 11: 727–753.</li><li id="ref-kornell2009">Kornell, Nate. 2009. “Optimising learning using flashcards: Spacing is more effective than cramming.” <i>Applied Cognitive Psychology</i> 23 (9): 1297–1317.</li><li id="ref-lsx2019">List, John A, Azeem M Shaikh, and Yang Xu. 2019. “Multiple hypothesis testing in experimental economics.” <i>Experimental Economics</i> 22 (4): 773–793.</li><li id="ref-afg2026">Antonovics, Kate, Melissa Famulari, and Idaliya Grigoryeva. forthcoming. “Out-of-class assignments versus midterms: Shifting grade weights to improve student learning in economics.” <i>Journal of Economic Education</i>. <a href="https://doi.org/10.1080/00220485.2026.2767248">doi:10.1080/00220485.2026.2767248</a></li></ol>
+
+</main>
+
+<script>(() => {
+  const NS = "http://www.w3.org/2000/svg";
+  const MINUS = "−";
+  const mk = (tag, attrs, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const fmt = (v, d, suf) => {
+    if (v == null || Number.isNaN(v)) return "–";
+    let s = Math.abs(v).toFixed(d);
+    if (v < 0 && Number(s) !== 0) s = MINUS + s;
+    return s + (suf || "");
+  };
+  const niceTicks = (lo, hi, n) => {
+    const span = hi - lo, raw = span / n, p = Math.pow(10, Math.floor(Math.log10(raw)));
+    const step = [1, 2, 2.5, 5, 10].map((m) => m * p).find((s) => span / s <= n) || 10 * p;
+    const out = [];
+    for (let t = Math.ceil(lo / step) * step; t <= hi + 1e-9; t += step) out.push(+t.toFixed(10));
+    return out;
+  };
+  const DASH = { ctrl: "6 4", above: "2 3" };
+  const color = (s) => `var(--s-${s}, var(--ink))`;
+
+  function render(root, full) {
+    const W = root.clientWidth;
+    if (!W) return;
+    root.querySelectorAll(".chart-grid, .chart-legend").forEach((n) => n.remove());
+    let spec = full, bar = null;
+    if (full.views) {
+      const k = root._view || 0;
+      spec = Object.assign({}, full, full.views[k]);
+      bar = root.querySelector(".chart-views");
+      if (!bar) {
+        bar = document.createElement("div");
+        bar.className = "chart-views"; bar.setAttribute("role", "group");
+        if (full.viewsLabel) {
+          const lab = document.createElement("span"); lab.textContent = full.viewsLabel; bar.appendChild(lab);
+        }
+        full.views.forEach((v, i) => {
+          const b = document.createElement("button");
+          b.type = "button"; b.textContent = v.label;
+          b.addEventListener("click", () => { root._view = i; render(root, full); });
+          bar.appendChild(b);
+        });
+        root.prepend(bar);
+      }
+      bar.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === k)));
+    }
+    const narrow = W < 560;
+    const cols = narrow ? 1 : spec.cols || 1;
+    const panels = spec.panels.slice();
+    panels.sort(narrow ? (a, b) => (a.col - b.col) || (a.row - b.row) : (a, b) => (a.row - b.row) || (a.col - b.col));
+
+    const kinds = {};
+    spec.panels.forEach((p) => p.layers.forEach((l) => {
+      if (l.type === "dumbbell") { kinds[l.s0] = "open"; kinds[l.s1] = "dot"; }
+      else if (l.type !== "band" && !l.hidden) kinds[l.s] = kinds[l.s] === "line" ? "line" : l.type;
+    }));
+    const legend = document.createElement("div");
+    legend.className = "chart-legend";
+    Object.keys(spec.series).filter((s) => kinds[s]).forEach((s) => {
+      const item = document.createElement("span");
+      const sw = mk("svg", { width: 18, height: 10, "aria-hidden": "true" }, item);
+      if (kinds[s] === "bars") mk("rect", { x: 3, y: 1, width: 12, height: 8, rx: 2, fill: color(s) }, sw);
+      else if (kinds[s] === "dot") mk("circle", { cx: 9, cy: 5, r: 3.5, fill: color(s) }, sw);
+      else if (kinds[s] === "open") mk("circle", { cx: 9, cy: 5, r: 3.2, fill: "#fff", stroke: color(s), "stroke-width": 1.5 }, sw);
+      else mk("line", { x1: 0, x2: 18, y1: 5, y2: 5, stroke: color(s), "stroke-width": 2, "stroke-dasharray": DASH[s] || "" }, sw);
+      item.appendChild(document.createTextNode(spec.series[s]));
+      legend.appendChild(item);
+    });
+    if (bar) bar.after(legend); else root.prepend(legend);
+
+    const grid = document.createElement("div");
+    grid.className = "chart-grid";
+    const colw = !narrow && spec.colw && spec.colw.length === cols ? spec.colw : null;
+    grid.style.gridTemplateColumns = colw ? colw.map((w) => w + "fr").join(" ") : `repeat(${cols}, 1fr)`;
+    legend.after(grid);
+    const inner = W - 16 * (cols - 1), wsum = colw ? colw.reduce((a, b) => a + b, 0) : 0;
+    const pwOf = (p) => colw ? inner * colw[p.col] / wsum : inner / cols;
+    const below = (p) => spec.panels.some((q) => q.col === p.col && q.row > p.row);
+    const rowHas = (p, k) => narrow ? !!p[k] : spec.panels.some((q) => q.row === p.row && q[k]);
+    panels.forEach((p) => {
+      const ylabs = narrow || p.col === 0 || !spec.panels.some((q) => q.col === 0 && q.row === p.row && String(q.y) === String(p.y));
+      drawPanel(grid, p, pwOf(p), spec, {
+        xlab: narrow || !below(p),
+        ylabs,
+        title: rowHas(p, "title"),
+        ph: colw ? Math.round(Math.min(220, Math.max(150, (inner / cols) * 0.5))) : 0,
+        ylabel: rowHas(p, "ylabel"),
+      });
+    });
+  }
+
+  function drawPanel(grid, p, pw, spec, show) {
+    const cell = document.createElement("div");
+    cell.className = "chart-panel";
+    grid.appendChild(cell);
+    const line = (cls, text) => {
+      const t = document.createElement("div"); t.className = cls; t.textContent = text || " "; cell.appendChild(t);
+    };
+    if (show.title) line("chart-title", p.title);
+    if (show.ylabel) line("chart-ylabel", show.ylabs ? p.ylabel : "");
+
+    const m = { l: show.ylabs ? 38 : 8, r: 8, t: 8, b: show.xlab ? 38 : 20 };
+    const ph = show.ph || Math.round(Math.min(220, Math.max(150, pw * 0.5)));
+    const iw = pw - m.l - m.r, ih = ph - m.t - m.b;
+    const svg = mk("svg", { width: pw, height: ph, viewBox: `0 0 ${pw} ${ph}`, tabindex: 0, role: "img",
+      "aria-label": [p.title, p.ylabel].filter(Boolean).join(", ") }, cell);
+
+    let ymax = p.y[1];
+    if (ymax == null) {
+      let mx = 0;
+      p.layers.forEach((l) => (l.hi || l.y || l.y0.concat(l.y1)).forEach((v) => { if (v != null && v > mx) mx = v; }));
+      const t = niceTicks(0, mx * 1.05, 4); ymax = t[t.length - 1] < mx ? mx * 1.05 : t[t.length - 1];
+    }
+    const [x0, x1] = p.x, y0 = p.y[0];
+    const X = (v) => m.l + ((v - x0) / (x1 - x0)) * iw;
+    const Y = (v) => m.t + ih - ((v - y0) / (ymax - y0)) * ih;
+    const g = mk("g", {}, svg);
+    (p.spans || []).forEach((sp) => mk("rect", { x: X(sp.x0), y: m.t, width: X(sp.x1) - X(sp.x0), height: ih, class: "span" }, g));
+
+    niceTicks(y0, ymax, 4).forEach((t) => {
+      mk("line", { x1: m.l, x2: m.l + iw, y1: Y(t), y2: Y(t), class: t === 0 && y0 < 0 ? "zero" : "gridline" }, g);
+      if (show.ylabs) mk("text", { x: m.l - 6, y: Y(t), class: "tick", "text-anchor": "end", "dominant-baseline": "middle" }, g).textContent = fmt(t, 0);
+    });
+    const xt = p.xticks || niceTicks(x0, x1, Math.max(3, Math.floor(iw / 70)));
+    xt.forEach((t, ti) => {
+      mk("line", { x1: X(t), x2: X(t), y1: m.t + ih, y2: m.t + ih + 4, class: "axis" }, g);
+      const anchor = Math.abs(t - x0) < 1e-9 ? "start" : Math.abs(t - x1) < 1e-9 ? "end" : "middle";
+      mk("text", { x: X(t), y: m.t + ih + 15, class: "tick", "text-anchor": anchor }, g).textContent = p.xticklabels ? p.xticklabels[ti] : fmt(t, 0);
+    });
+    mk("line", { x1: m.l, x2: m.l + iw, y1: m.t + ih, y2: m.t + ih, class: "axis" }, g);
+    if (show.xlab) mk("text", { x: m.l + iw / 2, y: ph - 4, class: "xlabel", "text-anchor": "middle" }, g).textContent = p.xlabel;
+    (p.vlines || []).forEach((v) => {
+      mk("line", { x1: X(v.x), x2: X(v.x), y1: m.t, y2: m.t + ih, class: "ref" }, g);
+      if (v.label) mk("text", { x: X(v.x) + 3, y: m.t + 9, class: "reflabel" }, g).textContent = v.label;
+    });
+
+    const clip = "c" + Math.random().toString(36).slice(2);
+    mk("rect", { x: m.l, y: m.t, width: iw, height: ih }, mk("clipPath", { id: clip }, svg));
+    const plot = mk("g", { "clip-path": `url(#${clip})` }, svg);
+    const bars = p.layers.filter((l) => l.type === "bars");
+    p.layers.forEach((l) => {
+      if (l.hidden) return;
+      if (l.type === "band") {
+        const up = l.x.map((x, i) => `${X(x)},${Y(l.hi[i])}`), dn = l.x.map((x, i) => `${X(x)},${Y(l.lo[i])}`).reverse();
+        mk("path", { d: "M" + up.concat(dn).join("L") + "Z", fill: color(l.s), class: "band" }, plot);
+      } else if (l.type === "line") {
+        mk("path", { d: "M" + l.x.map((x, i) => `${X(x)},${Y(l.y[i])}`).join("L"), stroke: color(l.s), class: "line",
+          "stroke-dasharray": DASH[l.s] || "" }, plot);
+      } else if (l.type === "bars") {
+        const k = bars.indexOf(l), n = bars.length;
+        l.x.forEach((x, i) => {
+          if (!l.y[i]) return;
+          const bw = Math.max(1, (X(x + l.w) - X(x)) / n - (n > 1 ? 1 : 2));
+          const bx = X(x) + k * (X(x + l.w) - X(x)) / n + (n > 1 ? 0.5 : 1);
+          mk("rect", { x: bx, y: Y(l.y[i]), width: bw, height: Y(0) - Y(l.y[i]), fill: color(l.s), rx: Math.min(2, bw / 2) }, plot);
+        });
+      } else if (l.type === "dumbbell") {
+        const gap = iw / Math.max(1, l.x.length), r = Math.max(1.8, Math.min(3.2, gap / 2.6));
+        const pts = mk("g", {}, svg);
+        l.x.forEach((x, i) => {
+          mk("line", { x1: X(x), x2: X(x), y1: Y(l.y0[i]), y2: Y(l.y1[i]), class: "stem" }, pts);
+          mk("circle", { cx: X(x), cy: Y(l.y0[i]), r, fill: "#fff", stroke: color(l.s0), "stroke-width": 1.3 }, pts);
+          mk("circle", { cx: X(x), cy: Y(l.y1[i]), r, fill: color(l.s1) }, pts);
+        });
+      }
+    });
+
+    const hair = mk("line", { y1: m.t, y2: m.t + ih, class: "hair", visibility: "hidden" }, svg);
+    const dots = mk("g", { visibility: "hidden" }, svg);
+    const tip = document.createElement("div");
+    tip.className = "chart-tip"; tip.hidden = true; cell.appendChild(tip);
+    const lines = p.layers.filter((l) => l.type === "line");
+    const dumbs = p.layers.filter((l) => l.type === "dumbbell");
+    const drawn = lines.filter((l) => !l.hidden);
+    const ref = drawn[0] || lines[0] || bars[0] || dumbs[0];
+    const xs = ref.x;
+    let cur = -1;
+
+    const show_ = (i) => {
+      if (i < 0 || i >= xs.length) return;
+      cur = i; dots.textContent = ""; tip.textContent = "";
+      const head = document.createElement("div"); head.className = "chart-tip-head";
+      let cx;
+      if (!lines.length && !bars.length) {
+        const l = ref, dec = p.ydec || 0, suf = p.ysuf || "";
+        cx = X(xs[i]);
+        head.textContent = l.labels ? l.labels[i] : `${p.xlabel}: ${fmt(xs[i], p.xdec || 0)}`;
+        head.className = "chart-tip-title";
+        tip.appendChild(head);
+        if (l.info) { const sub = document.createElement("div"); sub.className = "chart-tip-head"; sub.textContent = l.info[i]; tip.appendChild(sub); }
+        [[l.s1, l.y1[i], true], [l.s0, l.y0[i], false]].forEach(([s, v, fill]) => {
+          const row = document.createElement("div"); row.className = "chart-tip-row";
+          const key = mk("svg", { width: 14, height: 8, "aria-hidden": "true" }, row);
+          mk("circle", fill ? { cx: 7, cy: 4, r: 3.2, fill: color(s) } : { cx: 7, cy: 4, r: 3, fill: "#fff", stroke: color(s), "stroke-width": 1.3 }, key);
+          const val = document.createElement("b"); val.textContent = fmt(v, dec, suf); row.appendChild(val);
+          const lab = document.createElement("span"); lab.textContent = spec.series[s]; row.appendChild(lab);
+          tip.appendChild(row);
+        });
+        const d = l.y1[i] - l.y0[i];
+        const row = document.createElement("div"); row.className = "chart-tip-row";
+        const val = document.createElement("b"); val.textContent = (d > 0 ? "+" : "") + fmt(d, dec, suf === "%" ? " pp" : suf); row.appendChild(val);
+        const lab = document.createElement("span"); lab.textContent = "Difference"; row.appendChild(lab);
+        tip.appendChild(row);
+        mk("circle", { cx, cy: Y(l.y0[i]), r: 5, class: "ring" }, dots);
+        mk("circle", { cx, cy: Y(l.y1[i]), r: 5, class: "ring" }, dots);
+      } else if (lines.length) {
+        cx = X(xs[i]);
+        head.textContent = `${p.xlabel}: ${fmt(xs[i], p.xdec || 0)}`;
+      } else {
+        cx = X(xs[i] + ref.w / 2);
+        const a = xs[i] + (ref.w === 1 ? 0.5 : 0), b = xs[i] + ref.w - (ref.w === 1 ? 0.5 : 1);
+        head.textContent = `${p.xlabel}: ${a === b ? fmt(a, 0) : fmt(a, 0) + "–" + fmt(b, 0)}`;
+      }
+      if (lines.length || bars.length) tip.appendChild(head);
+      hair.setAttribute("x1", cx); hair.setAttribute("x2", cx); hair.setAttribute("visibility", "visible");
+      (lines.length ? lines : bars).forEach((l) => {
+        const j = l === ref ? i : nearest(l.x, xs[i]);
+        const v = l.y[j];
+        const row = document.createElement("div"); row.className = "chart-tip-row";
+        const key = mk("svg", { width: 14, height: 8, "aria-hidden": "true" }, row);
+        mk("line", { x1: 0, x2: 14, y1: 4, y2: 4, stroke: color(l.s), "stroke-width": 2, "stroke-dasharray": l.type === "line" ? DASH[l.s] || "" : "" }, key);
+        const dec = l.dec != null ? l.dec : p.ydec || 0;
+        const val = document.createElement("b"); val.textContent = fmt(v, dec, l.suf != null ? l.suf : p.ysuf);
+        row.appendChild(val);
+        const band = p.layers.find((b) => b.type === "band" && b.s === l.s);
+        if (band) { const k = nearest(band.x, l.x[j]); row.appendChild(document.createTextNode(` (${fmt(band.lo[k], dec)} to ${fmt(band.hi[k], dec)})`)); }
+        const lab = document.createElement("span"); lab.textContent = spec.series[l.s]; row.appendChild(lab);
+        tip.appendChild(row);
+        if (l.type === "line" && !l.hidden && v != null) mk("circle", { cx: X(l.x[j]), cy: Y(v), r: 4, fill: color(l.s), class: "dot" }, dots);
+      });
+      dots.setAttribute("visibility", "visible");
+      tip.hidden = false;
+      const tw = tip.offsetWidth;
+      let left = cx + 12; if (left + tw > pw) left = cx - tw - 12;
+      tip.style.left = Math.max(0, left) + "px";
+      tip.style.top = svg.offsetTop + m.t + "px";
+    };
+    const hide = () => { cur = -1; tip.hidden = true; hair.setAttribute("visibility", "hidden"); dots.setAttribute("visibility", "hidden"); };
+    const pick = (px) => {
+      const v = x0 + ((px - m.l) / iw) * (x1 - x0);
+      if (lines.length || !bars.length) return nearest(xs, v);
+      let i = xs.findIndex((x) => v >= x && v < x + ref.w);
+      return i < 0 ? (v < xs[0] ? 0 : xs.length - 1) : i;
+    };
+    svg.addEventListener("pointermove", (e) => {
+      const r = svg.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+      if (px < m.l || px > m.l + iw || py < m.t || py > m.t + ih) return hide();
+      show_(pick(px));
+    });
+    svg.addEventListener("pointerleave", hide);
+    svg.addEventListener("focus", () => show_(cur >= 0 ? cur : Math.floor(xs.length / 2)));
+    svg.addEventListener("blur", hide);
+    svg.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { show_(Math.min(xs.length - 1, cur + 1)); e.preventDefault(); }
+      else if (e.key === "ArrowLeft") { show_(Math.max(0, cur - 1)); e.preventDefault(); }
+      else if (e.key === "Escape") hide();
+    });
+  }
+
+  function nearest(arr, v) {
+    let best = 0, d = Infinity;
+    for (let i = 0; i < arr.length; i++) { const e = Math.abs(arr[i] - v); if (e < d) { d = e; best = i; } }
+    return best;
+  }
+
+  document.querySelectorAll(".chart").forEach((root) => {
+    const spec = JSON.parse(root.querySelector("script.chart-data").textContent);
+    root.classList.add("ready");
+    let w = 0;
+    const go = () => { if (root.clientWidth !== w) { w = root.clientWidth; render(root, spec); } };
+    go();
+    if (window.ResizeObserver) new ResizeObserver(go).observe(root);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,8 @@
 # microeconomics_videos
 
-This repository contains replication materials for *The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics* by [M. Famulari](https://econweb.ucsd.edu/~mfamular/index.html) and [Z. Goodman](https://zgoodman.com).
+This repository contains replication materials for *The Effects of Incentivizing Video Watching: A Field Experiment in Intermediate Microeconomics* by [M. Famulari](https://econweb.ucsd.edu/~mfamular/index.html) and [Z. Goodman](https://www.zgoodman.com).
+
+**Companion site:** <https://zagoodman.github.io/microeconomics_videos/>
 
 ## Experiment Overview
 

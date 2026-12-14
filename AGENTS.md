@@ -35,6 +35,11 @@ The codebase separates data construction from analysis: `construction/` transfor
 5. **Paper Compilation** (`tex/`)
    - Run `./tex/build.sh` to compile `tex/paper/video_experiment.tex` (which inputs the generated tables and plots).
 
+6. **Paper Site** (`scripts/`, `site/`, `results/`)
+   - `uv run python scripts/export_results.py` writes every number the site quotes to `results/numbers.json` and rasterizes `tex/plots/*.pdf` to `results/figures/*.png`, plus `results/charts/*.json` (aggregate series for the interactive versions of those figures, built with the same `analysis/python/modules/figures.py` helpers as `make_figures.py`; no student-level rows). It reads `data/generated/` and checks each table-backed number against the committed `tex/tables/*.tex` cell, so rerun it after any table change. Site-only outputs not in the paper (no table check): the `lpolyscores` figure (drawn with matplotlib in the script) and the Micro B unique-video estimates by cohort (`pdsBUniqEighteen`/`Nineteen`, from `microb_videos_by_year.csv`).
+   - `site/content.md` is the page text; numbers appear only as `{{key}}` placeholders. Build it with the local site builder (not in this repo) into `site/_build/` (gitignored) and serve on 127.0.0.1 only.
+   - The public copy is `docs/` (committed; for GitHub Pages deployed from the branch's `/docs` folder). After building, run `python scripts/publish_site.py`: it copies `site/_build/` to `docs/`, drops `noindex`, and adds Google Scholar `citation_*` tags, Open Graph tags and `ScholarlyArticle` JSON-LD from `site/publish.json`. That file's `pdf` is a local path (hosted as `docs/paper.pdf`) until the JEE version exists; then set it to the journal URL and fill in `doi`. Rebuild and republish `docs/` whenever `content.md` or `numbers.json` changes, so the public page never lags the paper.
+
 ## Environment Setup
 
 - **Python**: `uv sync` (uses `pandas`, `numpy`, `scipy`, `matplotlib`, `pillow`, `openpyxl`).

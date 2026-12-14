@@ -1,0 +1,1112 @@
+{
+ "incentivePct": {
+  "text": "4",
+  "value": 4.0,
+  "desc": "grade weight moved from midterm 1 to the video requirement (%)"
+ },
+ "thresholdVideos": {
+  "text": "40",
+  "value": 40.0,
+  "desc": "videos required for the incentive"
+ },
+ "eligibleVideos": {
+  "text": "48",
+  "value": 48.0,
+  "desc": "incentive-eligible videos"
+ },
+ "handbookVideos": {
+  "text": "220",
+  "value": 220.0,
+  "desc": "videos in the IMVH"
+ },
+ "nSample": {
+  "text": "850",
+  "value": 850.0,
+  "desc": "students in the analysis sample (both years)"
+ },
+ "nBelow": {
+  "text": "430",
+  "value": 430.0,
+  "desc": "below-median students randomized (Control + Incentive)"
+ },
+ "nArm": {
+  "text": "215",
+  "value": 215.0,
+  "desc": "students per arm after consent"
+ },
+ "nMidTwo": {
+  "text": "395",
+  "value": 395.0,
+  "desc": "Control and Incentive students who took midterm 2"
+ },
+ "nFinal": {
+  "text": "374",
+  "value": 374.0,
+  "desc": "Control and Incentive students who took the final"
+ },
+ "nMicroB": {
+  "text": "214",
+  "value": 214.0,
+  "desc": "Control and Incentive students who took Micro B"
+ },
+ "pAttrMidTwo": {
+  "text": "0.75",
+  "value": 0.75279975,
+  "desc": "p-value, equal attrition before midterm 2"
+ },
+ "pAttrFinal": {
+  "text": "0.52",
+  "value": 0.51739693,
+  "desc": "p-value, equal attrition before the final"
+ },
+ "pAttrMicroB": {
+  "text": "0.05",
+  "value": 0.053450927,
+  "desc": "p-value, equal Micro B enrollment"
+ },
+ "microBRateCtrl": {
+  "text": "58",
+  "value": 58.16326530612245,
+  "desc": "Micro B enrollment, Control (% of those who saw assignment)"
+ },
+ "microBRateTreat": {
+  "text": "49",
+  "value": 48.54368932038835,
+  "desc": "Micro B enrollment, Incentive (% of those who saw assignment)"
+ },
+ "fsUniqMidTwo": {
+  "text": "7",
+  "value": 6.6254067,
+  "desc": "extra unique videos by mid2, model (1)"
+ },
+ "fsUniqMidTwoLo": {
+  "text": "4",
+  "value": 3.6155264405303997,
+  "desc": "extra unique videos by mid2, model (1) (95% CI low)"
+ },
+ "fsUniqMidTwoHi": {
+  "text": "10",
+  "value": 9.6352869594696,
+  "desc": "extra unique videos by mid2, model (1) (95% CI high)"
+ },
+ "fsUniqMidTwoMin": {
+  "text": "6",
+  "value": 5.9665971,
+  "desc": "extra unique videos by mid2, smallest of the four models"
+ },
+ "fsUniqMidTwoMax": {
+  "text": "7",
+  "value": 6.7900553,
+  "desc": "extra unique videos by mid2, largest of the four models"
+ },
+ "ctrlUniqMidTwo": {
+  "text": "23",
+  "value": 23.129534,
+  "desc": "unique videos by mid2, Control mean"
+ },
+ "fsHoursMidTwo": {
+  "text": "1.1",
+  "value": 1.0988175,
+  "desc": "extra hours of unique videos by mid2, model (1)"
+ },
+ "fsHoursMidTwoLo": {
+  "text": "0.6",
+  "value": 0.6002924639504801,
+  "desc": "extra hours of unique videos by mid2, model (1) (95% CI low)"
+ },
+ "fsHoursMidTwoHi": {
+  "text": "1.6",
+  "value": 1.59734253604952,
+  "desc": "extra hours of unique videos by mid2, model (1) (95% CI high)"
+ },
+ "ctrlHoursMidTwo": {
+  "text": "3.9",
+  "value": 3.8538773,
+  "desc": "hours of unique videos by mid2, Control mean"
+ },
+ "effFMidTwo": {
+  "text": "18.6",
+  "value": 18.61327579470994,
+  "desc": "Montiel Olea-Pflueger effective F, first stage for unique videos, mid2"
+ },
+ "arHourMidTwoLo": {
+  "text": "0.00",
+  "value": -0.000591,
+  "desc": "Anderson-Rubin 95% set, low, LATE per hour, mid2"
+ },
+ "arHourMidTwoHi": {
+  "text": "0.39",
+  "value": 0.391816,
+  "desc": "Anderson-Rubin 95% set, high, LATE per hour, mid2"
+ },
+ "fsUniqFinal": {
+  "text": "22",
+  "value": 21.554346,
+  "desc": "extra unique videos by final, model (1)"
+ },
+ "fsUniqFinalLo": {
+  "text": "19",
+  "value": 18.5257606281,
+  "desc": "extra unique videos by final, model (1) (95% CI low)"
+ },
+ "fsUniqFinalHi": {
+  "text": "25",
+  "value": 24.5829313719,
+  "desc": "extra unique videos by final, model (1) (95% CI high)"
+ },
+ "fsUniqFinalMin": {
+  "text": "20",
+  "value": 20.492989,
+  "desc": "extra unique videos by final, smallest of the four models"
+ },
+ "fsUniqFinalMax": {
+  "text": "22",
+  "value": 21.554346,
+  "desc": "extra unique videos by final, largest of the four models"
+ },
+ "ctrlUniqFinal": {
+  "text": "34",
+  "value": 33.951088,
+  "desc": "unique videos by final, Control mean"
+ },
+ "fsHoursFinal": {
+  "text": "3.4",
+  "value": 3.4293792,
+  "desc": "extra hours of unique videos by final, model (1)"
+ },
+ "fsHoursFinalLo": {
+  "text": "2.9",
+  "value": 2.93715337064864,
+  "desc": "extra hours of unique videos by final, model (1) (95% CI low)"
+ },
+ "fsHoursFinalHi": {
+  "text": "3.9",
+  "value": 3.92160502935136,
+  "desc": "extra hours of unique videos by final, model (1) (95% CI high)"
+ },
+ "ctrlHoursFinal": {
+  "text": "5.5",
+  "value": 5.5373068,
+  "desc": "hours of unique videos by final, Control mean"
+ },
+ "effFFinal": {
+  "text": "194.6",
+  "value": 194.5746403747409,
+  "desc": "Montiel Olea-Pflueger effective F, first stage for unique videos, final"
+ },
+ "arHourFinalLo": {
+  "text": "0.00",
+  "value": 0.000366,
+  "desc": "Anderson-Rubin 95% set, low, LATE per hour, final"
+ },
+ "arHourFinalHi": {
+  "text": "0.10",
+  "value": 0.102476,
+  "desc": "Anderson-Rubin 95% set, high, LATE per hour, final"
+ },
+ "fsUniqFinalPct": {
+  "text": "63",
+  "value": 63.48646617746095,
+  "desc": "extra unique videos by the final as % of the Control mean"
+ },
+ "fsUniqFinalPctLo": {
+  "text": "55",
+  "value": 54.5660293069253,
+  "desc": "95% CI lo of fsUniqFinalPct (Control mean treated as fixed)"
+ },
+ "fsUniqFinalPctHi": {
+  "text": "72",
+  "value": 72.40690304799658,
+  "desc": "95% CI hi of fsUniqFinalPct (Control mean treated as fixed)"
+ },
+ "rfMidTwo": {
+  "text": "0.18",
+  "value": 0.17607272,
+  "desc": "ITT on mid2 score (SD), model (1)"
+ },
+ "rfMidTwoLo": {
+  "text": "0.00",
+  "value": -0.0009008025262079999,
+  "desc": "ITT on mid2 score (SD), model (1) (95% CI low)"
+ },
+ "rfMidTwoHi": {
+  "text": "0.35",
+  "value": 0.353046242526208,
+  "desc": "ITT on mid2 score (SD), model (1) (95% CI high)"
+ },
+ "rfMidTwoMin": {
+  "text": "0.17",
+  "value": 0.17435764,
+  "desc": "ITT on mid2 score (SD), smallest of the four models"
+ },
+ "rfMidTwoMax": {
+  "text": "0.18",
+  "value": 0.18332015,
+  "desc": "ITT on mid2 score (SD), largest of the four models"
+ },
+ "lateHourMidTwo": {
+  "text": "0.16",
+  "value": 0.16023836,
+  "desc": "LATE per hour of unique video on mid2 (SD), model (1)"
+ },
+ "lateHourMidTwoLo": {
+  "text": "−0.01",
+  "value": -0.011079704043884003,
+  "desc": "LATE per hour of unique video on mid2 (SD), model (1) (95% CI low)"
+ },
+ "lateHourMidTwoHi": {
+  "text": "0.33",
+  "value": 0.33155642404388397,
+  "desc": "LATE per hour of unique video on mid2 (SD), model (1) (95% CI high)"
+ },
+ "lateHourMidTwoMin": {
+  "text": "0.16",
+  "value": 0.16023836,
+  "desc": "LATE per hour of unique video on mid2 (SD), smallest of the four models"
+ },
+ "lateHourMidTwoMax": {
+  "text": "0.18",
+  "value": 0.18083927,
+  "desc": "LATE per hour of unique video on mid2 (SD), largest of the four models"
+ },
+ "lateTenMidTwo": {
+  "text": "0.27",
+  "value": 0.26575384,
+  "desc": "LATE per 10 unique videos on mid2 (SD), model (1)"
+ },
+ "lateTenMidTwoLo": {
+  "text": "−0.02",
+  "value": -0.019474409417560012,
+  "desc": "LATE per 10 unique videos on mid2 (SD), model (1) (95% CI low)"
+ },
+ "lateTenMidTwoHi": {
+  "text": "0.55",
+  "value": 0.5509820894175601,
+  "desc": "LATE per 10 unique videos on mid2 (SD), model (1) (95% CI high)"
+ },
+ "lateTenMidTwoMin": {
+  "text": "0.27",
+  "value": 0.26575384,
+  "desc": "LATE per 10 unique videos on mid2 (SD), smallest of the four models"
+ },
+ "lateTenMidTwoMax": {
+  "text": "0.30",
+  "value": 0.29951498,
+  "desc": "LATE per 10 unique videos on mid2 (SD), largest of the four models"
+ },
+ "rfFinal": {
+  "text": "0.17",
+  "value": 0.17482425,
+  "desc": "ITT on final score (SD), model (1)"
+ },
+ "rfFinalLo": {
+  "text": "0.00",
+  "value": 0.0009963756155199899,
+  "desc": "ITT on final score (SD), model (1) (95% CI low)"
+ },
+ "rfFinalHi": {
+  "text": "0.35",
+  "value": 0.34865212438448,
+  "desc": "ITT on final score (SD), model (1) (95% CI high)"
+ },
+ "rfFinalMin": {
+  "text": "0.14",
+  "value": 0.13841444,
+  "desc": "ITT on final score (SD), smallest of the four models"
+ },
+ "rfFinalMax": {
+  "text": "0.17",
+  "value": 0.17482425,
+  "desc": "ITT on final score (SD), largest of the four models"
+ },
+ "lateHourFinal": {
+  "text": "0.05",
+  "value": 0.050978396,
+  "desc": "LATE per hour of unique video on final (SD), model (1)"
+ },
+ "lateHourFinalLo": {
+  "text": "0.00",
+  "value": 0.0006684387574120015,
+  "desc": "LATE per hour of unique video on final (SD), model (1) (95% CI low)"
+ },
+ "lateHourFinalHi": {
+  "text": "0.10",
+  "value": 0.101288353242588,
+  "desc": "LATE per hour of unique video on final (SD), model (1) (95% CI high)"
+ },
+ "lateHourFinalMin": {
+  "text": "0.04",
+  "value": 0.042938307,
+  "desc": "LATE per hour of unique video on final (SD), smallest of the four models"
+ },
+ "lateHourFinalMax": {
+  "text": "0.05",
+  "value": 0.05180151,
+  "desc": "LATE per hour of unique video on final (SD), largest of the four models"
+ },
+ "lateTenFinal": {
+  "text": "0.08",
+  "value": 0.081108585,
+  "desc": "LATE per 10 unique videos on final (SD), model (1)"
+ },
+ "lateTenFinalLo": {
+  "text": "0.00",
+  "value": 0.0009725325937119944,
+  "desc": "LATE per 10 unique videos on final (SD), model (1) (95% CI low)"
+ },
+ "lateTenFinalHi": {
+  "text": "0.16",
+  "value": 0.161244637406288,
+  "desc": "LATE per 10 unique videos on final (SD), model (1) (95% CI high)"
+ },
+ "lateTenFinalMin": {
+  "text": "0.07",
+  "value": 0.068442106,
+  "desc": "LATE per 10 unique videos on final (SD), smallest of the four models"
+ },
+ "lateTenFinalMax": {
+  "text": "0.08",
+  "value": 0.082449824,
+  "desc": "LATE per 10 unique videos on final (SD), largest of the four models"
+ },
+ "creditHourMidTwoMin": {
+  "text": "0.18",
+  "value": 0.1807857009017678,
+  "desc": "LATE per credit-eligible hour on mid2 (SD), smallest of the four models"
+ },
+ "creditHourMidTwoMax": {
+  "text": "0.21",
+  "value": 0.2063507595278879,
+  "desc": "LATE per credit-eligible hour on mid2 (SD), largest of the four models"
+ },
+ "creditHourFinalMin": {
+  "text": "0.04",
+  "value": 0.044669226844436,
+  "desc": "LATE per credit-eligible hour on final (SD), smallest of the four models"
+ },
+ "creditHourFinalMax": {
+  "text": "0.05",
+  "value": 0.0542419101733257,
+  "desc": "LATE per credit-eligible hour on final (SD), largest of the four models"
+ },
+ "spGpaAll": {
+  "text": "0.13",
+  "value": 0.12526289,
+  "desc": "ITT on term GPA, all classes, model (1)"
+ },
+ "spGpaAllLo": {
+  "text": "0.00",
+  "value": 0.004429917741887987,
+  "desc": "ITT on term GPA, all classes, model (1) (95% CI low)"
+ },
+ "spGpaAllHi": {
+  "text": "0.25",
+  "value": 0.24609586225811197,
+  "desc": "ITT on term GPA, all classes, model (1) (95% CI high)"
+ },
+ "ctrlGpaAll": {
+  "text": "2.59",
+  "value": 2.5919118,
+  "desc": "term GPA, all classes, Control mean"
+ },
+ "spGpaExA": {
+  "text": "0.10",
+  "value": 0.10337088,
+  "desc": "ITT on term GPA excluding Micro A, model (1)"
+ },
+ "spGpaExALo": {
+  "text": "−0.04",
+  "value": -0.03848485819858399,
+  "desc": "ITT on term GPA excluding Micro A, model (1) (95% CI low)"
+ },
+ "spGpaExAHi": {
+  "text": "0.25",
+  "value": 0.245226618198584,
+  "desc": "ITT on term GPA excluding Micro A, model (1) (95% CI high)"
+ },
+ "ctrlGpaExA": {
+  "text": "2.75",
+  "value": 2.7466261,
+  "desc": "term GPA excluding Micro A, Control mean"
+ },
+ "spPassed": {
+  "text": "0.1",
+  "value": 0.075370602,
+  "desc": "ITT on classes passed this term, model (1)"
+ },
+ "spPassedLo": {
+  "text": "−0.1",
+  "value": -0.108131133338056,
+  "desc": "ITT on classes passed this term, model (1) (95% CI low)"
+ },
+ "spPassedHi": {
+  "text": "0.3",
+  "value": 0.258872337338056,
+  "desc": "ITT on classes passed this term, model (1) (95% CI high)"
+ },
+ "ctrlPassed": {
+  "text": "3.3",
+  "value": 3.2826087,
+  "desc": "classes passed this term, Control mean"
+ },
+ "spGpaExAWorstLo": {
+  "text": "−0.05",
+  "value": -0.05145071852456401,
+  "desc": "lowest 95% CI bound across models, term GPA excluding Micro A"
+ },
+ "spGpaExAWorstLoPct": {
+  "text": "2",
+  "value": 1.8732334380920657,
+  "desc": "that bound as % of the Control mean"
+ },
+ "stAttend": {
+  "text": "−0.1",
+  "value": -0.075821981,
+  "desc": "ITT on attendance checks, model (1)"
+ },
+ "stAttendLo": {
+  "text": "−0.4",
+  "value": -0.42110778049944,
+  "desc": "ITT on attendance checks, model (1) (95% CI low)"
+ },
+ "stAttendHi": {
+  "text": "0.3",
+  "value": 0.26946381849944,
+  "desc": "ITT on attendance checks, model (1) (95% CI high)"
+ },
+ "ctrlAttend": {
+  "text": "5.9",
+  "value": 5.9076085,
+  "desc": "attendance checks, Control mean"
+ },
+ "stViews": {
+  "text": "11",
+  "value": 10.642537,
+  "desc": "ITT on discussion board views, model (1)"
+ },
+ "stViewsLo": {
+  "text": "−4",
+  "value": -4.338255953524401,
+  "desc": "ITT on discussion board views, model (1) (95% CI low)"
+ },
+ "stViewsHi": {
+  "text": "26",
+  "value": 25.623329953524404,
+  "desc": "ITT on discussion board views, model (1) (95% CI high)"
+ },
+ "ctrlViews": {
+  "text": "50",
+  "value": 49.809784,
+  "desc": "discussion board views, Control mean"
+ },
+ "stQuestions": {
+  "text": "0.3",
+  "value": 0.31527928,
+  "desc": "ITT on discussion board questions, model (1)"
+ },
+ "stQuestionsLo": {
+  "text": "−0.2",
+  "value": -0.18448851042300007,
+  "desc": "ITT on discussion board questions, model (1) (95% CI low)"
+ },
+ "stQuestionsHi": {
+  "text": "0.8",
+  "value": 0.8150470704230001,
+  "desc": "ITT on discussion board questions, model (1) (95% CI high)"
+ },
+ "ctrlQuestions": {
+  "text": "0.5",
+  "value": 0.53260869,
+  "desc": "discussion board questions, Control mean"
+ },
+ "stTutor": {
+  "text": "0.1",
+  "value": 0.051615886,
+  "desc": "ITT on tutoring visits, model (1)"
+ },
+ "stTutorLo": {
+  "text": "−0.2",
+  "value": -0.20605621036028005,
+  "desc": "ITT on tutoring visits, model (1) (95% CI low)"
+ },
+ "stTutorHi": {
+  "text": "0.3",
+  "value": 0.30928798236028004,
+  "desc": "ITT on tutoring visits, model (1) (95% CI high)"
+ },
+ "ctrlTutor": {
+  "text": "0.4",
+  "value": 0.40760869,
+  "desc": "tutoring visits, Control mean"
+ },
+ "tookB": {
+  "text": "−7",
+  "value": -7.3387012,
+  "desc": "ITT on taking Micro B next quarter (pp), model (1)"
+ },
+ "tookBLo": {
+  "text": "−17",
+  "value": -17.0876426905204,
+  "desc": "ITT on taking Micro B next quarter (pp), model (1) (95% CI low)"
+ },
+ "tookBHi": {
+  "text": "2",
+  "value": 2.4102402905203997,
+  "desc": "ITT on taking Micro B next quarter (pp), model (1) (95% CI high)"
+ },
+ "tookBMin": {
+  "text": "−8",
+  "value": -7.524193799999999,
+  "desc": "ITT on taking Micro B (pp), smallest of the four models"
+ },
+ "tookBMax": {
+  "text": "−7",
+  "value": -7.228915399999999,
+  "desc": "ITT on taking Micro B (pp), largest of the four models"
+ },
+ "ctrlTookB": {
+  "text": "61",
+  "value": 61.413044000000006,
+  "desc": "Micro B enrollment, Control mean (%)"
+ },
+ "tookBDropMin": {
+  "text": "7",
+  "value": 7.228915399999999,
+  "desc": "drop in Micro B enrollment (pp), smallest of the four models"
+ },
+ "tookBDropMax": {
+  "text": "8",
+  "value": 7.524193799999999,
+  "desc": "drop in Micro B enrollment (pp), largest of the four models"
+ },
+ "tookBNineteen": {
+  "text": "−14",
+  "value": -14.48826818023644,
+  "desc": "ITT on taking Micro B, 2019 (pp), model (1)"
+ },
+ "tookBNineteenSe": {
+  "text": "7",
+  "value": 6.80917805535815,
+  "desc": "its standard error, 2019 (pp)"
+ },
+ "tookBNineteenLo": {
+  "text": "−28",
+  "value": -27.834012038328424,
+  "desc": "ITT on taking Micro B, 2019 (pp), model (1) (95% CI low)"
+ },
+ "tookBNineteenHi": {
+  "text": "−1",
+  "value": -1.1425243221444585,
+  "desc": "ITT on taking Micro B, 2019 (pp), model (1) (95% CI high)"
+ },
+ "tookBEighteen": {
+  "text": "0",
+  "value": 0.09673143202877,
+  "desc": "ITT on taking Micro B, 2018 (pp), model (1)"
+ },
+ "tookBEighteenSe": {
+  "text": "7",
+  "value": 7.30255269204127,
+  "desc": "its standard error, 2018 (pp)"
+ },
+ "tookBEighteenLo": {
+  "text": "−14",
+  "value": -14.216008952475205,
+  "desc": "ITT on taking Micro B, 2018 (pp), model (1) (95% CI low)"
+ },
+ "tookBEighteenHi": {
+  "text": "14",
+  "value": 14.409471816532745,
+  "desc": "ITT on taking Micro B, 2018 (pp), model (1) (95% CI high)"
+ },
+ "pdsBUniqEighteen": {
+  "text": "10",
+  "value": 9.619779128018518,
+  "desc": "PDS effect on unique videos in Micro B, 2018"
+ },
+ "pdsBUniqEighteenLo": {
+  "text": "1",
+  "value": 0.6414822045819815,
+  "desc": "PDS effect on unique videos in Micro B, 2018 (95% CI low)"
+ },
+ "pdsBUniqEighteenHi": {
+  "text": "19",
+  "value": 18.598076051455052,
+  "desc": "PDS effect on unique videos in Micro B, 2018 (95% CI high)"
+ },
+ "pdsBUniqNineteen": {
+  "text": "8",
+  "value": 8.110410934784763,
+  "desc": "PDS effect on unique videos in Micro B, 2019"
+ },
+ "pdsBUniqNineteenLo": {
+  "text": "1",
+  "value": 0.6853442749928886,
+  "desc": "PDS effect on unique videos in Micro B, 2019 (95% CI low)"
+ },
+ "pdsBUniqNineteenHi": {
+  "text": "16",
+  "value": 15.535477594576637,
+  "desc": "PDS effect on unique videos in Micro B, 2019 (95% CI high)"
+ },
+ "tookBDiffPMin": {
+  "text": "0.08",
+  "value": 0.0807780771601736,
+  "desc": "p-value, 2019 vs 2018 difference in the Micro B enrollment effect, smallest across models"
+ },
+ "tookBDiffPMax": {
+  "text": "0.20",
+  "value": 0.2014490829645036,
+  "desc": "p-value, 2019 vs 2018 difference in the Micro B enrollment effect, largest across models"
+ },
+ "tookBAll": {
+  "text": "−9",
+  "value": -8.85762787005194,
+  "desc": "ITT on taking Micro B, all students who observed assignment (pp)"
+ },
+ "tookBAllLo": {
+  "text": "−18",
+  "value": -18.20526167050334,
+  "desc": "ITT on taking Micro B, all students who observed assignment (pp) (95% CI low)"
+ },
+ "tookBAllHi": {
+  "text": "0",
+  "value": 0.49000593039945883,
+  "desc": "ITT on taking Micro B, all students who observed assignment (pp) (95% CI high)"
+ },
+ "microBRawGap": {
+  "text": "10",
+  "value": 9.619575985734095,
+  "desc": "raw gap in Micro B enrollment, Control minus Incentive, among those who saw assignment (pp)"
+ },
+ "pdsBUniq": {
+  "text": "8",
+  "value": 8.3870373,
+  "desc": "PDS effect on unique videos in Micro B"
+ },
+ "pdsBUniqLo": {
+  "text": "3",
+  "value": 2.7106070068795995,
+  "desc": "PDS effect on unique videos in Micro B (95% CI low)"
+ },
+ "pdsBUniqHi": {
+  "text": "14",
+  "value": 14.0634675931204,
+  "desc": "PDS effect on unique videos in Micro B (95% CI high)"
+ },
+ "ctrlBUniq": {
+  "text": "20",
+  "value": 19.947369,
+  "desc": "unique videos in Micro B, Control mean"
+ },
+ "ipwBUniq": {
+  "text": "12",
+  "value": 11.508835,
+  "desc": "IPW effect on unique videos in Micro B"
+ },
+ "ipwBUniqLo": {
+  "text": "5",
+  "value": 5.355111921642799,
+  "desc": "IPW effect on unique videos in Micro B (95% CI low)"
+ },
+ "ipwBUniqHi": {
+  "text": "18",
+  "value": 17.6625580783572,
+  "desc": "IPW effect on unique videos in Micro B (95% CI high)"
+ },
+ "leeBUniqLo": {
+  "text": "1",
+  "value": 1.16511983201493,
+  "desc": "generalized Lee bound, lower, unique videos in Micro B"
+ },
+ "leeBUniqHi": {
+  "text": "16",
+  "value": 16.4174690663957,
+  "desc": "generalized Lee bound, upper, unique videos in Micro B"
+ },
+ "leeBUniqCiLo": {
+  "text": "−6",
+  "value": -5.73249107079573,
+  "desc": "generalized Lee bound 95% CI low, unique videos in Micro B"
+ },
+ "leeBUniqCiHi": {
+  "text": "23",
+  "value": 23.3361804967455,
+  "desc": "generalized Lee bound 95% CI high, unique videos in Micro B"
+ },
+ "pdsBHours": {
+  "text": "1.3",
+  "value": 1.2857524,
+  "desc": "PDS effect on hours of unique videos in Micro B"
+ },
+ "pdsBHoursLo": {
+  "text": "0.4",
+  "value": 0.44121669136527997,
+  "desc": "PDS effect on hours of unique videos in Micro B (95% CI low)"
+ },
+ "pdsBHoursHi": {
+  "text": "2.1",
+  "value": 2.13028810863472,
+  "desc": "PDS effect on hours of unique videos in Micro B (95% CI high)"
+ },
+ "ctrlBHours": {
+  "text": "2.9",
+  "value": 2.9265766,
+  "desc": "hours of unique videos in Micro B, Control mean"
+ },
+ "ipwBHours": {
+  "text": "1.8",
+  "value": 1.7606703,
+  "desc": "IPW effect on hours of unique videos in Micro B"
+ },
+ "ipwBHoursLo": {
+  "text": "0.8",
+  "value": 0.8478122650882,
+  "desc": "IPW effect on hours of unique videos in Micro B (95% CI low)"
+ },
+ "ipwBHoursHi": {
+  "text": "2.7",
+  "value": 2.6735283349117998,
+  "desc": "IPW effect on hours of unique videos in Micro B (95% CI high)"
+ },
+ "leeBHoursLo": {
+  "text": "0.2",
+  "value": 0.219788814520549,
+  "desc": "generalized Lee bound, lower, hours of unique videos in Micro B"
+ },
+ "leeBHoursHi": {
+  "text": "2.5",
+  "value": 2.51081052004258,
+  "desc": "generalized Lee bound, upper, hours of unique videos in Micro B"
+ },
+ "leeBHoursCiLo": {
+  "text": "−0.8",
+  "value": -0.807401488659755,
+  "desc": "generalized Lee bound 95% CI low, hours of unique videos in Micro B"
+ },
+ "leeBHoursCiHi": {
+  "text": "3.6",
+  "value": 3.55029774409227,
+  "desc": "generalized Lee bound 95% CI high, hours of unique videos in Micro B"
+ },
+ "pdsBFinal": {
+  "text": "0.12",
+  "value": 0.11856392,
+  "desc": "PDS effect on Micro B final exam score (SD)"
+ },
+ "pdsBFinalLo": {
+  "text": "−0.15",
+  "value": -0.14774211177488006,
+  "desc": "PDS effect on Micro B final exam score (SD) (95% CI low)"
+ },
+ "pdsBFinalHi": {
+  "text": "0.38",
+  "value": 0.38486995177488004,
+  "desc": "PDS effect on Micro B final exam score (SD) (95% CI high)"
+ },
+ "ctrlBFinal": {
+  "text": "0.00",
+  "value": -2.6538574e-09,
+  "desc": "Micro B final exam score (SD), Control mean"
+ },
+ "ipwBFinal": {
+  "text": "0.12",
+  "value": 0.11753669,
+  "desc": "IPW effect on Micro B final exam score (SD)"
+ },
+ "ipwBFinalLo": {
+  "text": "−0.18",
+  "value": -0.17545862235459997,
+  "desc": "IPW effect on Micro B final exam score (SD) (95% CI low)"
+ },
+ "ipwBFinalHi": {
+  "text": "0.41",
+  "value": 0.41053200235459997,
+  "desc": "IPW effect on Micro B final exam score (SD) (95% CI high)"
+ },
+ "leeBFinalLo": {
+  "text": "−0.43",
+  "value": -0.426528306505329,
+  "desc": "generalized Lee bound, lower, Micro B final exam score (SD)"
+ },
+ "leeBFinalHi": {
+  "text": "0.60",
+  "value": 0.603895233208271,
+  "desc": "generalized Lee bound, upper, Micro B final exam score (SD)"
+ },
+ "leeBFinalCiLo": {
+  "text": "−0.79",
+  "value": -0.794664019514964,
+  "desc": "generalized Lee bound 95% CI low, Micro B final exam score (SD)"
+ },
+ "leeBFinalCiHi": {
+  "text": "0.94",
+  "value": 0.94475081682819,
+  "desc": "generalized Lee bound 95% CI high, Micro B final exam score (SD)"
+ },
+ "hetMidOneMidTwo": {
+  "text": "0.01",
+  "value": 0.0091931028,
+  "desc": "interaction, Incentive x midterm 1 score (SD), mid2 (SD)"
+ },
+ "hetMidOneMidTwoLo": {
+  "text": "−0.16",
+  "value": -0.159902726621188,
+  "desc": "interaction, Incentive x midterm 1 score (SD), mid2 (SD) (95% CI low)"
+ },
+ "hetMidOneMidTwoHi": {
+  "text": "0.18",
+  "value": 0.178288932221188,
+  "desc": "interaction, Incentive x midterm 1 score (SD), mid2 (SD) (95% CI high)"
+ },
+ "hetMidOneFinal": {
+  "text": "0.00",
+  "value": 0.0019628464,
+  "desc": "interaction, Incentive x midterm 1 score (SD), final (SD)"
+ },
+ "hetMidOneFinalLo": {
+  "text": "−0.19",
+  "value": -0.18503899264925602,
+  "desc": "interaction, Incentive x midterm 1 score (SD), final (SD) (95% CI low)"
+ },
+ "hetMidOneFinalHi": {
+  "text": "0.19",
+  "value": 0.18896468544925601,
+  "desc": "interaction, Incentive x midterm 1 score (SD), final (SD) (95% CI high)"
+ },
+ "hetPreUniqMidTwo": {
+  "text": "0.02",
+  "value": 0.019895382,
+  "desc": "interaction, Incentive x pretreatment unique videos, mid2 (SD)"
+ },
+ "hetPreUniqMidTwoLo": {
+  "text": "0.00",
+  "value": -0.0009969777357320027,
+  "desc": "interaction, Incentive x pretreatment unique videos, mid2 (SD) (95% CI low)"
+ },
+ "hetPreUniqMidTwoHi": {
+  "text": "0.04",
+  "value": 0.040787741735732005,
+  "desc": "interaction, Incentive x pretreatment unique videos, mid2 (SD) (95% CI high)"
+ },
+ "hetPreUniqFinal": {
+  "text": "0.00",
+  "value": 0.0010049191,
+  "desc": "interaction, Incentive x pretreatment unique videos, final (SD)"
+ },
+ "hetPreUniqFinalLo": {
+  "text": "−0.02",
+  "value": -0.019871012217483996,
+  "desc": "interaction, Incentive x pretreatment unique videos, final (SD) (95% CI low)"
+ },
+ "hetPreUniqFinalHi": {
+  "text": "0.02",
+  "value": 0.021880850417484,
+  "desc": "interaction, Incentive x pretreatment unique videos, final (SD) (95% CI high)"
+ },
+ "hetTransferMidTwo": {
+  "text": "−0.14",
+  "value": -0.13918497,
+  "desc": "interaction, Incentive x transfer student, mid2 (SD)"
+ },
+ "hetTransferMidTwoLo": {
+  "text": "−0.50",
+  "value": -0.49723603463108,
+  "desc": "interaction, Incentive x transfer student, mid2 (SD) (95% CI low)"
+ },
+ "hetTransferMidTwoHi": {
+  "text": "0.22",
+  "value": 0.21886609463108006,
+  "desc": "interaction, Incentive x transfer student, mid2 (SD) (95% CI high)"
+ },
+ "hetTransferFinal": {
+  "text": "0.13",
+  "value": 0.13038461,
+  "desc": "interaction, Incentive x transfer student, final (SD)"
+ },
+ "hetTransferFinalLo": {
+  "text": "−0.22",
+  "value": -0.21861626206216,
+  "desc": "interaction, Incentive x transfer student, final (SD) (95% CI low)"
+ },
+ "hetTransferFinalHi": {
+  "text": "0.48",
+  "value": 0.47938548206216003,
+  "desc": "interaction, Incentive x transfer student, final (SD) (95% CI high)"
+ },
+ "hetFemaleMidTwo": {
+  "text": "−0.21",
+  "value": -0.20754717,
+  "desc": "interaction, Incentive x female, mid2 (SD)"
+ },
+ "hetFemaleMidTwoLo": {
+  "text": "−0.57",
+  "value": -0.5704873844287199,
+  "desc": "interaction, Incentive x female, mid2 (SD) (95% CI low)"
+ },
+ "hetFemaleMidTwoHi": {
+  "text": "0.16",
+  "value": 0.15539304442871998,
+  "desc": "interaction, Incentive x female, mid2 (SD) (95% CI high)"
+ },
+ "hetFemaleFinal": {
+  "text": "−0.32",
+  "value": -0.32227254,
+  "desc": "interaction, Incentive x female, final (SD)"
+ },
+ "hetFemaleFinalLo": {
+  "text": "−0.69",
+  "value": -0.69025836815248,
+  "desc": "interaction, Incentive x female, final (SD) (95% CI low)"
+ },
+ "hetFemaleFinalHi": {
+  "text": "0.05",
+  "value": 0.04571328815247999,
+  "desc": "interaction, Incentive x female, final (SD) (95% CI high)"
+ },
+ "hetAsianMidTwo": {
+  "text": "−0.40",
+  "value": -0.40236843,
+  "desc": "interaction, Incentive x Asian, mid2 (SD)"
+ },
+ "hetAsianMidTwoLo": {
+  "text": "−0.77",
+  "value": -0.7729291216582,
+  "desc": "interaction, Incentive x Asian, mid2 (SD) (95% CI low)"
+ },
+ "hetAsianMidTwoHi": {
+  "text": "−0.03",
+  "value": -0.03180773834179995,
+  "desc": "interaction, Incentive x Asian, mid2 (SD) (95% CI high)"
+ },
+ "hetAsianFinal": {
+  "text": "−0.22",
+  "value": -0.21546422,
+  "desc": "interaction, Incentive x Asian, final (SD)"
+ },
+ "hetAsianFinalLo": {
+  "text": "−0.57",
+  "value": -0.56817281475988,
+  "desc": "interaction, Incentive x Asian, final (SD) (95% CI low)"
+ },
+ "hetAsianFinalHi": {
+  "text": "0.14",
+  "value": 0.13724437475988002,
+  "desc": "interaction, Incentive x Asian, final (SD) (95% CI high)"
+ },
+ "hetWhiteMidTwo": {
+  "text": "0.64",
+  "value": 0.6380493,
+  "desc": "interaction, Incentive x White, mid2 (SD)"
+ },
+ "hetWhiteMidTwoLo": {
+  "text": "0.13",
+  "value": 0.128089696777,
+  "desc": "interaction, Incentive x White, mid2 (SD) (95% CI low)"
+ },
+ "hetWhiteMidTwoHi": {
+  "text": "1.15",
+  "value": 1.148008903223,
+  "desc": "interaction, Incentive x White, mid2 (SD) (95% CI high)"
+ },
+ "hetWhiteFinal": {
+  "text": "0.27",
+  "value": 0.27142107,
+  "desc": "interaction, Incentive x White, final (SD)"
+ },
+ "hetWhiteFinalLo": {
+  "text": "−0.22",
+  "value": -0.21887027488336003,
+  "desc": "interaction, Incentive x White, final (SD) (95% CI low)"
+ },
+ "hetWhiteFinalHi": {
+  "text": "0.76",
+  "value": 0.7617124148833601,
+  "desc": "interaction, Incentive x White, final (SD) (95% CI high)"
+ },
+ "shareMetTreat": {
+  "text": "91",
+  "value": 90.52631578947368,
+  "desc": "Incentive final-takers with 40+ eligible videos (%)"
+ },
+ "shareMetCtrl": {
+  "text": "11",
+  "value": 11.41304347826087,
+  "desc": "Control final-takers with 40+ eligible videos (%)"
+ },
+ "shareFortyFive": {
+  "text": "54",
+  "value": 54.21052631578947,
+  "desc": "Incentive final-takers with 45+ eligible videos (%)"
+ },
+ "shareAllEligible": {
+  "text": "23",
+  "value": 22.63157894736842,
+  "desc": "Incentive final-takers who watched all 48 eligible videos (%)"
+ },
+ "shareAtThreshold": {
+  "text": "9",
+  "value": 8.947368421052632,
+  "desc": "Incentive final-takers at 40-41 eligible videos (%)"
+ },
+ "shareAbove": {
+  "text": "85",
+  "value": 85.26315789473684,
+  "desc": "Incentive final-takers with more than 40 eligible videos (%)"
+ },
+ "nAllEligible": {
+  "text": "43",
+  "value": 43.0,
+  "desc": "Incentive final-takers who watched all 48 eligible videos"
+ },
+ "nIncentFinal": {
+  "text": "190",
+  "value": 190.0,
+  "desc": "Incentive final-takers"
+ },
+ "bingeCtrl": {
+  "text": "21",
+  "value": 20.652173913043477,
+  "desc": "Ctrl: share who watched 20+ unique videos in one week (%)"
+ },
+ "bingeFortyCtrl": {
+  "text": "3",
+  "value": 2.717391304347826,
+  "desc": "Ctrl: share who watched 40+ unique videos in one week (%)"
+ },
+ "bingeTreat": {
+  "text": "58",
+  "value": 57.89473684210527,
+  "desc": "Treat: share who watched 20+ unique videos in one week (%)"
+ },
+ "bingeFortyTreat": {
+  "text": "11",
+  "value": 11.052631578947368,
+  "desc": "Treat: share who watched 40+ unique videos in one week (%)"
+ },
+ "vidRateIncTreat": {
+  "text": "92",
+  "value": 92.07236842105262,
+  "desc": "incentivized videos: mean % of Incentive arm watching each (%)"
+ },
+ "vidRateIncCtrl": {
+  "text": "49",
+  "value": 49.411231884057976,
+  "desc": "incentivized videos: mean % of Control arm watching each (%)"
+ },
+ "vidGapNonInc": {
+  "text": "5",
+  "value": 5.232265446224257,
+  "desc": "non-incentivized videos: mean Incentive minus Control watch rate (pp)"
+ },
+ "nVidInc": {
+  "text": "48",
+  "value": 48.0,
+  "desc": "incentivized videos"
+ },
+ "nVidNonInc": {
+  "text": "25",
+  "value": 25.0,
+  "desc": "non-incentivized videos in the watch-rate figure"
+ }
+}
