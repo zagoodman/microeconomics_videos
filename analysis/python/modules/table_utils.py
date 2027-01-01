@@ -45,7 +45,7 @@ def convert_to_latex(
     longtable=False,
     scalewidth=True,
     stars=True,
-    regnote=True,
+    regnote="\\Regnote",
 ):
     """
     Takes dataframe dft and spits out tex table given options.
@@ -62,12 +62,14 @@ def convert_to_latex(
                      Cannot combine longtable and scalewidth.
     - scalewidth     if True, scales the table to fit the tex linewidth
     - stars          if True, wraps * in \\sym{}
-    - regnote        if True, appends \\Regnote to note. Ignored if longtable.
+    - regnote        standard-error and star macro appended to note (defined in preamble.tex):
+                     \\Regnote, \\Modelsnote{...}, or \\Meannote. Empty string for none.
+                     Ignored if longtable.
     """
     assert isinstance(dft, pd.core.frame.DataFrame)
-    for var in [column_format, caption, label, note]:
+    for var in [column_format, caption, label, note, regnote]:
         assert isinstance(var, str)
-    for var in [observations, longtable, scalewidth, stars, regnote]:
+    for var in [observations, longtable, scalewidth, stars]:
         assert isinstance(var, bool)
     assert not (longtable and scalewidth)
 
@@ -92,7 +94,7 @@ def convert_to_latex(
         t_str = addendum + t_str
 
         if regnote:
-            addendum = "\\Fignote{" + note + " \\Regnote} \n\\end{threeparttable}"
+            addendum = "\\Fignote{" + note + " " + regnote + "} \n\\end{threeparttable}"
         else:
             addendum = "\\Fignote{" + note + "} \n\\end{threeparttable}"
         if scalewidth:
