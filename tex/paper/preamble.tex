@@ -230,7 +230,13 @@
 \newcommand{\sym}[1]{\rlap{#1}}
 
 % Probability note for regression tables (JEE format: single-line, italicized p, no trailing period)
-\newcommand{\Regnote}{Standard errors in parentheses are robust to heteroskedasticity.\par\noindent $^{*}p < .10$; $^{**}p < .05$; $^{***}p < .01$}
+\newcommand{\Starnote}{\par\noindent $^{*}p < .10$; $^{**}p < .05$; $^{***}p < .01$}
+% All standard errors are heteroskedasticity-robust
+\newcommand{\Regnote}{Standard errors in parentheses are robust to heteroskedasticity.\Starnote}
+% Only the listed models are (the matched-pairs model (2) uses Neyman's variance estimator)
+\newcommand{\Modelsnote}[1]{Standard errors in parentheses; those in models #1 are robust to heteroskedasticity.\Starnote}
+% Standard errors of arm means (balance tables)
+\newcommand{\Meannote}{Standard errors in parentheses.\Starnote}
 
 % Centered table/figure insertion callout per JEE style sheet
 \newcommand{\insertplaceholder}[1]{%

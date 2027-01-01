@@ -37,6 +37,10 @@ TEX = str(ROOT / "tex" / "tables")
 YEARS = [2018, 2019]
 
 
+# Models (1), (3), and (4) use robust standard errors; model (2) uses Neyman's variance estimator
+REGNOTE_4MODELS = "\\Modelsnote{(1), (3), and (4)}"
+
+
 def build_main_tables():
     """Build main-text and appendix tables from Stata/R outputs."""
     df = pd.read_csv(f"{DATA_GEN}/pds_coeffs.csv")
@@ -463,7 +467,7 @@ def build_main_tables():
         + "the \\textit{Control} and \\textit{Incentive} arms."
     )
 
-    k = convert_to_latex(btable_taker, column_format, caption, label, note)
+    k = convert_to_latex(btable_taker, column_format, caption, label, note, regnote="\\Meannote")
 
     # Add additional column labels
     k = k.replace(
@@ -499,7 +503,7 @@ def build_main_tables():
         + "the \\textit{Control} and \\textit{Incentive} arms."
     )
 
-    k = convert_to_latex(btable_all, column_format, caption, label, note)
+    k = convert_to_latex(btable_all, column_format, caption, label, note, regnote="\\Meannote")
 
     # Add additional column labels
     k = k.replace(
@@ -549,7 +553,7 @@ def build_main_tables():
     )
 
 
-    k = convert_to_latex(btable_matched, column_format, caption, label, note)
+    k = convert_to_latex(btable_matched, column_format, caption, label, note, regnote="\\Meannote")
 
     # Add additional column labels
     k = k.replace(
@@ -609,7 +613,7 @@ def build_main_tables():
     )
 
     table0 = convert_to_latex(
-        dfc, column_format, caption, label, note, scalewidth=False, regnote=False
+        dfc, column_format, caption, label, note, scalewidth=False, regnote=""
     )
 
     # write to tex file
@@ -784,7 +788,7 @@ def build_main_tables():
         note,
         scalewidth=True,
         observations=False,
-        regnote=False,
+        regnote="",
     )
 
     # write to tex file
@@ -834,7 +838,8 @@ def build_main_tables():
     note = combine_notes([note_4models, note_ctrlmean])
 
     table = convert_to_latex(
-        dfsub, column_format, caption, label, note, scalewidth=False, observations=True
+        dfsub, column_format, caption, label, note, scalewidth=False, observations=True,
+        regnote=REGNOTE_4MODELS,
     )
 
     # add panel labels
@@ -951,7 +956,8 @@ def build_main_tables():
     note = combine_notes([note_bothspec, note_scorestd, note_4models_iv])
 
     table = convert_to_latex(
-        dfsub, column_format, caption, label, note, scalewidth=False, observations=True
+        dfsub, column_format, caption, label, note, scalewidth=False, observations=True,
+        regnote=REGNOTE_4MODELS,
     )
 
     # add panel labels
@@ -998,7 +1004,8 @@ def build_main_tables():
     note = combine_notes([note_ittspec, note_gpa, note_4models, note_ctrlmean])
 
     table = convert_to_latex(
-        dfsub, column_format, caption, label, note, scalewidth=True, observations=False
+        dfsub, column_format, caption, label, note, scalewidth=True, observations=False,
+        regnote=REGNOTE_4MODELS,
     )
 
     # remove first 4 "observations"
@@ -1059,7 +1066,8 @@ def build_main_tables():
     note = combine_notes([note_ittspec, note_attend, note_pset, note_4models, note_ctrlmean])
 
     table = convert_to_latex(
-        dfsub, column_format, caption, label, note, scalewidth=False, observations=True
+        dfsub, column_format, caption, label, note, scalewidth=False, observations=True,
+        regnote=REGNOTE_4MODELS,
     )
 
     # write to tex file
@@ -1104,7 +1112,8 @@ def build_main_tables():
     note = combine_notes([note_ittspec, notex, note_models_t8, note_ctrlmean])
 
     table = convert_to_latex(
-        dfsub, column_format, caption, label, note, scalewidth=True, observations=True
+        dfsub, column_format, caption, label, note, scalewidth=True, observations=True,
+        regnote=REGNOTE_4MODELS,
     )
 
     # add indents
@@ -1266,7 +1275,7 @@ def build_main_tables():
 
     table9 = convert_to_latex(
         dft9, column_format=column_format, caption=caption, label=label,
-        note=note_t9, observations=False, scalewidth=True, stars=True, regnote=False,
+        note=note_t9, observations=False, scalewidth=True, stars=True, regnote="",
     )
 
     # Add panel labels
@@ -1626,7 +1635,7 @@ def build_referee_tables():
             "exams. It reproduces Appendix Table~\\ref{tab:balance_table_takers} separately by year. Descriptions of each "
             "variable can be found in Appendix Table \\ref{tab:controlvars_desc}. \\textit{Female} and \\textit{Male} are "
             "coded zero for students who do not report a gender. \\textit{P-values} are reported for the Welch's "
-            "t-test of equal means between the \\textit{Control} and \\textit{Incentive} arms. \\Regnote} \n"
+            "t-test of equal means between the \\textit{Control} and \\textit{Incentive} arms. \\Meannote} \n"
             "\\end{threeparttable}}\n\\end{table} \n\\end{spacing}\n"
         )
 
@@ -1733,7 +1742,7 @@ def build_referee_tables():
         + NOTE_CREDIT
         + " "
         + NOTE_4MODELS
-        + " \\textit{Control Mean} is the mean for the Control students included in models (1) and (3). \\Regnote}\n"
+        + " \\textit{Control Mean} is the mean for the Control students included in models (1) and (3). " + REGNOTE_4MODELS + "}\n"
         "\\end{threeparttable}\n\\end{table} \n\\end{spacing}\n"
     )
     write_tex(TEX, "firststage_credit", t4)
@@ -1768,7 +1777,7 @@ def build_referee_tables():
         + NOTE_CREDIT
         + " Test scores are measured in standard deviation units. "
         + NOTE_4MODELS
-        + " \\Regnote}\n"
+        + " " + REGNOTE_4MODELS + "}\n"
         "\\end{threeparttable}\n\\end{table} \n\\end{spacing}\n"
     )
     write_tex(TEX, "secondstage_credit", t5)
@@ -1824,7 +1833,7 @@ def build_referee_tables():
         "Appendix Figure~\\ref{fig:attritchart_year}. Panel C reproduces Table~\\ref{tab:spillover_100b} and adds model (5). "
         "Panel D reports the difference between the 2019 and 2018 estimates; because the years are independent samples, its "
         "standard error is $\\sqrt{se_{2018}^2 + se_{2019}^2}$. \\textit{Control mean} is the enrollment rate of "
-        "\\textit{Control} students in each estimation sample. \\Regnote}\n"
+        "\\textit{Control} students in each estimation sample. \\Modelsnote{(1) and (3)--(5)}}\n"
         "\\end{threeparttable}\n\\end{table} \n\\end{spacing}\n"
     )
     write_tex(TEX, "microb_took_by_year", t)
